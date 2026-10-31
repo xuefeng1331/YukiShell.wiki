@@ -1,5 +1,5 @@
 The menu bar runs along the top of every monitor. Its menus, popovers and hover tiles are [[Liquid Glass]]; the text and icons on
-the bar are always white.
+the bar and in its menus are always white, whatever is behind them.
 
 ## From left to right
 

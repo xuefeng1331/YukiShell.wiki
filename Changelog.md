@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- Menu and popover text on the bar is always white (it turned black over bright backdrops). The shell no longer screenshots the screen to pick a text colour.
 - The input method (fcitx5) icon on the bar is white like the others: a keyboard, **VI** or **拼**. No more empty gap where the layout button was.
 - **Workspace numbers** setting (*Settings → Menu Bar*): Han, Japanese (katakana), Korean (Hangul), Roman, plain numbers, or match the interface language.
 - The Lua config folder `hypr/rice` is now `hypr/scripts` (`./install.sh` moves older installs over).
