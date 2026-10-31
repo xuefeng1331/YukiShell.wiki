@@ -1,0 +1,80 @@
+## Commands
+
+`install.sh` puts these in `~/.local/bin`.
+
+| Command | What it does |
+| --- | --- |
+| `yuki-start` | starts YukiShell for the session and keeps it running (restarts it after a crash, gives up after several crashes in a row). Hyprland runs it at login. |
+| `yuki-restart` | restarts the shell cleanly. Use this (or `Super+Shift+R`), never `qs kill`. |
+| `yukishell stats` | what the shell uses: CPU, RAM, GPU, video memory, helpers, caches. See [[Game Mode and Performance]]. |
+| `yukishell version` | the installed version |
+| `yuki-brightness` | brightness up / down for laptops and external monitors (DDC/CI) |
+
+In the repo's `tools/`:
+
+| Command | What it does |
+| --- | --- |
+| `tools/doctor` | checks your machine and lists what's missing and what that turns off (also `./install.sh --doctor`) |
+| `tools/build-plugins` | builds the YukiVideo plugin (run again after a Qt update) |
+| `tools/check` | lint + translation check before committing, see [[Development]] |
+
+fish functions that come with the rice: `ll` and `cll` (listings), and `warp on | off | status` to start Cloudflare WARP only when you
+need it.
+
+## Controlling the shell (IPC)
+
+Everything below is `qs -c YukiShell ipc call <target> <function> [arguments]`. Bind any of them to a key in `hypr/rice/binds.lua`
+(see [[Keybindings]]) or use them in scripts. `qs -c YukiShell ipc show` lists them all.
+
+| Target | Functions |
+| --- | --- |
+| `spotlight` | `toggle`, `apps`, `clipboard`, `emoji` |
+| `controlcenter` | `toggle`, `open`, `close` |
+| `notifications` | `open`, `close`, `clear`, `dismiss <id>` |
+| `settings` | `toggle`, `open`, `pane <id>` (pane ids in [[Settings Reference]]) |
+| `wallpapers` | `toggle`, `open`, `close`, `set <path>`, `appearance <auto\|light\|dark\|dynamic>` |
+| `widgets` | `edit <true\|false>`, `add <type> <style> <size>`, `span <index> <cols> <rows>`, `move <index> <x> <y>`, `remove <index>`, `refresh` |
+| `gaming` | `toggle`, `on`, `off` |
+| `screenshot` | `region`, `screen`, `window` |
+| `actions` | `recording` (start / stop), `pickColor`, `darkMode` (toggle) |
+| `hardware` | `volumeUp`, `volumeDown`, `mute`, `micMute`, `brightnessUp`, `brightnessDown` (with the on-screen indicator) |
+| `switcher` | `next`, `prev`, `commit`, `cancel` (the `Alt+Tab` switcher) |
+| `about` | `toggle`, `open`, `close` |
+| `clock` | `open`, `tab <name>`, `stop`, `snooze` |
+| `glass` | `captures <true\|false>` (live window captures for the glass) |
+
+The lock screen is a separate config:
+
+| Command | |
+| --- | --- |
+| `qs -c YukiLock ipc call lockscreen lock` | lock (through the waiting instance) |
+| `qs -c YukiLock ipc call lockscreen state` | `ready` or `busy` |
+| `sh ~/.config/quickshell/YukiLock/lock-via-ipc.sh` | what `Super+L` runs: starts YukiLock if needed, then locks |
+
+### Examples
+
+```sh
+# a key for the Wi-Fi settings
+bind("SUPER + I", hl.dsp.exec_cmd("qs -c YukiShell ipc call settings pane wifi"), "Wi-Fi Settings")
+
+# a random wallpaper from a folder
+qs -c YukiShell ipc call wallpapers set "$(find ~/Pictures/Wallpapers -type f | shuf -n1)"
+
+# turn Game Mode on while a game runs
+qs -c YukiShell ipc call gaming on; mygame; qs -c YukiShell ipc call gaming off
+```
+
+## Helper scripts
+
+Linked to `~/.config/hypr-yukishell/scripts/`:
+
+| Script | |
+| --- | --- |
+| `yukishell-setwall.sh` | sets a still or animated wallpaper |
+| `yukishell-wallpause.sh <output\|all> <pause\|resume>` | pauses / resumes the animated wallpaper |
+| `yukishell-dynwall.sh` | light / dark / dynamic wallpaper pairs |
+| `yukishell-gaming.sh <on\|off\|status>` | Game Mode's system side |
+| `yukishell-make-sounds.py` | generates the UI sounds |
+
+And in `~/.config/hypr/bin/`: `dashboard` (`Super+Alt+D`), `toggle-opacity` (`Super+Shift+Tab`), `hide-window` (`Super+Alt+S`),
+`float-chromium`.

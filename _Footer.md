@@ -1,0 +1,1 @@
+<sub>YukiShell · MIT · [Source](https://github.com/xuefeng1331/YukiShell) · [Releases](https://github.com/xuefeng1331/YukiShell/releases) · [Issues](https://github.com/xuefeng1331/YukiShell/issues)</sub>

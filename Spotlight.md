@@ -1,0 +1,50 @@
+Spotlight is the search box, launcher, calculator, clipboard history and emoji picker in one. Open it with **`Super+Space`**
+or the magnifier in the menu bar.
+
+## Searching
+
+Start typing. Results come from:
+
+| Source | Notes |
+| --- | --- |
+| **Apps** | installed desktop apps. Apps you open often show up first, under *Suggestions*. |
+| **Open windows** | jump to a window, even on another workspace |
+| **Calculator** | type a sum like `12*(3+4)`, or start with `=`. `Return` copies the result. |
+| **Unit conversion** | `<number> <unit> to <unit>` (or `in`): length (mm cm m km in ft mi), mass (g kg lb oz), volume (ml l gal), time (ms s min h) and temperature (c f). E.g. `5 km in mi`, `100 f to c`. `Return` copies the result. |
+| **Files** | start with `file ` or `find ` (e.g. `find invoice`) to search your files |
+| **Actions** | Lock Screen, Sleep, System Settings…, Log Out, Restart, Shut Down (the last three ask to confirm) |
+
+`↑` `↓` move, `Return` opens, `Esc` closes.
+
+The buttons next to the search field switch between the **Apps**, **Files**, **Actions**, **Clipboard** and **Emoji** panels.
+
+## Clipboard history
+
+**`Super+V`** opens Spotlight on the clipboard panel. It keeps text and pictures you copied, with thumbnails for pictures (needs `wl-clipboard` and `cliphist`).
+Picking an entry copies it and pastes it into the app you were in (terminals get `Ctrl+Shift+V`).
+
+## Emoji
+
+**`Super+.`** opens the emoji panel. Search by name; recently used emoji come first. Picking one types it into the app you were in
+(needs `wtype`) and copies it.
+
+## Using another launcher
+
+To use rofi, fuzzel or another launcher instead, set it in `~/.config/yukibar/settings.json`:
+
+```json
+{ "launcher": "fuzzel" }
+```
+
+Leave it empty (`""`) for Spotlight. With `"reduceMotion": true` in the same file, Spotlight opens without its pop and slide animations.
+
+## From scripts
+
+```sh
+qs -c YukiShell ipc call spotlight toggle
+qs -c YukiShell ipc call spotlight apps        # the Applications panel
+qs -c YukiShell ipc call spotlight clipboard
+qs -c YukiShell ipc call spotlight emoji
+```
+
+See also: [[Commands and IPC]] · [[Keybindings]]

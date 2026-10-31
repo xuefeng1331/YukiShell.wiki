@@ -1,0 +1,111 @@
+Most things are set in [[System Settings|Settings Reference]]. This page covers what lives in files.
+
+## Where your settings are
+
+| Path | What |
+| --- | --- |
+| `~/.config/yukibar/settings.json` | most settings: menu bar, Spotlight, Control Center, notifications, Focus, sound, input, cursor, lock screen look, glass, language |
+| `~/.config/yukidock/settings.json` | the Dock, its glass, and the wallpaper path |
+| `~/.config/yukidock/pinned.json` | apps kept in the Dock |
+| `~/.config/yukiwidgets/settings.json` | desktop widgets, their layout, weather location and unit |
+| `~/.config/yukilock/settings.json` | where Now Playing sits on the lock screen |
+| `~/.config/yukishell/keybinds.tsv` | your shortcut changes |
+| `~/.config/yukishell/monitor-modes.tsv` | display modes you kept in *Settings → Displays* |
+| `~/.config/yukishell/cursor` | cursor theme and size, read by `hypr/rice/look.lua` at login |
+| `~/.config/hypr-yukishell/env` | your environment variables |
+| `~/.local/share/icons` | cursor themes added in *Settings → Cursor* |
+| `~/.local/state/hypr-yukishell/YukiShell.log` | the shell's log |
+| `~/.cache/yukishell` | thumbnails, weather, compiled shaders and other caches (safe to delete while the shell is stopped) |
+
+The JSON files are written by the shell. Edit them only while it's stopped, or your change may be overwritten.
+
+## The repo's config files
+
+| File | What |
+| --- | --- |
+| `hypr/rice/monitor.lua` | your monitor (change this before your first login) |
+| `hypr/rice/theme.lua` | the Catppuccin Mocha palette |
+| `hypr/rice/look.lua` | gaps, borders, blur, animations, the cursor, Qt / GTK environment |
+| `hypr/rice/input.lua` | keyboard, mouse, touchpad |
+| `hypr/rice/ime.lua` | fcitx5 |
+| `hypr/rice/keys.lua` | the `bind()` helper behind *Keyboard Shortcuts* |
+| `hypr/rice/binds.lua` | window and workspace keys |
+| `hypr/rice/rules.lua` | window rules (including "open new windows floating") |
+| `hypr/rice/shell.lua` | starts YukiShell, its keys, the lock key, the polkit agent |
+| `kitty/kitty.conf`, `fish/`, `fastfetch/`, `btop/`, `cava/` | the apps' configs |
+| `gtk-3.0/`, `gtk-4.0/`, `qt/` | GTK and Qt themes |
+
+Hyprland reloads the Lua files when you save them. `hyprctl configerrors` shows mistakes.
+
+## Your monitor
+
+`hypr/rice/monitor.lua`:
+
+```lua
+hl.monitor({
+    output   = "DP-1",            -- from `hyprctl monitors`
+    mode     = "2560x1440@144",
+    position = "0x0",
+    scale    = 1,
+})
+```
+
+## Environment variables
+
+Copy `shell/env.example` to `~/.config/hypr-yukishell/env` and uncomment what you need. `yuki-start` reads it before starting the shell;
+run `yuki-restart` afterwards.
+
+```sh
+# icons for the Dock and Spotlight (empty: your GTK icon theme, else Papirus, WhiteSur, Tela, Adwaita or breeze)
+export QS_ICON_THEME=Papirus-Dark
+
+# older graphics: try these one at a time
+#export QSG_RHI_BACKEND=opengl        # OpenGL instead of Vulkan
+#export QSG_RENDER_LOOP=basic         # simpler render loop
+#export QT_QUICK_BACKEND=software     # last resort, turns off Liquid Glass
+```
+
+## Terminal, launcher and file manager the shell uses
+
+`~/.config/yukibar/settings.json`:
+
+```json
+{
+  "terminal": "kitty",
+  "launcher": "",
+  "filesCmd": "xdg-open \"$HOME\"",
+  "reduceMotion": false
+}
+```
+
+- `launcher` empty means Spotlight; or put in `fuzzel`, `rofi -show drun` and so on.
+- `reduceMotion: true` turns off Spotlight's pop and slide animations.
+
+Terminals opened from the shell use your login shell (`chsh -s /usr/bin/fish` to change it, then restart the shell).
+
+## Terminal transparency
+
+`kitty/kitty.conf`:
+
+```
+background_opacity 0.55
+dynamic_background_opacity yes
+```
+
+`Super+Shift+Tab` cycles a terminal between solid, this glass value, and clear.
+
+## Qt and KDE apps
+
+Without KDE Plasma, Qt apps such as Dolphin are themed through **qt6ct** (`QT_QPA_PLATFORMTHEME=qt6ct`, set in `look.lua`):
+
+- `qt/qt6ct/YukiShell.conf`: the Catppuccin colours, linked to `~/.config/qt6ct/colors/`
+- `~/.config/qt6ct/qt6ct.conf`: written by `install.sh` (Breeze style, Papirus-Dark icons, Noto Sans / JetBrainsMono Nerd Font)
+- `kdeglobals`: the *CatppuccinMauve* scheme for KDE apps, and kitty as their terminal
+
+Needs `qt6ct` and `breeze`.
+
+## Colours
+
+The whole palette is in `hypr/rice/theme.lua`. The shell's accent colour is in *Settings → Appearance*.
+
+See also: [[Commands and IPC]] · [[Keybindings]]

@@ -1,0 +1,71 @@
+**System Settings** (`Super+Z`, the logo menu, or the gear in the Dock) is where almost everything is set. Changes apply right away.
+Panes for hardware you don't have (Wi-Fi, Bluetooth, Trackpad, Battery) are hidden or greyed out.
+
+You can open a pane directly: `qs -c YukiShell ipc call settings pane displays` (the pane ids are in brackets below).
+
+## Network
+
+| Pane | What's in it |
+| --- | --- |
+| **Wi-Fi** `wifi` | networks, known networks, *Scan Again* |
+| **Bluetooth** `bluetooth` | your devices, pairing (*Put the device in pairing mode, then scan again*) |
+| **Network** `network` | link speed, time connected, live download / upload with a 60-second graph, IP, subnet mask, router, DNS, DHCP lease, IPv6, MAC, adapter and driver, other connections (e.g. Tailscale), an optional public IP lookup, *Copy All Details*, *Edit Connections…* |
+
+## System
+
+| Pane | What's in it |
+| --- | --- |
+| **General** `general` | language (see [[Languages]]); show the Dock and the Menu Bar |
+| **Appearance** `appearance` | Light / Dark / Auto, accent colour, *Tint the interface*, font, Dock style, Blur, Liquid strength, Real-time glass. See [[Liquid Glass]]. |
+| **Wallpaper** `wallpaper` | wallpaper folders, the picker, *Pause behind windows*, *Animated wallpaper in glass*, light/dark appearance. See [[Wallpapers]]. |
+| **Displays** `displays` | brightness, Night Shift and its colour temperature, main display, **resolution** and **refresh rate** |
+| **Power** (or **Battery**) `battery` | battery level, energy mode, CPU model / governor / clock / load / temperature, GPU load / temperature / memory / power draw (NVIDIA), uptime, Keep Awake, Game Mode, Sleep / Restart / Shut Down (click twice) |
+
+**Changing the resolution:** a new mode goes back by itself after 15 seconds unless you press **Keep**, so a mode your screen can't
+show can't lock you out. Kept modes are saved in `~/.config/yukishell/monitor-modes.tsv` and applied at every start.
+
+## Desktop
+
+| Pane | What's in it |
+| --- | --- |
+| **Desktop & Dock** `dock` | Dock size, magnification, icon tint, spacing, distance from the edge, corner radius; auto-hide mode and delay, *Show Dock on*, labels, window previews, live window capture, indicators, bouncing; the window switcher style; **Windows**: border thickness (in your accent colour) and *Open windows floating*. See [[Dock]]. |
+| **Menu Bar** `menubar` | bar style and size, automatic scaling, UI scale, logo, bar background, clock options, real-time glass, and which items show. See [[Menu Bar]]. |
+| **Control Center** `controlcenter` | tile size, spacing, highlight colour, controls, *Tidy Up*, *Reset*. See [[Control Center]]. |
+| **Widgets** `widgets` | edit mode, widget size, the music widget and its visualizer, adding / removing widgets, weather unit and location. See [[Widgets]]. |
+
+## Notifications and sound
+
+| Pane | What's in it |
+| --- | --- |
+| **Notifications** `notifications` | banners, duration, sound, screenshot notifications, lock screen, per-app, test, clear. See [[Notifications and Focus]]. |
+| **Sound** `sound` | UI sound effects, alert sound and volume, output device and volume, per-app volume, input device and volume, mute microphone |
+| **Focus** `focus` | Do Not Disturb, schedule, fullscreen, urgent notifications, Keep Awake |
+
+## You
+
+| Pane | What's in it |
+| --- | --- |
+| **Lock Screen** `lockscreen` | wallpaper, Now Playing, notifications, clock font / weight / style / colour, date, preview, *Lock Screen Now*. See [[Lock Screen]]. |
+| **Users & Groups** `users` | full name, account name, home folder, and your picture (cropped here, used on the lock screen) |
+
+## Input
+
+| Pane | What's in it |
+| --- | --- |
+| **Keyboard** `keyboard` | key repeat rate and delay, layout, **Keyboard Shortcuts** (see [[Keybindings]]) |
+| **Mouse** `mouse` | tracking speed, natural scrolling, **mouse acceleration** on / off |
+| **Cursor** `cursor` | cursor theme (with previews), *Add Cursor Theme…*, size, hide while typing, hide when idle, focus follows the mouse, jump to the focused window, magnifier |
+| **Trackpad** `trackpad` | tap to click, natural scrolling, ignore while typing, scrolling speed |
+
+**Cursor themes:** *Add Cursor Theme…* takes a Linux cursor theme folder, or a **Windows cursor pack** (`.cur` / `.ani` files with an
+`install.inf`), which it converts into a Linux theme in several sizes, animations included. Added themes go to `~/.local/share/icons`.
+GTK, Qt/KDE and X apps follow the cursor you pick.
+
+## Other
+
+| Pane | What's in it |
+| --- | --- |
+| **Applications** `apps` | apps kept in the Dock, *Choose App…*, *Custom App…* |
+| **About** `about` | version, credits, source code link |
+
+See also: [[Configuration Files]] for what's stored where.
