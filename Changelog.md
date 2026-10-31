@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- New defaults: Screenshot button in the Control Center, white visualizer, a wide (3×1) Now Playing widget on first start, the lock screen player above the password field. A fresh install no longer adds Game Mode to the Control Center on its second start.
 - Control Center: *Edit Controls* has **Save** and **Cancel**; controls for missing hardware (Wi-Fi, Bluetooth, Airplane Mode) can no longer be added.
 - **Dark only**: the Light / Dark / Auto setting, the Dark Mode tile, its *View* menu item and `Super+Alt+A` are gone; YukiShell always uses its dark look and tells GTK apps to prefer dark.
 - Menu and popover text on the bar is always white (it turned black over bright backdrops). The shell no longer screenshots the screen to pick a text colour.

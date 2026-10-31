@@ -30,7 +30,7 @@ installed even though you don't run hyprlock itself.
 | Setting | |
 | --- | --- |
 | Wallpaper | its own wallpaper, or *Use Desktop Wallpaper* |
-| Now Playing position | where the player sits; you can also drag it on the lock screen |
+| Now Playing position | where the player sits (above the password field by default, or under the clock); you can also drag it on the lock screen |
 | Album background when the cover is enlarged | |
 | Show notifications | |
 | 24-hour clock | shared with the menu bar |

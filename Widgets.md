@@ -52,7 +52,7 @@ Settings in *Settings → Widgets → Music Widget*:
 | Cover glow | the album art lights the card in its own colours |
 | Living artwork | the cover settles back when paused and springs forward when the music starts (off with Reduce Motion) |
 | Progress bar | Slim or Bold |
-| Audio visualizer | bars that move with the music, needs `cava`. **Placement**: *Ambient* (a glow along the bottom) or *Strip* (behind the controls). **Color**: the album art's colour, white, or your accent colour. **Height**, **Columns** (up to 128) and **Bar width**. It freezes while the song is paused. |
+| Audio visualizer | bars that move with the music, needs `cava`. **Placement**: *Ambient* (a glow along the bottom) or *Strip* (behind the controls). **Color**: white (the default), the album art's colour, or your accent colour. **Height**, **Columns** (up to 128) and **Bar width**. It freezes while the song is paused. |
 | Also in the Control Center | the visualizer next to the cover in the Control Center's Now Playing tile |
 
 ## Weather
