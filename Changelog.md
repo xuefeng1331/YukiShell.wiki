@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- Control Center: *Edit Controls* has **Save** and **Cancel**; controls for missing hardware (Wi-Fi, Bluetooth, Airplane Mode) can no longer be added.
 - **Dark only**: the Light / Dark / Auto setting, the Dark Mode tile, its *View* menu item and `Super+Alt+A` are gone; YukiShell always uses its dark look and tells GTK apps to prefer dark.
 - Menu and popover text on the bar is always white (it turned black over bright backdrops). The shell no longer screenshots the screen to pick a text colour.
 - The input method (fcitx5) icon on the bar is white like the others: a keyboard, **VI** or **拼**. No more empty gap where the layout button was.
