@@ -12,8 +12,8 @@
 | Tiếng Việt | `vi` |
 | Русский | `ru` |
 
-Dates follow the language too, including on the lock screen. The menu bar always numbers workspaces in Chinese numerals
-(一 二 三 …).
+Dates follow the language too, including on the lock screen. The menu bar's workspace numbers can follow the language too: set
+*Settings → Menu Bar → Workspace numbers* to *Match the language* (see [[Menu Bar]]).
 
 ## Typing in other languages
 

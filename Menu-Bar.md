@@ -7,7 +7,7 @@ the bar are always white.
 | --- | --- |
 | **Logo menu** | *About This Linux*, *System Settings…*, *Sleep*, *Restart…*, *Shut Down…*, *Lock Screen*, *Log Out…* (the ones with … ask for a second click). The logo can be the Arch mark, an Apple logo or your own picture (*Settings → Menu Bar → Menu Bar logo*). |
 | **Application menus** | the focused app's name (About, Hide, Quit, Force Quit), then *File*, *Edit*, *View*, *Window* and *Help*. The items fit the app: tabs and private windows for a browser, a new terminal for kitty, zoom and reload in *View*, moving the window between workspaces and monitors in *Window*, screenshots and the colour picker in *File*, clipboard history and emoji in *Edit*, the Hyprland keybinds in *Help*. Each item shows its shortcut. With no window focused the name reads *Desktop*. |
-| **Workspace switcher** | the workspaces in use, numbered in Chinese numerals (一 二 三 … 十). Neighbouring busy workspaces share one glass pill. Click to switch, scroll to step through them. |
+| **Workspace switcher** | the workspaces in use, numbered in Han characters (一 二 三 … 十) by default; see [Workspace numbers](#workspace-numbers). Neighbouring busy workspaces share one glass pill. Click to switch, scroll to step through them. |
 | **Live wallpaper button** | pauses / plays an animated wallpaper; only shown while the wallpaper is a video. |
 | **Privacy indicators** | a dot while an app uses the microphone, a camera or screen sharing; it goes away as soon as it stops. |
 | **System tray** | icons of tray apps (Discord, Steam, …). Click an icon for its menu. |
@@ -21,6 +21,22 @@ the bar are always white.
 | **Clock** | click it for the **calendar**, which grows out of the clock like the Wi-Fi menu. |
 
 Every part except the clock can be switched off in *Settings → Menu Bar → Top Bar Widgets*.
+
+## Workspace numbers
+
+*Settings → Menu Bar → Top Bar Widgets → Workspace numbers* chooses how the workspaces are written:
+
+| Style | 1, 2, 3 … 10, 11 |
+| --- | --- |
+| **Han** (default) | 一 二 三 … 十, 十一 |
+| **Japanese** | イチ ニ サン … ジュウ, ジュウイチ |
+| **Korean** | 일 이 삼 … 십, 십일 |
+| **Roman** | I II III … X, XI |
+| **Numbers** | 1 2 3 … 10, 11 |
+| **Match the language** | follows the interface language: Chinese → Han, Japanese → Japanese, Korean → Korean, any other → Numbers |
+
+Cells grow to fit longer labels such as ジュウキュウ or XVIII. Only the label changes; the workspaces themselves are still 1, 2, 3 for
+Hyprland and your shortcuts.
 
 ## Clock and calendar
 

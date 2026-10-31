@@ -4,6 +4,8 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Workspace numbers** setting (*Settings → Menu Bar*): Han, Japanese (katakana), Korean (Hangul), Roman, plain numbers, or match the interface language.
+- The Lua config folder `hypr/rice` is now `hypr/scripts` (`./install.sh` moves older installs over).
 - Settings' pop-up menus (resolution, refresh rate, Focus times, …) and the colour picker are Liquid Glass.
 - The menu bar's left-hand menus (logo, app, File, Edit, …), the keyboard-layout menu and the tray menus use the same glass as the right-hand ones.
 - `Super+E` opens Dolphin maximized.

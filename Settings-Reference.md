@@ -29,7 +29,7 @@ show can't lock you out. Kept modes are saved in `~/.config/yukishell/monitor-mo
 | Pane | What's in it |
 | --- | --- |
 | **Desktop & Dock** `dock` | Dock size, magnification, icon tint, spacing, distance from the edge, corner radius; auto-hide mode and delay, *Show Dock on*, labels, window previews, live window capture, indicators, bouncing; the window switcher style; **Windows**: border thickness (in your accent colour) and *Open windows floating*. See [[Dock]]. |
-| **Menu Bar** `menubar` | bar style and size, automatic scaling, UI scale, logo, bar background, clock options, real-time glass, and which items show. See [[Menu Bar]]. |
+| **Menu Bar** `menubar` | bar style and size, automatic scaling, UI scale, logo, bar background, clock options, real-time glass, which items show, and the **workspace numbers** (Han, Japanese, Korean, Roman, Numbers or Match the language). See [[Menu Bar]]. |
 | **Control Center** `controlcenter` | tile size, spacing, highlight colour, controls, *Tidy Up*, *Reset*. See [[Control Center]]. |
 | **Widgets** `widgets` | edit mode, widget size, the music widget and its visualizer, adding / removing widgets, weather unit and location. See [[Widgets]]. |
 
