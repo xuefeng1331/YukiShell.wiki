@@ -32,11 +32,11 @@ Everything below is `qs -c YukiShell ipc call <target> <function> [arguments]`. 
 | `controlcenter` | `toggle`, `open`, `close` |
 | `notifications` | `open`, `close`, `clear`, `dismiss <id>` |
 | `settings` | `toggle`, `open`, `pane <id>` (pane ids in [[Settings Reference]]) |
-| `wallpapers` | `toggle`, `open`, `close`, `set <path>`, `appearance <auto\|light\|dark\|dynamic>` |
+| `wallpapers` | `toggle`, `open`, `close`, `set <path>`, `appearance <light\|dark\|dynamic>` |
 | `widgets` | `edit <true\|false>`, `add <type> <style> <size>`, `span <index> <cols> <rows>`, `move <index> <x> <y>`, `remove <index>`, `refresh` |
 | `gaming` | `toggle`, `on`, `off` |
 | `screenshot` | `region`, `screen`, `window` |
-| `actions` | `recording` (start / stop), `pickColor`, `darkMode` (toggle) |
+| `actions` | `recording` (start / stop), `pickColor` |
 | `hardware` | `volumeUp`, `volumeDown`, `mute`, `micMute`, `brightnessUp`, `brightnessDown` (with the on-screen indicator) |
 | `switcher` | `next`, `prev`, `commit`, `cancel` (the `Alt+Tab` switcher) |
 | `about` | `toggle`, `open`, `close` |

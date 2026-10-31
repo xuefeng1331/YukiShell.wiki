@@ -35,8 +35,7 @@ Name two files `<name>-Light.<ext>` and `<name>-Dark.<ext>` in the same folder a
 
 | Appearance | |
 | --- | --- |
-| Automatic | follows the shell's light / dark mode |
-| Light / Dark | always that one |
+| Light / Dark | always that one (Dark is the default) |
 | Dynamic | light during the day, dark at night, and around sunrise and sunset it steps through blended images (about 75 minutes from light to dark), like macOS's time-of-day wallpapers |
 
 ## Lock screen wallpaper
@@ -48,7 +47,7 @@ The lock screen can have its own wallpaper: *Settings → Lock Screen → Wallpa
 ```sh
 qs -c YukiShell ipc call wallpapers set ~/Pictures/Wallpapers/forest.png
 qs -c YukiShell ipc call wallpapers open           # the picker; also toggle / close
-qs -c YukiShell ipc call wallpapers appearance dynamic   # auto | light | dark | dynamic
+qs -c YukiShell ipc call wallpapers appearance dynamic   # light | dark | dynamic
 ```
 
 See also: [[Liquid Glass]] · [[Game Mode and Performance]]

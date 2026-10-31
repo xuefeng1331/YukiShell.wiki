@@ -16,7 +16,7 @@ You can open a pane directly: `qs -c YukiShell ipc call settings pane displays` 
 | Pane | What's in it |
 | --- | --- |
 | **General** `general` | language (see [[Languages]]); show the Dock and the Menu Bar |
-| **Appearance** `appearance` | Light / Dark / Auto, accent colour, *Tint the interface*, font, Dock style, Blur, Liquid strength, Real-time glass. See [[Liquid Glass]]. |
+| **Appearance** `appearance` | accent colour, *Tint the interface*, font, Dock style, Blur, Liquid strength, Real-time glass. See [[Liquid Glass]]. |
 | **Wallpaper** `wallpaper` | wallpaper folders, the picker, *Pause behind windows*, *Animated wallpaper in glass*, light/dark appearance. See [[Wallpapers]]. |
 | **Displays** `displays` | brightness, Night Shift and its colour temperature, main display, **resolution** and **refresh rate** |
 | **Power** (or **Battery**) `battery` | battery level, energy mode, CPU model / governor / clock / load / temperature, GPU load / temperature / memory / power draw (NVIDIA), uptime, Keep Awake, Game Mode, Sleep / Restart / Shut Down (click twice) |

@@ -55,7 +55,6 @@ New windows open **floating and centred**. Turn that off in *Settings → Deskto
 | `Print` / `Shift+Print` / `Ctrl+Print` | screenshot a region / the screen / a window |
 | `Super+Alt+R` | start / stop screen recording |
 | `Super+Alt+C` | colour picker |
-| `Super+Alt+A` | dark mode on / off |
 | `Super+G` | [[Game Mode|Game Mode and Performance]] |
 | `Super+L` | lock |
 | `Super+Shift+R` | restart the shell |

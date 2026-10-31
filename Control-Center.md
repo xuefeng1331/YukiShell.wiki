@@ -10,7 +10,6 @@ The Control Center holds quick switches and sliders. Open it with **`Super+A`** 
 | **Focus** | Do Not Disturb on / off, see [[Notifications and Focus]] |
 | **Night Shift** | warmer colours (needs `hyprsunset`) |
 | **Keep Awake** | stops the PC from sleeping or locking |
-| **Dark Mode** | switches the shell between light and dark, and tells GTK / portal apps (`color-scheme`) to follow |
 | **Game Mode** | see [[Game Mode and Performance]] |
 | **Screen Recording** | start / stop recording the screen |
 | **Now Playing** | the current song with controls, cover and visualizer |

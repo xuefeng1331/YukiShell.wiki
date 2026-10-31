@@ -1,4 +1,4 @@
-Liquid Glass is YukiShell's look: the menu bar's menus and popovers, the Dock, Spotlight, the Control Center, the widgets, the
+Liquid Glass is YukiShell's look, always in its dark style: the menu bar's menus and popovers, the Dock, Spotlight, the Control Center, the widgets, the
 window switcher, Settings' controls and the lock screen are glass that **bends, magnifies and blurs** what's behind it, with a bright
 rim and a little colour fringing at the edges.
 
