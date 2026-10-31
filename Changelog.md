@@ -2,7 +2,9 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
-## Unreleased
+## [v1.6](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.6): dark, white and tidy
+
+Run `./install.sh` once after updating (the Lua folder was renamed).
 
 - New defaults: Screenshot button in the Control Center, white visualizer, a wide (3×1) Now Playing widget on first start, the lock screen player above the password field. A fresh install no longer adds Game Mode to the Control Center on its second start.
 - Control Center: *Edit Controls* has **Save** and **Cancel**; controls for missing hardware (Wi-Fi, Bluetooth, Airplane Mode) can no longer be added.

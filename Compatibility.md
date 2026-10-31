@@ -16,14 +16,14 @@ Qt apps are themed through qt6ct.
 
 ## Distros
 
-Built and tested on **CachyOS**. Other Arch-based distros should be fine. On other distros you'll need Hyprland 0.56+ with Lua config
+Built and tested on **CachyOS**. Other Arch-based distros should be fine. On other distros you'll need Hyprland 0.57+ with Lua config
 support and Quickshell 0.3+, and the package names will differ.
 
 ## Versions
 
 | | Tested |
 | --- | --- |
-| Hyprland | 0.56.2, 0.57 |
+| Hyprland | 0.57 (0.56.2 up to v1.5) |
 | Quickshell | 0.3.2 |
 | Qt | 6.x (rebuild the YukiVideo plugin after a Qt update: `tools/build-plugins`) |
 

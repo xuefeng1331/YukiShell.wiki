@@ -17,7 +17,49 @@ Most things are set in [[System Settings|Settings Reference]]. This page covers 
 | `~/.local/state/hypr-yukishell/YukiShell.log` | the shell's log |
 | `~/.cache/yukishell` | thumbnails, weather, compiled shaders and other caches (safe to delete while the shell is stopped) |
 
-The JSON files are written by the shell. Edit them only while it's stopped, or your change may be overwritten.
+The JSON files are written by the shell. After editing one, run `yuki-restart` right away: the shell rewrites the file whenever
+you change a setting, which would undo your edit. To start over, move a file away (`mv ~/.config/yukibar/settings.json{,.old}`)
+and restart; the shell comes back with its defaults.
+
+### Keys you might want
+
+`~/.config/yukibar/settings.json` (leave out what you don't change):
+
+```json
+{
+  "accent": "#eeacbe",
+  "wsNumerals": "han",
+  "language": "auto",
+  "use24h": true,
+  "showSeconds": true,
+  "weekStartsMonday": true,
+  "floatNewWindows": true,
+  "windowBorder": 1,
+  "visColor": "white",
+  "screenshotDir": "/home/you/Screenshots",
+  "ccControls": ["nowplaying", "focus", "record", "keepawake", "nightshift", "display", "sound", "micmute", "settings", "wallpapers", "lock", "screenshot"]
+}
+```
+
+| Key | Values |
+| --- | --- |
+| `wsNumerals` | `han`, `katakana`, `hangul`, `roman`, `numbers`, `auto` (follow the language) |
+| `language` | `auto`, `en`, `zh_CN`, `zh_TW`, `ja`, `ko`, `vi`, `ru` |
+| `visColor` | `white`, `art` (the album cover's colour), `accent` |
+| `ccControls` | the Control Center's controls in order: `wifi`, `bluetooth`, `airplane`, `focus`, `nightshift`, `keepawake`, `gaming`, `record`, `nowplaying`, `display`, `sound`, `micmute`, `lock`, `screenshot`, `colorpicker`, `wallpapers`, `settings`, `powermode` |
+
+`~/.config/yukidock/settings.json`:
+
+```json
+{
+  "iconSize": 48,
+  "magnification": 1.5,
+  "hideMode": "windows",
+  "dockStyle": "liquid"
+}
+```
+
+`hideMode` is `smart`, `windows`, `always` or `never`; `dockStyle` is `liquid` or `blur`.
 
 ## The repo's config files
 

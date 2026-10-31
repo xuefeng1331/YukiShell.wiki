@@ -1,4 +1,4 @@
-YukiShell is built and tested on **CachyOS** with **Hyprland 0.56–0.57** (Lua config), **Quickshell 0.3.2** (Qt 6) and an
+YukiShell is built and tested on **CachyOS** with **Hyprland 0.57** (Lua config), **Quickshell 0.3.2** (Qt 6) and an
 **NVIDIA** card. Other Arch-based distros should work. Package names on this page are the Arch ones.
 
 ## Requirements
@@ -29,8 +29,8 @@ Each package turns on a feature. If one is missing, that feature switches itself
 
 | Package | What it's for |
 | --- | --- |
-| `grim`, `slurp` | screenshots, auto-contrast, windows showing through the glass |
-| `imagemagick` | auto-contrast, cropping your profile picture |
+| `grim`, `slurp` | screenshots |
+| `imagemagick` | cropping your profile picture, a picture as the menu bar logo, light/dark wallpaper blends |
 | `awww`, `mpvpaper`, `ffmpeg`, `jq` | still and animated wallpapers |
 | `wl-clipboard`, `cliphist` | copying, clipboard history (`Super+V`) |
 | `playerctl`, `cava` | Now Playing widget, media keys, the audio visualizer |
@@ -43,6 +43,7 @@ Each package turns on a feature. If one is missing, that feature switches itself
 | `inotify-tools` | wallpaper folders refresh by themselves |
 | `wtype` | typing emoji from Spotlight |
 | `fcitx5`, `fcitx5-bamboo`, `fcitx5-chinese-addons` | Vietnamese and Chinese typing |
+| `python-gobject` | the input method icon on the menu bar follows `Ctrl+Space` right away |
 | `dolphin`, `chromium` | the default file manager and browser (`Super+E`, `Super+W`) |
 | `python-numpy` | used once, to generate the UI sound effects |
 | `cmake` + Qt 6 development files | building the YukiVideo plugin (one video decoder for all the glass) |
@@ -98,6 +99,15 @@ cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart
 - `hyprctl reload` picks up new shortcuts and the cursor settings; `yuki-restart` restarts the shell.
 - If the release notes say new files were added, run `./install.sh` again.
 - After a Qt update, run `tools/build-plugins` again.
+
+### From v1.5 or older to v1.6
+
+Run `./install.sh` once after pulling. The Lua folder moved from `hypr/rice` to `hypr/scripts`; the installer changes the
+`require("rice." …)` line in your `~/.config/hypr/hyprland.lua` to `scripts.` (backup: `hyprland.lua.pre-scripts`), links
+`~/.config/hypr/scripts` and removes the old `~/.config/hypr/rice` link. If you added your own binds to the old folder, they moved
+with it: they're in `hypr/scripts/binds.lua` now.
+
+Your Light / Dark / Auto choice is gone (YukiShell is dark only now); everything else in your settings carries over.
 
 ## Uninstalling
 
