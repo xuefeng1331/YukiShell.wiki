@@ -12,7 +12,7 @@ the bar are always white.
 | **Privacy indicators** | a dot while an app uses the microphone, a camera or screen sharing; it goes away as soon as it stops. |
 | **System tray** | icons of tray apps (Discord, Steam, …). Click an icon for its menu. |
 | **Keyboard layout** | the current layout (only with two or more layouts); click for the list, scroll over it to cycle. |
-| **Input method** | fcitx5's tray item, drawn in the bar's white: a keyboard while you type plain letters, **VI** for Vietnamese, **拼** for Pinyin (あ, 한, 中 … for other input methods). Click to switch, right-click for fcitx's menu. |
+| **Input method** | fcitx5's tray item, drawn in the bar's white: a keyboard while you type plain letters, **VI** for Vietnamese, **拼** for Pinyin (あ, 한, 中 … for other input methods). It follows `Ctrl+Space` right away. Click to switch, right-click for fcitx's menu. |
 | **Volume** | slider, output and input devices, and per-app volume for anything playing. Scroll over the icon to change the volume. |
 | **Bluetooth** | devices and a toggle. Hidden when there's no Bluetooth adapter. |
 | **Wi-Fi and network** | networks to join, or *Network Settings…* on a wired-only PC. |
