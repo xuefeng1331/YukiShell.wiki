@@ -4,7 +4,7 @@
 hypr-yukishell/
 ├── install.sh                 symlinks everything into place
 ├── hypr/
-│   ├── rice/                  Hyprland, in Lua
+│   ├── scripts/               Hyprland, in Lua
 │   │   ├── theme.lua          palette
 │   │   ├── monitor.lua        your screen
 │   │   ├── look.lua           gaps, borders, blur, animations

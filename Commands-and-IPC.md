@@ -23,7 +23,7 @@ need it.
 
 ## Controlling the shell (IPC)
 
-Everything below is `qs -c YukiShell ipc call <target> <function> [arguments]`. Bind any of them to a key in `hypr/rice/binds.lua`
+Everything below is `qs -c YukiShell ipc call <target> <function> [arguments]`. Bind any of them to a key in `hypr/scripts/binds.lua`
 (see [[Keybindings]]) or use them in scripts. `qs -c YukiShell ipc show` lists them all.
 
 | Target | Functions |

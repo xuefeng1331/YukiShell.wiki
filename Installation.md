@@ -74,7 +74,7 @@ It's safe to run again any time. To only check what's missing: `./install.sh --d
 
 Two files are personal to the maintainer's machine:
 
-- **`hypr/rice/monitor.lua`**: pinned to `HDMI-A-1` at 1920×1080@100. Put your own output in; `hyprctl monitors` lists the names.
+- **`hypr/scripts/monitor.lua`**: pinned to `HDMI-A-1` at 1920×1080@100. Put your own output in; `hyprctl monitors` lists the names.
 
   ```lua
   hl.monitor({

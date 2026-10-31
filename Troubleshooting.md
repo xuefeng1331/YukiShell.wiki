@@ -73,7 +73,7 @@ your system's logind lid policy, not YukiLock.
 ## Hyprland
 
 **A shortcut stopped working after I edited a Lua file.**
-Run `hyprctl configerrors`. A mistake in one file shows a notification naming the file (`rice.<name> failed: …`).
+Run `hyprctl configerrors`. A mistake in one file shows a notification naming the file (`scripts.<name> failed: …`).
 
 **The screen went black after picking a resolution.**
 Wait 15 seconds: the old mode comes back unless you pressed *Keep*.

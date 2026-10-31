@@ -89,10 +89,10 @@ Dashboard
 
 ### In Lua
 
-Add your own to `hypr/rice/binds.lua` with the `bind` helper, so they show up in Settings too:
+Add your own to `hypr/scripts/binds.lua` with the `bind` helper, so they show up in Settings too:
 
 ```lua
-local bind = require("rice.keys").bind
+local bind = require("scripts.keys").bind
 
 bind("SUPER + B", hl.dsp.exec_cmd("firefox"), "Open Firefox")
 bind("SUPER + SHIFT + B", hl.dsp.exec_cmd("firefox --private-window"), "Private Firefox")

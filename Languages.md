@@ -17,7 +17,7 @@ Dates follow the language too, including on the lock screen. The menu bar always
 
 ## Typing in other languages
 
-fcitx5 starts with the session (`hypr/rice/ime.lua`). **`Ctrl+Space`** turns the input method on and off:
+fcitx5 starts with the session (`hypr/scripts/ime.lua`). **`Ctrl+Space`** turns the input method on and off:
 
 - **Vietnamese** with Telex (`fcitx5-bamboo`): `chaof` → `chào`
 - **Chinese** Pinyin (`fcitx5-chinese-addons`)

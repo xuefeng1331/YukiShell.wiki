@@ -11,7 +11,7 @@ Most things are set in [[System Settings|Settings Reference]]. This page covers 
 | `~/.config/yukilock/settings.json` | where Now Playing sits on the lock screen |
 | `~/.config/yukishell/keybinds.tsv` | your shortcut changes |
 | `~/.config/yukishell/monitor-modes.tsv` | display modes you kept in *Settings → Displays* |
-| `~/.config/yukishell/cursor` | cursor theme and size, read by `hypr/rice/look.lua` at login |
+| `~/.config/yukishell/cursor` | cursor theme and size, read by `hypr/scripts/look.lua` at login |
 | `~/.config/hypr-yukishell/env` | your environment variables |
 | `~/.local/share/icons` | cursor themes added in *Settings → Cursor* |
 | `~/.local/state/hypr-yukishell/YukiShell.log` | the shell's log |
@@ -23,15 +23,15 @@ The JSON files are written by the shell. Edit them only while it's stopped, or y
 
 | File | What |
 | --- | --- |
-| `hypr/rice/monitor.lua` | your monitor (change this before your first login) |
-| `hypr/rice/theme.lua` | the Catppuccin Mocha palette |
-| `hypr/rice/look.lua` | gaps, borders, blur, animations, the cursor, Qt / GTK environment |
-| `hypr/rice/input.lua` | keyboard, mouse, touchpad |
-| `hypr/rice/ime.lua` | fcitx5 |
-| `hypr/rice/keys.lua` | the `bind()` helper behind *Keyboard Shortcuts* |
-| `hypr/rice/binds.lua` | window and workspace keys |
-| `hypr/rice/rules.lua` | window rules (including "open new windows floating") |
-| `hypr/rice/shell.lua` | starts YukiShell, its keys, the lock key, the polkit agent |
+| `hypr/scripts/monitor.lua` | your monitor (change this before your first login) |
+| `hypr/scripts/theme.lua` | the Catppuccin Mocha palette |
+| `hypr/scripts/look.lua` | gaps, borders, blur, animations, the cursor, Qt / GTK environment |
+| `hypr/scripts/input.lua` | keyboard, mouse, touchpad |
+| `hypr/scripts/ime.lua` | fcitx5 |
+| `hypr/scripts/keys.lua` | the `bind()` helper behind *Keyboard Shortcuts* |
+| `hypr/scripts/binds.lua` | window and workspace keys |
+| `hypr/scripts/rules.lua` | window rules (including "open new windows floating") |
+| `hypr/scripts/shell.lua` | starts YukiShell, its keys, the lock key, the polkit agent |
 | `kitty/kitty.conf`, `fish/`, `fastfetch/`, `btop/`, `cava/` | the apps' configs |
 | `gtk-3.0/`, `gtk-4.0/`, `qt/` | GTK and Qt themes |
 
@@ -39,7 +39,7 @@ Hyprland reloads the Lua files when you save them. `hyprctl configerrors` shows 
 
 ## Your monitor
 
-`hypr/rice/monitor.lua`:
+`hypr/scripts/monitor.lua`:
 
 ```lua
 hl.monitor({
@@ -106,6 +106,6 @@ Needs `qt6ct` and `breeze`.
 
 ## Colours
 
-The whole palette is in `hypr/rice/theme.lua`. The shell's accent colour is in *Settings → Appearance*.
+The whole palette is in `hypr/scripts/theme.lua`. The shell's accent colour is in *Settings → Appearance*.
 
 See also: [[Commands and IPC]] · [[Keybindings]]
