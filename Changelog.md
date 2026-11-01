@@ -4,6 +4,8 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- `Super+Return` opens the terminal tiled again, even with *Open windows floating* on (`Super+Shift+Return` still floats).
+
 ## [v1.7bf](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.7bf): bug fix
 
 - The `ll` / `la` / `cll` colours are now built into `ll` itself; the separate `yuki-ls` command is gone (delete the leftover `~/.local/bin/yuki-ls`).
