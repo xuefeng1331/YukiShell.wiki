@@ -4,6 +4,8 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- Removed `yuki-ls`: `ll`, `la` and `cll` are plain `ls -la` again. The prompt and the `ff` / `fff` gradient stay.
+
 ## [v1.7](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.7): the terminal and windows update
 
 Run `./install.sh` once after updating (new fish functions, `yuki-ls`, `fff` and the link handler).
