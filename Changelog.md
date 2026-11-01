@@ -4,7 +4,8 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
-- Settings: the Wallpapers heading no longer runs into its filter bar in a narrow window; the bar shrinks to fit.
+- Settings: the Wallpapers heading no longer runs into its filter bar. In a narrow window the bar moves to its own line and spans the page; otherwise it sits flush right beside the heading.
+- Settings → Wallpaper: switching "Animated wallpaper in glass" off no longer hides the switch when a picture wallpaper is set.
 - Settings: the sidebar now grows and shrinks with the window. It never gets so narrow that a pane name wraps.
 - Settings, menu-bar panels and the Clock app: switches now use your accent colour instead of green.
 - Settings → Network: removed the Download/Upload graphs (and the once-a-second traffic polling behind them).
