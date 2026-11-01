@@ -19,7 +19,7 @@ wallpaper if you want one.
 It started as a fork of [MacShell](https://github.com/0-ss/MacShell) and is now its own project, with its own config folders,
 installer and Settings app. It never reads MacShell's files or runs its updater.
 
-The current version is **v1.7**. See the [[Changelog]].
+The current version is **v1.7bf**. See the [[Changelog]].
 
 ## Start here
 

@@ -4,7 +4,9 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
-- The `ll` / `la` / `cll` colours are now built into `ll` itself; the separate `yuki-ls` command is gone.
+## [v1.7bf](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.7bf): bug fix
+
+- The `ll` / `la` / `cll` colours are now built into `ll` itself; the separate `yuki-ls` command is gone (delete the leftover `~/.local/bin/yuki-ls`).
 
 ## [v1.7](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.7): the terminal and windows update
 
