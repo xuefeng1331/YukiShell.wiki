@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Settings has one type scale**: headings, row titles, text, descriptions and captions each have one size and weight on every page, and the Reset buttons are reset icons like the sliders'.
 - **Fixed `Super+Alt+D`**: the dashboard's three windows tile again instead of piling up floating in the middle ("Open windows floating" caught them).
 - **The Dock's right-click menu** uses the same Liquid Glass as the menu bar's menus (it had an older frosted bubble).
 - **swayimg as the image viewer**: just the picture, Catppuccin colours, floating and centred, the default for pictures if a browser had them.
