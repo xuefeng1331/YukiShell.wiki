@@ -4,6 +4,11 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- Settings: the Wallpapers heading no longer runs into its filter bar in a narrow window; the bar shrinks to fit.
+- Settings: the sidebar now grows and shrinks with the window. It never gets so narrow that a pane name wraps.
+- Settings, menu-bar panels and the Clock app: switches now use your accent colour instead of green.
+- Settings → Network: removed the Download/Upload graphs (and the once-a-second traffic polling behind them).
+- Code: removed explanatory comments across the project; notes, how-to-change guidance, credits and licence lines stay.
 - **Weather icons for every condition**: cloudy, rain, fog, snow and storm hours had no icon (only sun and moon were drawn); the clouds lost their holes and notch, and the Light widget style gets darker clouds that stay visible.
 - **Settings has one type scale**: headings, row titles, text, descriptions and captions each have one size and weight on every page, and the Reset buttons are reset icons like the sliders'.
 - **Fixed `Super+Alt+D`**: the dashboard's three windows tile again instead of piling up floating in the middle ("Open windows floating" caught them).
