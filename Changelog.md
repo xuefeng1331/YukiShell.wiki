@@ -4,6 +4,8 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Widgets fit every size**: the Calendar and Weather contents fill their card with even margins on all sides (they used about 90% of it, leaving a wider gap on the right and bottom). The Calendar stretches over medium and large cards and spaces its rows by the weeks the month has; the tall Calendar lists the following weeks; the Weather widget fetches 24 hours and 16 days so tall and large cards fill with forecast rows. 4×3 and 4×4 widgets use the large layout, so the Clock and Music widgets no longer run off the edge; the tall Clock centres its digits. Without a cover, the music note lines up with the text margin.
+- **Control Center**: the music card says "No Music Playing" when no player is running.
 - **A plain music note for tracks without a cover**: the Music widget shows it instead of the playing app's icon, and both the widget and the Control Center's music card draw it without a background tile.
 - **mpv, VLC and swayimg open at 900×560**, centred, like every other floating window (they used two thirds of the screen).
 - **The audio visualizer no longer blanks on resume**: after a pause the bars carry on from where they froze instead of disappearing for a moment. The audio capture keeps running for two minutes after a pause, so resuming within that time is instant.
