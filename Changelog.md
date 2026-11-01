@@ -4,13 +4,14 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **mpv, VLC and swayimg open at 900×560**, centred, like every other floating window (they used two thirds of the screen).
 - **The audio visualizer no longer blanks on resume**: after a pause the bars carry on from where they froze instead of disappearing for a moment. The audio capture keeps running for two minutes after a pause, so resuming within that time is instant.
 - **Widget fixes**: the Music widget switches to the player you started last, even when an older one that is still playing has cover art (pausing it hands the widget back). The Clock widget is labelled with your own time zone's city (it always said "RIY") and follows the menu bar's 24-hour setting instead of always showing 12-hour time.
 - **Bug fixes**: Alt+Tab from the desktop no longer logs an error, and `Shift+Alt+Tab` from the desktop lands on the last app instead of skipping it. Dismissing a notification only lowers the unread count when that notification was unread (a stale dismiss could drop one from the lock screen). The glass knobs and lenses in Settings no longer log a shader warning on every switch.
 - **Focus follows the pointer more reliably**: with the pointer resting on the desktop, no window takes the keyboard after you minimize, hide or send away the window you were using, or switch workspaces with `Super`+number or `Super`+scroll (Alt+Tab and the Dock still focus the window you pick). A window that opens while the pointer is on the desktop now gets the keyboard; before, typing went nowhere until you moved the pointer onto it.
 - **Desktop widget margins**: widgets sit 28 px from the left and right screen edges, the same as the gap under the menu bar (the grid columns spread to fill the width instead of being centred).
 - **Music widget margins**: shuffle and repeat line up with the album art and the progress bar, so the left and right margins match the top.
-- **Floating windows are 900×560**: new windows with *Open windows floating*, `Super+Alt+Space`, floating Chromium, Dolphin and terminals, and Shift-launches from the Dock and Spotlight. File pickers, Save/Open dialogs, the YukiShell picker, Settings, mpv, VLC and swayimg keep their own sizes.
+- **Floating windows are 900×560**: new windows with *Open windows floating*, `Super+Alt+Space`, floating Chromium, Dolphin and terminals, and Shift-launches from the Dock and Spotlight. File pickers, Save/Open dialogs, the YukiShell picker, Settings keeps its own size.
 - **Dock and Spotlight choose tiled or floating**: a click or `Enter` opens the app tiled; `Shift`+click or `Shift+Enter` opens it floating (900×560, centred). The Dock's right-click menu adds *Open Floating* / *New Floating Window*.
 - `Super+Return` opens the terminal tiled again, even with *Open windows floating* on (`Super+Shift+Return` still floats).
 
