@@ -4,7 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
-- fish: the prompt and syntax highlighting now use Catppuccin Mocha with the pink accent.
+- fish: new two-line prompt with Nerd Font icons: folder, git branch (dirty state in yellow), how long a slow command took, the exit code of a failed one, and the time on the right. Syntax highlighting uses Catppuccin Mocha with the pink accent. No longer needs the fish-pure-prompt package.
 - Floating windows are now 1280x800, centred: new windows with "Open windows floating" on, and windows switched to floating with Super+Alt+Space. YukiShell Settings keeps its own size, and apps with their own rule (mpv, VLC, swayimg) keep theirs.
 - Chromium windows now always tile, even with "Open windows floating" on: Super+W, new windows, and tabs dragged out of the tab bar. Links from other apps and Super+Shift+W still open floating.
 - Links opened from other apps (terminal, Discord, Dolphin...) now open in a small floating Chromium window, like Super+Shift+W. Super+W still opens a normal one. install.sh only sets this when Chromium is your link handler.
