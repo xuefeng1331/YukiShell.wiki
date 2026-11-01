@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Desktop widget margins**: widgets sit 28 px from the left and right screen edges, the same as the gap under the menu bar (the grid columns spread to fill the width instead of being centred).
 - **Music widget margins**: shuffle and repeat line up with the album art and the progress bar, so the left and right margins match the top.
 - **Floating windows are 900×560**: new windows with *Open windows floating*, `Super+Alt+Space`, floating Chromium, Dolphin and terminals, and Shift-launches from the Dock and Spotlight. File pickers, Save/Open dialogs, the YukiShell picker, Settings, mpv, VLC and swayimg keep their own sizes.
 - **Dock and Spotlight choose tiled or floating**: a click or `Enter` opens the app tiled; `Shift`+click or `Shift+Enter` opens it floating (900×560, centred). The Dock's right-click menu adds *Open Floating* / *New Floating Window*.
