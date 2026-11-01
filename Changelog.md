@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- Links opened from other apps (terminal, Discord, Dolphin...) now open in a small floating Chromium window, like Super+Shift+W. Super+W still opens a normal one. install.sh only sets this when Chromium is your link handler.
 - Settings: the Wallpapers heading no longer runs into its filter bar. In a narrow window the bar moves to its own line and spans the page; otherwise it sits flush right beside the heading.
 - Settings → Wallpaper: "Pause behind windows" and "Animated wallpaper in glass" are always shown, but can only be switched while a live or animated wallpaper is set; with a picture they are dimmed and say why (no more switch vanishing when turned off).
 - Settings: the sidebar now grows and shrinks with the window. It never gets so narrow that a pane name wraps.
