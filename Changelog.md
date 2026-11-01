@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- Floating windows are now 1280x800, centred: new windows with "Open windows floating" on, and windows switched to floating with Super+Alt+Space. YukiShell Settings keeps its own size, and apps with their own rule (mpv, VLC, swayimg) keep theirs.
 - Chromium windows now always tile, even with "Open windows floating" on: Super+W, new windows, and tabs dragged out of the tab bar. Links from other apps and Super+Shift+W still open floating.
 - Links opened from other apps (terminal, Discord, Dolphin...) now open in a small floating Chromium window, like Super+Shift+W. Super+W still opens a normal one. install.sh only sets this when Chromium is your link handler.
 - Settings: the Wallpapers heading no longer runs into its filter bar. In a narrow window the bar moves to its own line and spans the page; otherwise it sits flush right beside the heading.
