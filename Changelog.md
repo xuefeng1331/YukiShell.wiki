@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **`yukishell sc`**: clean up snapper snapshots (keeps the newest few, asks first, rebuilds the GRUB snapshot menu).
 - **mpv and VLC open floating and centred at two thirds of the screen** (a 4K video used to open them bigger than the screen; VLC also grew to the video's size once it played). Run `./install.sh` once so VLC keeps that size.
 
 ## [v1.6](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.6): dark, white and tidy

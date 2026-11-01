@@ -7,6 +7,7 @@
 | `yuki-start` | starts YukiShell for the session and keeps it running (restarts it after a crash, gives up after several crashes in a row). Hyprland runs it at login. |
 | `yuki-restart` | restarts the shell cleanly. Use this (or `Super+Shift+R`), never `qs kill`. |
 | `yukishell stats` | what the shell uses: CPU, RAM, GPU, video memory, helpers, caches. See [[Game Mode and Performance]]. |
+| `yukishell sc` | snapshot clean-up for snapper: keeps the newest 4 (a before / after pair stays together), deletes the rest after you confirm, then rebuilds the GRUB snapshot menu. `-n` only shows, `-k N` keeps N, `--keep-id NUM` keeps one more, `--limit N` sets snapper's own limit, `-y` doesn't ask. Asks for your password through sudo. |
 | `yukishell version` | the installed version |
 | `yuki-brightness` | brightness up / down for laptops and external monitors (DDC/CI) |
 
