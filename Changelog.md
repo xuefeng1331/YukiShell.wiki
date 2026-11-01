@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Weather icons for every condition**: cloudy, rain, fog, snow and storm hours had no icon (only sun and moon were drawn); the clouds lost their holes and notch, and the Light widget style gets darker clouds that stay visible.
 - **Settings has one type scale**: headings, row titles, text, descriptions and captions each have one size and weight on every page, and the Reset buttons are reset icons like the sliders'.
 - **Fixed `Super+Alt+D`**: the dashboard's three windows tile again instead of piling up floating in the middle ("Open windows floating" caught them).
 - **The Dock's right-click menu** uses the same Liquid Glass as the menu bar's menus (it had an older frosted bubble).
