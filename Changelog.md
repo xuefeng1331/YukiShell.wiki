@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- ll / la / cll: folders in blue, executables in pink, other files in a blue-to-pink gradient (yuki-ls). ff and fff show the info box in the same horizontal gradient. All fish aliases (cl, ff, sysup, clock, cmatrix, pipes, cbonsai...) and fff are now in the repo; install.sh links every fish function.
 - fish: new two-line prompt with Nerd Font icons: folder, git branch (dirty state in yellow), how long a slow command took, the exit code of a failed one, and the time on the right. Syntax highlighting uses Catppuccin Mocha with the pink accent. No longer needs the fish-pure-prompt package.
 - Floating windows are now 1280x800, centred: new windows with "Open windows floating" on, and windows switched to floating with Super+Alt+Space. YukiShell Settings keeps its own size, and apps with their own rule (mpv, VLC, swayimg) keep theirs.
 - Chromium windows now always tile, even with "Open windows floating" on: Super+W, new windows, and tabs dragged out of the tab bar. Links from other apps and Super+Shift+W still open floating.
