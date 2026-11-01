@@ -110,6 +110,12 @@ with it: they're in `hypr/scripts/binds.lua` now.
 
 Your Light / Dark / Auto choice is gone (YukiShell is dark only now); everything else in your settings carries over.
 
+### From v1.6 to v1.7
+
+Run `./install.sh` once after pulling. It links the new fish functions (the prompt, `ll`/`la`/`cll` colours, the aliases),
+`yuki-ls` and `fff` into `~/.local/bin`, and, if Chromium opens your links, makes links from other apps open in a small
+floating window. Fish functions you already had under the same names are kept as `name.fish.pre-rice`.
+
 ## Uninstalling
 
 1. Delete the symlinks `install.sh` created (they all point into `~/hypr-yukishell`):
