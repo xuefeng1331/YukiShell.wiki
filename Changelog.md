@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Scroll the menu bar for brightness and volume**: scrolling the empty space left of the workspace numbers changes the screen brightness, right of them the volume (5% per notch, with the on-screen indicator).
 - **Keyboard shortcuts in Settings**: every shortcut is listed, including the ones that were hidden (the other arrows and workspace numbers of a group, Pseudo-tile, the mouse and scroll-wheel binds, and the volume, brightness and media keys). They are grouped into Apps, Windows, Focus and Workspaces, YukiShell, Screenshots and Recording, Media and Hardware, and System, and the keys sit in three aligned columns. In your own binds, `section("Name")` starts a new group and binds that share a description are shown as one row.
 - **Widgets fit every size**: the Calendar and Weather contents fill their card with even margins on all sides (they used about 90% of it, leaving a wider gap on the right and bottom). The Calendar stretches over medium and large cards and spaces its rows by the weeks the month has; the tall Calendar lists the following weeks; the Weather widget fetches 24 hours and 16 days so tall and large cards fill with forecast rows. 4×3 and 4×4 widgets use the large layout, so the Clock and Music widgets no longer run off the edge; the tall Clock centres its digits. Without a cover, the music note lines up with the text margin.
 - **Control Center**: the music card says "No Music Playing" when no player is running.
