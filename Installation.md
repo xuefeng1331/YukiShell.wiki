@@ -45,6 +45,7 @@ Each package turns on a feature. If one is missing, that feature switches itself
 | `fcitx5`, `fcitx5-bamboo`, `fcitx5-chinese-addons` | Vietnamese and Chinese typing |
 | `python-gobject` | the input method icon on the menu bar follows `Ctrl+Space` right away |
 | `dolphin`, `chromium` | the default file manager and browser (`Super+E`, `Super+W`) |
+| `swayimg` | the image viewer: pictures open with just the picture, floating and centred |
 | `python-numpy` | used once, to generate the UI sound effects |
 | `cmake` + Qt 6 development files | building the YukiVideo plugin (one video decoder for all the glass) |
 

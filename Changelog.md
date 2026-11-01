@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **swayimg as the image viewer**: just the picture, Catppuccin colours, floating and centred, the default for pictures if a browser had them.
 - **Dolphin's *Open With* lists your apps again**: install.sh adds the app menu file KDE apps need outside Plasma.
 - **`Super+Shift+Q` force quits** the focused window (kills an app that stopped responding).
 - **`yukishell sc`**: clean up snapper snapshots (keeps the newest few, asks first, rebuilds the GRUB snapshot menu).

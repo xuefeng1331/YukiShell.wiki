@@ -51,6 +51,11 @@ They use your login shell. `chsh -s /usr/bin/fish` to change it, then restart th
 *Open Terminal* (`Shift+F4`, or right-click a folder) opens kitty in that folder. The terminal **panel** inside Dolphin (`F4`) can only be
 Konsole: Dolphin embeds Konsole's terminal component, and no other terminal can be embedded. Install `konsole` if you want that panel.
 
+**Pictures open in a browser or an image editor.**
+Install `swayimg` and run `./install.sh` again: pictures then open in swayimg, floating and centred, with nothing but the picture.
+`←` / `→` go through the folder, scroll zooms, `Enter` shows thumbnails, `F` is full screen, `T` shows file info, `Esc` closes.
+Its settings are in `swayimg/init.lua` in the repo (linked to `~/.config/swayimg/init.lua`).
+
 **Dolphin's *Open With* has no apps to choose from** (only a name box, and typing a name says it isn't found).
 KDE apps get their list of installed apps from an app menu file that Plasma ships and Hyprland doesn't. `./install.sh` links one to
 `~/.config/menus/applications.menu`; run it once more if you installed before this fix. If an app you just installed is missing,
