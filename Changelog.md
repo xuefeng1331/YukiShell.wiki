@@ -2,8 +2,9 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
-## Unreleased
+## [v1.8](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.8): the widgets and shortcuts update
 
+- **The brightness and volume indicator** uses the same Liquid Glass as the menu bar's popups, with an icon and bar that follow the light and dark themes.
 - **Scroll the menu bar for brightness and volume**: scrolling the empty space left of the workspace numbers changes the screen brightness, right of them the volume (5% per notch, with the on-screen indicator).
 - **Keyboard shortcuts in Settings**: every shortcut is listed, including the ones that were hidden (the other arrows and workspace numbers of a group, Pseudo-tile, the mouse and scroll-wheel binds, and the volume, brightness and media keys). They are grouped into Apps, Windows, Focus and Workspaces, YukiShell, Screenshots and Recording, Media and Hardware, and System, and the keys sit in three aligned columns. In your own binds, `section("Name")` starts a new group and binds that share a description are shown as one row.
 - **Widgets fit every size**: the Calendar and Weather contents fill their card with even margins on all sides (they used about 90% of it, leaving a wider gap on the right and bottom). The Calendar stretches over medium and large cards and spaces its rows by the weeks the month has; the tall Calendar lists the following weeks; the Weather widget fetches 24 hours and 16 days so tall and large cards fill with forecast rows. 4×3 and 4×4 widgets use the large layout, so the Clock and Music widgets no longer run off the edge; the tall Clock centres its digits. Without a cover, the music note lines up with the text margin.
@@ -16,7 +17,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 - **Focus follows the pointer more reliably**: with the pointer resting on the desktop, no window takes the keyboard after you minimize, hide or send away the window you were using, or switch workspaces with `Super`+number or `Super`+scroll (Alt+Tab and the Dock still focus the window you pick). A window that opens while the pointer is on the desktop now gets the keyboard; before, typing went nowhere until you moved the pointer onto it.
 - **Desktop widget margins**: widgets sit 28 px from the left and right screen edges, the same as the gap under the menu bar (the grid columns spread to fill the width instead of being centred).
 - **Music widget margins**: shuffle and repeat line up with the album art and the progress bar, so the left and right margins match the top.
-- **Floating windows are 900×560**: new windows with *Open windows floating*, `Super+Alt+Space`, floating Chromium, Dolphin and terminals, and Shift-launches from the Dock and Spotlight. File pickers, Save/Open dialogs, the YukiShell picker, Settings keeps its own size.
+- **Floating windows are 900×560**: new windows with *Open windows floating*, `Super+Alt+Space`, floating Chromium, Dolphin and terminals, and Shift-launches from the Dock and Spotlight. File pickers, Save/Open dialogs, the YukiShell picker and Settings keep their own sizes.
 - **Dock and Spotlight choose tiled or floating**: a click or `Enter` opens the app tiled; `Shift`+click or `Shift+Enter` opens it floating (900×560, centred). The Dock's right-click menu adds *Open Floating* / *New Floating Window*.
 - `Super+Return` opens the terminal tiled again, even with *Open windows floating* on (`Super+Shift+Return` still floats).
 
