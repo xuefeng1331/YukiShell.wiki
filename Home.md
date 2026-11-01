@@ -9,6 +9,8 @@
 
 ---
 
+<p align="center"><img src="https://raw.githubusercontent.com/xuefeng1331/YukiShell/main/docs/screenshots/dashboard.png" alt="The YukiShell dashboard"></p>
+
 **YukiShell** is a complete Hyprland desktop: a menu bar, Dock, Spotlight, Control Center, desktop widgets, notifications and a
 System Settings app, all drawn in *Liquid Glass*, plus **YukiLock**, its lock screen. It comes with matching Catppuccin Mocha configs
 for Hyprland (Lua), kitty, fish, fastfetch, btop, cava, GTK 3/4 and Qt apps. Mauve and pink accents, a lot of glass, and an animated
