@@ -19,8 +19,6 @@ installer and Settings app. It never reads MacShell's files or runs its updater.
 
 The current version is **v1.6**. See the [[Changelog]].
 
-🎬 **[[Demo]]**: short clips of the desktop, menus, Control Center, Spotlight, Settings and widgets.
-
 ## Start here
 
 | | |
