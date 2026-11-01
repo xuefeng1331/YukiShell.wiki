@@ -112,7 +112,7 @@ Your Light / Dark / Auto choice is gone (YukiShell is dark only now); everything
 
 ### From v1.6 to v1.7
 
-Run `./install.sh` once after pulling. It links the new fish functions (the prompt and the aliases) and `fff` into
+Run `./install.sh` once after pulling. It links the new fish functions (the prompt, the `ll` colours, the aliases) and `fff` into
 `~/.local/bin`, and, if Chromium opens your links, makes links from other apps open in a small
 floating window. Fish functions you already had under the same names are kept as `name.fish.pre-rice`.
 
