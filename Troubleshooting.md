@@ -53,7 +53,7 @@ Konsole: Dolphin embeds Konsole's terminal component, and no other terminal can 
 
 **Pictures open in a browser or an image editor.**
 Install `swayimg` and run `./install.sh` again: pictures then open in swayimg, floating and centred, with nothing but the picture.
-`←` / `→` go through the folder, scroll zooms, `Enter` shows thumbnails, `F` is full screen, `T` shows file info, `Esc` closes.
+`←` / `→` go through the pictures in the folder (videos and other files are skipped), scroll zooms, `Enter` shows thumbnails, `F` is full screen, `T` shows file info, `Esc` closes.
 Its settings are in `swayimg/init.lua` in the repo (linked to `~/.config/swayimg/init.lua`).
 
 **Dolphin's *Open With* has no apps to choose from** (only a name box, and typing a name says it isn't found).
