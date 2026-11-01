@@ -51,6 +51,11 @@ They use your login shell. `chsh -s /usr/bin/fish` to change it, then restart th
 *Open Terminal* (`Shift+F4`, or right-click a folder) opens kitty in that folder. The terminal **panel** inside Dolphin (`F4`) can only be
 Konsole: Dolphin embeds Konsole's terminal component, and no other terminal can be embedded. Install `konsole` if you want that panel.
 
+**Dolphin's *Open With* has no apps to choose from** (only a name box, and typing a name says it isn't found).
+KDE apps get their list of installed apps from an app menu file that Plasma ships and Hyprland doesn't. `./install.sh` links one to
+`~/.config/menus/applications.menu`; run it once more if you installed before this fix. If an app you just installed is missing,
+run `kbuildsycoca6 --noincremental`.
+
 **Dolphin / Qt apps are light or use the wrong font.**
 Install `qt6ct` and `breeze`, run `./install.sh` again, and log out and back in (the `QT_QPA_PLATFORMTHEME` variable is set at login).
 
