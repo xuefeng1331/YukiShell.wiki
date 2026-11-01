@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Focus follows the pointer more reliably**: with the pointer resting on the desktop, no window takes the keyboard after you minimize, hide or send away the window you were using, or switch workspaces with `Super`+number or `Super`+scroll (Alt+Tab and the Dock still focus the window you pick). A window that opens while the pointer is on the desktop now gets the keyboard; before, typing went nowhere until you moved the pointer onto it.
 - **Desktop widget margins**: widgets sit 28 px from the left and right screen edges, the same as the gap under the menu bar (the grid columns spread to fill the width instead of being centred).
 - **Music widget margins**: shuffle and repeat line up with the album art and the progress bar, so the left and right margins match the top.
 - **Floating windows are 900×560**: new windows with *Open windows floating*, `Super+Alt+Space`, floating Chromium, Dolphin and terminals, and Shift-launches from the Dock and Spotlight. File pickers, Save/Open dialogs, the YukiShell picker, Settings, mpv, VLC and swayimg keep their own sizes.
