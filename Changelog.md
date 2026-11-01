@@ -4,7 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
-- **Music widget: a music note for tracks without a cover**, instead of the playing app's icon.
+- **A plain music note for tracks without a cover**: the Music widget shows it instead of the playing app's icon, and both the widget and the Control Center's music card draw it without a background tile.
 - **mpv, VLC and swayimg open at 900×560**, centred, like every other floating window (they used two thirds of the screen).
 - **The audio visualizer no longer blanks on resume**: after a pause the bars carry on from where they froze instead of disappearing for a moment. The audio capture keeps running for two minutes after a pause, so resuming within that time is instant.
 - **Widget fixes**: the Music widget switches to the player you started last, even when an older one that is still playing has cover art (pausing it hands the widget back). The Clock widget is labelled with your own time zone's city (it always said "RIY") and follows the menu bar's 24-hour setting instead of always showing 12-hour time.
