@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Dock and Spotlight choose tiled or floating**: a click or `Enter` opens the app tiled; `Shift`+click or `Shift+Enter` opens it floating (1280×800, centred). The Dock's right-click menu adds *Open Floating* / *New Floating Window*.
 - `Super+Return` opens the terminal tiled again, even with *Open windows floating* on (`Super+Shift+Return` still floats).
 
 ## [v1.7bf](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.7bf): bug fix
