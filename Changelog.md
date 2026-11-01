@@ -4,26 +4,19 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
-- ll / la / cll: folders in blue, executables in pink, other files in a blue-to-pink gradient (yuki-ls). ff and fff show the info box in the same horizontal gradient. All fish aliases (cl, ff, sysup, clock, cmatrix, pipes, cbonsai...) and fff are now in the repo; install.sh links every fish function.
-- fish: new two-line prompt with Nerd Font icons: folder, git branch (dirty state in yellow), how long a slow command took, the exit code of a failed one, and the time on the right. Syntax highlighting uses Catppuccin Mocha with the pink accent. No longer needs the fish-pure-prompt package.
-- Floating windows are now 1280x800, centred: new windows with "Open windows floating" on, and windows switched to floating with Super+Alt+Space. YukiShell Settings keeps its own size, and apps with their own rule (mpv, VLC, swayimg) keep theirs.
-- Chromium windows now always tile, even with "Open windows floating" on: Super+W, new windows, and tabs dragged out of the tab bar. Links from other apps and Super+Shift+W still open floating.
-- Links opened from other apps (terminal, Discord, Dolphin...) now open in a small floating Chromium window, like Super+Shift+W. Super+W still opens a normal one. install.sh only sets this when Chromium is your link handler.
-- Settings: the Wallpapers heading no longer runs into its filter bar. In a narrow window the bar moves to its own line and spans the page; otherwise it sits flush right beside the heading.
-- Settings → Wallpaper: "Pause behind windows" and "Animated wallpaper in glass" are always shown, but can only be switched while a live or animated wallpaper is set; with a picture they are dimmed and say why (no more switch vanishing when turned off).
-- Settings: the sidebar now grows and shrinks with the window. It never gets so narrow that a pane name wraps.
-- Settings, menu-bar panels and the Clock app: switches now use your accent colour instead of green.
-- Settings → Network: removed the Download/Upload graphs (and the once-a-second traffic polling behind them).
-- Code: removed explanatory comments across the project; notes, how-to-change guidance, credits and licence lines stay.
-- **Weather icons for every condition**: cloudy, rain, fog, snow and storm hours had no icon (only sun and moon were drawn); the clouds lost their holes and notch, and the Light widget style gets darker clouds that stay visible.
-- **Settings has one type scale**: headings, row titles, text, descriptions and captions each have one size and weight on every page, and the Reset buttons are reset icons like the sliders'.
-- **Fixed `Super+Alt+D`**: the dashboard's three windows tile again instead of piling up floating in the middle ("Open windows floating" caught them).
-- **The Dock's right-click menu** uses the same Liquid Glass as the menu bar's menus (it had an older frosted bubble).
-- **swayimg as the image viewer**: just the picture, Catppuccin colours, floating and centred, the default for pictures if a browser had them.
-- **Dolphin's *Open With* lists your apps again**: install.sh adds the app menu file KDE apps need outside Plasma.
-- **`Super+Shift+Q` force quits** the focused window (kills an app that stopped responding).
-- **`yukishell sc`**: clean up snapper snapshots (keeps the newest few, asks first, rebuilds the GRUB snapshot menu).
-- **mpv and VLC open floating and centred at two thirds of the screen** (a 4K video used to open them bigger than the screen; VLC also grew to the video's size once it played). Run `./install.sh` once so VLC keeps that size.
+## [v1.7](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.7): the terminal and windows update
+
+Run `./install.sh` once after updating (new fish functions, `yuki-ls`, `fff` and the link handler).
+
+- **New fish prompt**: Arch logo, **YukiShell** in a blue-to-pink gradient, folder, git branch, slow-command time, exit code, and the time on the right. Catppuccin Mocha syntax colours. No longer needs `fish-pure-prompt`.
+- **`ff` / `fff`** in one horizontal blue-to-pink gradient; **`ll` / `la` / `cll`** colour folders blue, programs pink, the rest in the gradient (`yuki-ls`).
+- All fish aliases and `fff` are in the repo; `install.sh` links every fish function. `warp` is no longer shipped.
+- **Floating windows are 1280×800, centred** (new windows with *Open windows floating*, and `Super+Alt+Space`); Settings, mpv, VLC and swayimg keep their sizes.
+- **Chromium always tiles**, tabs dragged out too; **links from other apps** open in a small floating Chromium window.
+- `Super+Shift+Q` force quits; mpv and VLC float at two thirds of the screen; `Super+Alt+D` tiles again.
+- Settings: one type scale, reset icons, a sidebar that follows the window width, accent-coloured switches, a Wallpaper header that no longer overlaps its filter, wallpaper switches that only work with a live wallpaper (and no longer vanish), no Network traffic graphs.
+- Weather icons for every condition; the Dock's right-click menu in Liquid Glass; swayimg as the image viewer; Dolphin's *Open With* lists apps again; `yukishell sc` cleans snapper snapshots.
+- Explanatory comments removed across the code.
 
 ## [v1.6](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.6): dark, white and tidy
 
