@@ -10,6 +10,7 @@ in the menu bar show each item's shortcut next to it.
 | `Super+W` / `Super+E` | Chromium / Dolphin (Dolphin opens tiled: full screen on an empty workspace, beside your other windows otherwise) |
 | `Super+Shift+W` / `Super+Shift+E` | floating Chromium / Dolphin, centred |
 | `Super+Q` | close window |
+| `Super+Shift+Q` | force quit: kills an app that stopped responding (also *Force Quit* in the app menu) |
 | `Super+F` | fullscreen (press again to go back) |
 | `Super+Shift+F` | maximize, keeping the bar and gaps |
 | `Super+Alt+Space` | toggle floating / tiled |
@@ -68,7 +69,7 @@ New windows open **floating and centred**. Turn that off in *Settings → Deskto
 
 ## Keys that are missing on purpose
 
-There's no shortcut to quit Hyprland, reboot, shut down or force-quit an app. Those are easy to hit by accident. They're in the
+There's no shortcut to quit Hyprland, reboot or shut down. Those are easy to hit by accident. They're in the
 menus (the logo menu, *Settings → Power*) and need a second click.
 
 ## Changing shortcuts

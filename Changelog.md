@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **`Super+Shift+Q` force quits** the focused window (kills an app that stopped responding).
 - **`yukishell sc`**: clean up snapper snapshots (keeps the newest few, asks first, rebuilds the GRUB snapshot menu).
 - **mpv and VLC open floating and centred at two thirds of the screen** (a 4K video used to open them bigger than the screen; VLC also grew to the video's size once it played). Run `./install.sh` once so VLC keeps that size.
 
