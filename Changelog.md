@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Smoother workspace switching**: switching workspaces (or moving the pointer between windows) no longer makes the shell ask Hyprland for every window 60 times a second for 1.5 seconds; a few quick checks do the job. The audio visualizers stop working while they are hidden (closed Control Center, the unused Music widget layout) or while windows cover the desktop, so the shell's main thread uses about 4% of a core instead of 24% while music plays.
 - **The menu bar's menus animate like its other popups**: Apple, the app menu, File, Edit, View, Window and Help grow out of their title when opened and shrink back into it when closed, instead of a quick fade.
 
 ## [v1.8](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.8): the widgets and shortcuts update
