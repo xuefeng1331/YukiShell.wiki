@@ -4,6 +4,7 @@ To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
 ## Unreleased
 
+- **Games**: automatic Game Mode only starts for a game in real fullscreen, so a windowed (maximized) game no longer turns off the workspace-switch animations. Steam games and gamescope tile instead of opening at the 900×560 floating size, even with *Open windows floating* on. Steam games show their name and icon (e.g. "Wuthering Waves") in the menu bar, Dock and window bar instead of `steam_app_…`.
 - **Smoother workspace switching**: switching workspaces (or moving the pointer between windows) no longer makes the shell ask Hyprland for every window 60 times a second for 1.5 seconds; a few quick checks do the job. The audio visualizers stop working while they are hidden (closed Control Center, the unused Music widget layout) or while windows cover the desktop, so the shell's main thread uses about 4% of a core instead of 24% while music plays.
 - **The menu bar's menus animate like its other popups**: Apple, the app menu, File, Edit, View, Window and Help grow out of their title when opened and shrink back into it when closed, instead of a quick fade.
 
