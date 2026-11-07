@@ -2,6 +2,10 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
+## Unreleased
+
+- **The menu bar's menus animate like its other popups**: Apple, the app menu, File, Edit, View, Window and Help grow out of their title when opened and shrink back into it when closed, instead of a quick fade.
+
 ## [v1.8](https://github.com/xuefeng1331/YukiShell/releases/tag/v1.8): the widgets and shortcuts update
 
 - **The brightness and volume indicator** uses the same Liquid Glass as the menu bar's popups, with an icon and bar that follow the light and dark themes.
