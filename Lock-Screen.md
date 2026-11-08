@@ -31,6 +31,8 @@ installed even though you don't run hyprlock itself.
 | --- | --- |
 | Wallpaper | its own wallpaper, or *Use Desktop Wallpaper* |
 | Now Playing position | where the player sits (above the password field by default, or under the clock); you can also drag it on the lock screen |
+| Lock automatically | after this long without input; *Never* by default, waits while Keep Awake or Game Mode is on |
+| Turn display off | the same, for the display; any key or mouse movement wakes it |
 | Album background when the cover is enlarged | |
 | Show notifications | |
 | 24-hour clock | shared with the menu bar |

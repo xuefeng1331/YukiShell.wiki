@@ -8,6 +8,7 @@
 | `yuki-restart` | restarts the shell cleanly. Use this (or `Super+Shift+R`), never `qs kill`. |
 | `yukishell stats` | what the shell uses: CPU, RAM, GPU, video memory, helpers, caches. See [[Game Mode and Performance]]. |
 | `yukishell sc` | snapshot clean-up for snapper: keeps the newest 4 (a before / after pair stays together), deletes the rest after you confirm, then rebuilds the GRUB snapshot menu. `-n` only shows, `-k N` keeps N, `--keep-id NUM` keeps one more, `--limit N` sets snapper's own limit, `-y` doesn't ask. Asks for your password through sudo. |
+| `yukishell update` | downloads the latest version, installs anything new and restarts the shell |
 | `yukishell version` | the installed version |
 | `yuki-brightness` | brightness up / down for laptops and external monitors (DDC/CI) |
 

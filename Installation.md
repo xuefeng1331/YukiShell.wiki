@@ -101,12 +101,14 @@ Then log out and back into Hyprland. The shell starts by itself: `yuki-start` ke
 
 ## Updating
 
+Run `yukishell update`, or press *Update* in *Settings → About*. It downloads the latest version, installs anything new and restarts the shell.
+
+From v1.9 or older, update once by hand:
+
 ```sh
 cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart
 ```
 
-- `hyprctl reload` picks up new shortcuts and the cursor settings; `yuki-restart` restarts the shell.
-- If the release notes say new files were added, run `./install.sh` again.
 - After a Qt update, run `tools/build-plugins` again.
 
 ### From v1.5 or older to v1.6
@@ -126,14 +128,8 @@ floating window. Fish functions you already had under the same names are kept as
 
 ## Uninstalling
 
-1. Delete the symlinks `install.sh` created (they all point into `~/hypr-yukishell`):
-
-   ```sh
-   find ~/.config ~/.local/bin ~/.local/share/color-schemes -maxdepth 3 -lname "$HOME/hypr-yukishell/*" -print
-   ```
-
-   Check the list, then remove those links.
-2. Rename the `*.pre-rice` files back to their original names (and `hyprland.lua.pre-rice` back to `hyprland.lua`).
+1. Run `~/hypr-yukishell/install.sh --uninstall`. It removes the links that point into the repo and puts your `*.pre-rice` files back. Packages stay installed.
+2. Log out of the session.
 3. Your YukiShell settings live in `~/.config/yukibar`, `yukidock`, `yukishell`, `yukilock` and `yukiwidgets`. Delete them if you
    don't want to keep them.
 

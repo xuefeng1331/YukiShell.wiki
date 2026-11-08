@@ -1,6 +1,15 @@
 The highlights of each release. The full notes are on the [Releases page](https://github.com/xuefeng1331/YukiShell/releases).
 
-To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
+To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
+
+## v2.0
+
+- **Lock automatically and turn the display off** after a set time without input (*Settings → Lock Screen*). Off by default; both wait while Keep Awake or Game Mode is on.
+- **Keyboard layout picker** in *Settings → Keyboard*.
+- **`yukishell update`** and an *Update* button in *Settings → About*.
+- **`./install.sh --uninstall`** removes YukiShell's links and restores your old files.
+- **New shortcuts**: `Super+Tab` (previous workspace), `Super+/` (every shortcut), `Super+Shift+S` (screenshot a region).
+- A welcome message on first run.
 
 ## v1.9
 
