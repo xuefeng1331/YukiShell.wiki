@@ -2,8 +2,14 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
-## Unreleased
+## v1.9
 
+- **Two-step installer**: download `install.sh` and run it. It installs every package itself (repositories and AUR), sets up a machine with no Hyprland config, and asks for your password once.
+- **Lock screen on a system without hyprlock**: the lock screen authenticated through hyprlock's PAM file, so without the hyprlock package a locked session could not be unlocked. It now uses `login`. `Super+L` also works while locked, to bring back a crashed lock screen.
+- **Glass captures recover**: a window that resized or went full screen stopped showing in the glass until the shell restarted; the capture now restarts by itself.
+- **Monitors plugged in later** get the wallpaper (still and video). Settings is centred at its scaled size on small screens.
+- **New installs**: a default wallpaper, and the terminal, Dolphin and Chromium in the Dock. The monitor is no longer pinned to one output, and fastfetch no longer points at a missing picture.
+- `Super+Shift+Tab` could turn a window invisible; the menu bar background blur rule is now included.
 - **Window drag to a workspace, polished**: the window turns into its icon through a live snapshot that first covers it exactly, so there is no flash, no double image and no fade-in when it comes back. Fullscreen and maximized windows arrive on the new workspace the way they were, tiled windows keep tiling, and pinned windows get a plain drag. The drag now grabs the same window Hyprland moves, even where windows overlap. A window is never left invisible: not when its app closes mid-drag, Hyprland reloads its config, or the shell restarts.
 - **Drag a window to a workspace**: while moving a window with *Super + left button*, hold it over a workspace number in the menu bar. The window turns into its app icon and the number lights up; let go to send the window there (a floating window keeps its old position). Move off the number to get the window back.
 - **Three glass styles**: *Settings → Menu Bar → Menu Bar style* and *Desktop & Dock → Dock style* choose **Normal** (a plain panel), **Acrylic** (a frosted blur of what is behind, without refraction) or **Liquid Glass**. Acrylic replaces *Normal Blur*, which only tinted the panels without blurring them. The style covers the menus, popovers, Control Center, notifications, Spotlight, the window switcher, the wallpaper picker and the menu bar itself; Settings, Clock, About and the file picker are solid in Normal and see-through over Hyprland's window blur otherwise, and the Clock alarm banner gets Hyprland's blur. The screenshot tool's size label and hint are glass instead of black pills.

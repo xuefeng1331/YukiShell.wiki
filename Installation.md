@@ -1,5 +1,5 @@
 YukiShell is built and tested on **CachyOS** with **Hyprland 0.57** (Lua config), **Quickshell 0.3.2** (Qt 6) and an
-**NVIDIA** card. Other Arch-based distros should work. Package names on this page are the Arch ones.
+**NVIDIA** card. Other Arch-based distros should work. Package names on this page are the Arch ones, and **the installer installs them all for you**; the lists are here so you know what each one is for.
 
 ## Requirements
 
@@ -54,10 +54,18 @@ Each package turns on a feature. If one is missing, that feature switches itself
 
 ## Installing
 
+Two steps:
+
 ```sh
-git clone https://github.com/xuefeng1331/YukiShell.git ~/hypr-yukishell
-cd ~/hypr-yukishell && ./install.sh
+curl -LO https://github.com/xuefeng1331/YukiShell/raw/main/install.sh
+bash install.sh
 ```
+
+The installer downloads YukiShell to `~/hypr-yukishell`, updates the system, installs every package on this page (the AUR ones through
+`paru` or `yay`, and it builds `yay` if you have neither), links the configs and creates `~/.config/hypr/hyprland.lua`. It asks for your
+password once. A package that can't be installed is skipped and listed at the end.
+
+If you'd rather clone it yourself, `git clone https://github.com/xuefeng1331/YukiShell.git ~/hypr-yukishell`, then run `./install.sh` in that folder.
 
 What `install.sh` does:
 
