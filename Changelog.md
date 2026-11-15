@@ -2,6 +2,14 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
+## Unreleased
+
+- **Installer: say yes and wait.** It explains what it's about to do and asks once, asks how you want to log in when you have no login
+  screen (SDDM, or Hyprland starting by itself on the text console), keeps sudo alive through long AUR builds, and offers to restart at
+  the end. `--yes` asks nothing.
+- **Drag a window to a workspace**: the icon stays steady while gliding across the numbers, the dropped window no longer flashes on the
+  menu bar glass, the window growing back from its icon stays under the menu bar, and the glass follows it while it changes size.
+
 ## v2.0
 
 - **Lock automatically and turn the display off** after a set time without input (*Settings → Lock Screen*). Off by default; both wait while Keep Awake or Game Mode is on.

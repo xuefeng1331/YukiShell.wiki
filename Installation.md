@@ -62,8 +62,9 @@ bash install.sh
 ```
 
 The installer downloads YukiShell to `~/hypr-yukishell`, updates the system, installs every package on this page (the AUR ones through
-`paru` or `yay`, and it builds `yay` if you have neither), links the configs and creates `~/.config/hypr/hyprland.lua`. It asks for your
-password once. A package that can't be installed is skipped and listed at the end.
+`paru` or `yay`, and it builds `yay` if you have neither), links the configs and creates `~/.config/hypr/hyprland.lua`. You say yes,
+pick how you want to log in, type your password once and wait a few minutes; at the end it offers to restart. A package that can't be
+installed is skipped and listed at the end.
 
 If you'd rather clone it yourself, `git clone https://github.com/xuefeng1331/YukiShell.git ~/hypr-yukishell`, then run `./install.sh` in that folder.
 
@@ -80,24 +81,18 @@ What `install.sh` does:
 
 It's safe to run again any time. To only check what's missing: `./install.sh --doctor`.
 
-## Before you log in
+## After the restart
 
-Two files are personal to the maintainer's machine:
+If you had no login screen, the installer asked how you want to get in:
 
-- **`hypr/scripts/monitor.lua`**: pinned to `HDMI-A-1` at 1920×1080@100. Put your own output in; `hyprctl monitors` lists the names.
+- **SDDM**: it installed and turned on the SDDM login screen. Log in there.
+- **Text console**: log in on the first text console (tty1) and Hyprland starts by itself.
+- **Neither**: log in and type `start-hyprland`.
 
-  ```lua
-  hl.monitor({
-      output   = "DP-1",
-      mode     = "2560x1440@144",
-      position = "0x0",
-      scale    = 1,
-  })
-  ```
+If you already had a login screen, pick **Hyprland** in its session menu once; it remembers it after that. The shell starts by
+itself: `yuki-start` keeps it running and restarts it if it crashes.
 
-- **`fastfetch/config.jsonc`**: `logo.source` points at a picture that isn't in the repo. Change it or delete the line.
-
-Then log out and back into Hyprland. The shell starts by itself: `yuki-start` keeps it running and restarts it if it crashes.
+`./install.sh --yes` skips every question, leaves the login setup alone and doesn't restart.
 
 ## Updating
 
@@ -128,7 +123,7 @@ floating window. Fish functions you already had under the same names are kept as
 
 ## Uninstalling
 
-1. Run `~/hypr-yukishell/install.sh --uninstall`. It removes the links that point into the repo and puts your `*.pre-rice` files back. Packages stay installed.
+1. Run `~/hypr-yukishell/install.sh --uninstall`. It removes the links that point into the repo and the text-console autostart, and puts your `*.pre-rice` files back. Packages stay installed.
 2. Log out of the session.
 3. Your YukiShell settings live in `~/.config/yukibar`, `yukidock`, `yukishell`, `yukilock` and `yukiwidgets`. Delete them if you
    don't want to keep them.
