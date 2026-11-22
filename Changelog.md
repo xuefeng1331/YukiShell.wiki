@@ -10,8 +10,9 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 - **Dock**: unread badges and progress bars (apps that use the Unity launcher API), a bounce when an app needs you, a Downloads stack,
   and the apps you used last.
 - **Desktop icons**: the files on your desktop, with folder colours, renaming and a quick preview (*Settings → Desktop & Dock*).
-- **Folder pictures**: *Folder Icon…* in a folder's right-click menu can give it any picture (*Choose Picture…*) or the picture or
-  icon of a file inside it (*From This Folder*). *Default* puts the normal folder back.
+- **Folder pictures**: *Folder Icon…* in a folder's right-click menu can give it any picture (*Choose Picture…*) or the picture, video
+  still or icon of a file inside it (*From This Folder*). *Default* puts the normal folder back. Folder symbols and colours now come
+  from Papirus-style icon packs too.
 - **Move & Resize**: tile a window into a half, a quarter, fill the screen or centre it, from the **Window** menu,
   `Super+Ctrl+Alt+Arrows`, `Super+Ctrl+F` / `C` / `R`, or the green button of the new window buttons (*Settings → Desktop & Dock →
   Window buttons*, off by default).
