@@ -13,6 +13,8 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 - **Folder pictures**: *Folder Icon…* in a folder's right-click menu can give it any picture (*Choose Picture…*) or the picture, video
   still or icon of a file inside it (*From This Folder*). *Default* puts the normal folder back. Folder symbols and colours now come
   from Papirus-style icon packs too.
+- **Desktop sheets open above your windows** (Rename, Quick Preview, Folder Icon, Folder Emoji, Add Folder): they used to open behind
+  any window covering the middle of the screen. `Escape` closes any of them, and they step aside while their file dialog is open.
 - **Move & Resize**: tile a window into a half, a quarter, fill the screen or centre it, from the **Window** menu,
   `Super+Ctrl+Alt+Arrows`, `Super+Ctrl+F` / `C` / `R`, or the green button of the new window buttons (*Settings → Desktop & Dock →
   Window buttons*, off by default).
