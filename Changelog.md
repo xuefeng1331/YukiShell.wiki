@@ -35,6 +35,8 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 - **Drag a window to a workspace**: the icon stays steady while gliding across the numbers, the dropped window no longer flashes on the
   menu bar glass, the window growing back from its icon stays under the menu bar, and the glass follows it while it changes size.
 - **The volume and brightness pop-up shows over fullscreen windows** (videos, games).
+- **Steam games skip the 900×560 floating size** of *Open windows floating*, native and Proton alike: they open the way Hyprland
+  would open them, so a game no longer starts squeezed into a small window.
 - **Smoother Dock magnification**: the glass no longer re-allocates its textures on every pointer move, and the app name bubble waits
   until the pointer rests on an icon. About half the CPU while sweeping across it, more with many pinned apps.
 - **Wi-Fi status** finds the connected network on more systems.
