@@ -11,7 +11,7 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
   menu bar glass, the window growing back from its icon stays under the menu bar, and the glass follows it while it changes size.
 - **The volume and brightness pop-up shows over fullscreen windows** (videos, games).
 - **Smoother Dock magnification**: the glass no longer re-allocates its textures on every pointer move, and the app name bubble waits
-  until the pointer rests on an icon. About 20 % less CPU while sweeping, more with many pinned apps.
+  until the pointer rests on an icon. About half the CPU while sweeping across it, more with many pinned apps.
 - **Wi-Fi status** finds the connected network on more systems.
 
 ## v2.0
