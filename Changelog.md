@@ -4,6 +4,21 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 
 ## Unreleased
 
+- **Mission Control and App Exposé** (`Super+Alt+Up` / `Super+Alt+Down`, or three fingers up / down): every window at a glance,
+  live; drag one onto a desktop at the top to move it there. *Show All Windows* in a Dock icon's menu.
+- **Spotlight finds files and folders**, with a Quick Look preview beside the results (`Ctrl+Return` shows the file in its folder).
+- **Dock**: unread badges and progress bars (apps that use the Unity launcher API), a bounce when an app needs you, a Downloads stack,
+  and the apps you used last.
+- **Desktop icons**: the files on your desktop, with folder colours, renaming and a quick preview (*Settings → Desktop & Dock*).
+- **Move & Resize**: tile a window into a half, a quarter, fill the screen or centre it, from the **Window** menu,
+  `Super+Ctrl+Alt+Arrows`, `Super+Ctrl+F` / `C` / `R`, or the green button of the new window buttons (*Settings → Desktop & Dock →
+  Window buttons*, off by default).
+- **Notification Center groups notifications by app**; click a stack to open it.
+- **Live Text** (`Super+Shift+T`): pick a part of the screen and its text is copied (needs `tesseract`).
+- **Shake the pointer to find it** (*Settings → Cursor*).
+- **A login screen that looks like the lock screen**: the installer offers it (greetd) when you have no login screen.
+- Icons that match: wired connections, Bluetooth mice, phones and speakers, a muted volume, the calculator, Users & Groups, PDFs and
+  videos on the desktop, and notifications from apps that send no icon.
 - **Installer: say yes and wait.** It explains what it's about to do and asks once, asks how you want to log in when you have no login
   screen (SDDM, or Hyprland starting by itself on the text console), keeps sudo alive through long AUR builds, and offers to restart at
   the end. `--yes` asks nothing.
