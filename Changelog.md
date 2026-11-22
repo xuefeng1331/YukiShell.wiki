@@ -19,6 +19,11 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 - **A login screen that looks like the lock screen**: the installer offers it (greetd) when you have no login screen.
 - Icons that match: wired connections, Bluetooth mice, phones and speakers, a muted volume, the calculator, Users & Groups, PDFs and
   videos on the desktop, and notifications from apps that send no icon.
+- **More Liquid Glass**: the desktop's right-click menu (now fades in, works with the keyboard and with press, drag and release), the
+  Rename, Quick Look, link, symbol and emoji sheets it opens, the Dock's app name bubbles, the Move & Resize menu, window titles in
+  Mission Control and the clock's alarm and timer banner.
+- **Fixes**: the Downloads stack's menu scrolls and has *Remove from Dock*; clicking a connected wired network opens its settings
+  instead of disconnecting it; shake to find no longer lags the system and grows and shrinks smoothly.
 - **Installer: say yes and wait.** It explains what it's about to do and asks once, asks how you want to log in when you have no login
   screen (SDDM, or Hyprland starting by itself on the text console), keeps sudo alive through long AUR builds, and offers to restart at
   the end. `--yes` asks nothing.
