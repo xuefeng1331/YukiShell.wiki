@@ -2,7 +2,7 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
-## Unreleased
+## [v2.1](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.1): the big update
 
 - **Mission Control and App Exposé** (`Super+Alt+Up` / `Super+Alt+Down`, or three fingers up / down): every window at a glance,
   live; drag one onto a desktop at the top to move it there. *Show All Windows* in a Dock icon's menu.
@@ -40,6 +40,7 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 - **Smoother Dock magnification**: the glass no longer re-allocates its textures on every pointer move, and the app name bubble waits
   until the pointer rests on an icon. About half the CPU while sweeping across it, more with many pinned apps.
 - **Wi-Fi status** finds the connected network on more systems.
+- The shell's own windows no longer show up in the Dock's recent apps.
 
 ## v2.0
 
