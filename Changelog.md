@@ -9,7 +9,11 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
   sits on a glass pill. The login screen matches.
 - **Password field**: a blinking text cursor; what you type while a wrong password is being checked is kept for the next try; the
   real reason is shown when signing in fails (for example a locked account after three wrong tries) instead of "Incorrect
-  password"; `Return` on an empty field shows where to type.
+  password"; `Return` on an empty field shows where to type. The cursor rides right behind the dots without trailing or jumping
+  over them, and comes back lit after a check.
+- **Lock screen feels like a flagship phone**: it comes in in order (clock, music, notifications one by one, then the password
+  field); a lock above the date unlatches when the password is right before the screen dissolves; the Caps Lock sign reacts the
+  moment you press the key.
 - **The login screen unlocks your keyring**, so apps no longer ask for your password again after you sign in.
 
 ## [v2.1](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.1): the big update
