@@ -2,6 +2,16 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
+## Unreleased
+
+- **Lock screen in Liquid Glass**: notifications, the timer and alarm card, the music player and the password field refract like the
+  shell's panels and follow *Settings → Appearance* (strength, rim, opacity; Acrylic gives frosted glass). "N more notifications"
+  sits on a glass pill. The login screen matches.
+- **Password field**: a blinking text cursor; what you type while a wrong password is being checked is kept for the next try; the
+  real reason is shown when signing in fails (for example a locked account after three wrong tries) instead of "Incorrect
+  password"; `Return` on an empty field shows where to type.
+- **The login screen unlocks your keyring**, so apps no longer ask for your password again after you sign in.
+
 ## [v2.1](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.1): the big update
 
 - **Mission Control and App Exposé** (`Super+Alt+Up` / `Super+Alt+Down`, or three fingers up / down): every window at a glance,
