@@ -9,6 +9,9 @@ terminals stay see-through in it.
 - **Drag** icons to reorder them.
 - Hovering an icon shows its name in a glass label (*Settings → Desktop & Dock → Show labels*).
 - Opening apps bounce while they start (*Animate opening applications*).
+- **Trash**, at the end: full or empty, it hops when something lands in it. Click it to open it in the file manager; right-click
+  for *Empty Trash* (click twice to confirm). Drop desktop icons or files from a file manager on it to throw them away.
+  *Settings → Desktop & Dock → Show Trash in the Dock*.
 
 ## Auto-hide
 

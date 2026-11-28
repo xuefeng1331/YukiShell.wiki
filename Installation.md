@@ -85,6 +85,9 @@ It's safe to run again any time. To only check what's missing: `./install.sh --d
 
 If you had no login screen, the installer asked how you want to get in:
 
+- **YukiShell's login screen**: it looks like the lock screen. With more than one account or desktop session, buttons along the
+  bottom pick them; Sleep, Restart and Shut Down are at the bottom right. After `git pull`, *Settings → Lock Screen → Login
+  screen → Update* refreshes its copy. `./install.sh --remove-login-screen` takes it away again.
 - **SDDM**: it installed and turned on the SDDM login screen. Log in there.
 - **Text console**: log in on the first text console (tty1) and Hyprland starts by itself.
 - **Neither**: log in and type `start-hyprland`.
