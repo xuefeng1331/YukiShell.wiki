@@ -22,6 +22,8 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 - **Desktop icons and widgets share one grid**, like a phone's home screen: each widget cell holds 2 x 2 icons (one when the
   icons are large), icons line up with the widgets' edges, and while you drag or resize a widget the icons under it move aside.
   An icon dropped on a widget goes to the nearest free place. Fixes icons sliding under the third column of a 3-wide Player.
+- **Desktop names like Finder's**: two lines, the last cut in the middle so the end and the extension stay
+  ("Screenshot-2026-1…59.png"); select an icon and its whole name shows on an accent pill.
 - **Trash in the Dock** (a slim bin of our own, not the icon theme's), after Downloads and Settings: it shows full or empty, hops when something lands in it, and Empty Trash
   (right-click, confirm) shakes it empty. Drop desktop icons or files from a file manager on it. *Settings → Desktop & Dock →
   Show Trash in the Dock*.
