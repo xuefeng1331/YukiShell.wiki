@@ -26,6 +26,8 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
   ("Screenshot-2026-1…59.png"); select an icon and its whole name shows on an accent pill.
 - **The Player widget's visualizer keeps moving under windows** (see-through ones show it); it rests only under a fullscreen
   window and in Gaming mode.
+- **Click away to close bar menus anywhere**: a click below an open menu (where the Dock is) or on another monitor closes it,
+  like a click beside it already did; it also works over a fullscreen window on the other monitor.
 - **Trash in the Dock** (a slim bin of our own, not the icon theme's), after Downloads and Settings: it shows full or empty, hops when something lands in it, and Empty Trash
   (right-click, confirm) shakes it empty. Drop desktop icons or files from a file manager on it. *Settings → Desktop & Dock →
   Show Trash in the Dock*.
