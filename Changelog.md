@@ -15,6 +15,21 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
   field); a lock above the date unlatches when the password is right before the screen dissolves; the Caps Lock sign reacts the
   moment you press the key.
 - **The login screen unlocks your keyring**, so apps no longer ask for your password again after you sign in.
+- **Login screen extras**: with more than one account or desktop session, Liquid Glass buttons along the bottom pick them (it
+  remembers your session); Sleep, Restart and Shut Down sit at the bottom right; each account signs in on its own keyboard
+  layout. *Settings → Lock Screen → Login screen* syncs it and updates the installed copy after you pull changes.
+  `bash install.sh --remove-login-screen` puts greetd's own settings back.
+- **Trash in the Dock**, after Downloads and Settings: it shows full or empty, hops when something lands in it, and Empty Trash
+  (right-click, confirm) shakes it empty. Drop desktop icons or files from a file manager on it. *Settings → Desktop & Dock →
+  Show Trash in the Dock*.
+- **Brightness on every monitor**: the slider and the brightness keys set every external monitor (DDC/CI) at once, each scaled to
+  its own range, and a laptop panel together with them. Plugging a monitor in or out is noticed.
+- **Your IP address in the Wi-Fi menu** next to the network and signal; wired connections in the network menu show theirs.
+- **Control Center glow**: the backdrop around the open Control Center blurs softly.
+- **Screenshots: Save on Desktop** (*Settings → Menu Bar → Screenshots*), into your real Desktop folder even when it has a
+  translated name; two screenshots in the same second no longer overwrite each other.
+- **Fixes**: `clockAppEnabled` in settings.json turns the Clock app off (a ringing alarm can still be stopped); the desktop's
+  trash fallback no longer replaces an older trashed file of the same name.
 
 ## [v2.1](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.1): the big update
 
