@@ -2,8 +2,17 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
-## Unreleased
+## [v2.2](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.2): Trash, login screen, Fill Code
 
+- **Minimise and restore the Mac way**: clicking a minimised window in the Dock, picking it in `Alt+Tab`, Spotlight or the
+  Window menu brings it back onto the desktop you're on, in front, instead of opening the minimised windows over everything.
+  A hidden window (*Hide*, `Super+Alt+S`) comes back where you hid it. Clicking an app's Dock icon takes turns through its
+  windows on screen and brings a minimised one back only when none is showing. `Super+Shift+M` and *Window → Show Minimized
+  Windows* bring all of them back. None of this moves the pointer.
+- **Fill Code**: a notification with a one-time code ("Your verification code is 123456", "G-123456", "123 456") gets a
+  *Fill Code* button that types the code into the box you were typing in and copies it (marked sensitive, so clipboard
+  history skips it).
+- **A lighter Dock in dark mode**: smoky grey glass instead of near-black, so it still reads as glass over dark wallpapers.
 - **Lock screen in Liquid Glass**: notifications, the timer and alarm card, the music player and the password field refract like the
   shell's panels and follow *Settings → Appearance* (strength, rim, opacity; Acrylic gives frosted glass). "N more notifications"
   sits on a glass pill. The login screen matches.
@@ -38,7 +47,10 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 - **Screenshots: Save on Desktop** (*Settings → Menu Bar → Screenshots*), into your real Desktop folder even when it has a
   translated name; two screenshots in the same second no longer overwrite each other.
 - **Fixes**: `clockAppEnabled` in settings.json turns the Clock app off (a ringing alarm can still be stopped); the desktop's
-  trash fallback no longer replaces an older trashed file of the same name.
+  trash fallback no longer replaces an older trashed file of the same name. A window that opens while the pointer rests on the
+  desktop (Settings with `Super+Z`, for one) no longer pulls the pointer into its middle, where your next click would land. Windows
+  on the minimised or hidden workspace count again for the Dock's auto-hide, the menu bar's look, `Super+Alt+S` and
+  `Super+Shift+Tab` (Hyprland 0.57 gives those workspaces no number).
 
 ## [v2.1](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.1): the big update
 

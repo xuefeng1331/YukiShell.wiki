@@ -43,6 +43,7 @@ Everything below is `qs -c YukiShell ipc call <target> <function> [arguments]`. 
 | `switcher` | `next`, `prev`, `commit`, `cancel` (the `Alt+Tab` switcher) |
 | `about` | `toggle`, `open`, `close` |
 | `clock` | `open`, `tab <name>`, `stop`, `snooze` |
+| `windows` | `raise <address>` (focus a window, bringing it back if minimised or hidden), `restore <minimized\|hidden>` (bring all of them back) |
 | `glass` | `captures <true\|false>` (live window captures for the glass) |
 
 The lock screen is a separate config:

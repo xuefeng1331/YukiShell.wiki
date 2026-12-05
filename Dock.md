@@ -4,7 +4,8 @@ terminals stay see-through in it.
 
 ## Using it
 
-- **Click** an app to open it, or to focus its window if it's already running. Running apps have a dot under them.
+- **Click** an app to open it, or to focus its window if it's already running; with several windows, each click brings the next
+  one forward. A minimised window comes back onto this desktop when the app has none showing. Running apps have a dot under them.
 - **Right-click** an app for its menu: its open windows (the active one ticked), *Keep in Dock* / *Remove from Dock*, *New Window* (or *Open*) and *Quit*.
 - **Drag** icons to reorder them.
 - Hovering an icon shows its name in a glass label (*Settings → Desktop & Dock → Show labels*).
