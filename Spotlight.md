@@ -30,7 +30,7 @@ Picking an entry copies it and pastes it into the app you were in (terminals get
 
 ## Using another launcher
 
-To use rofi, fuzzel or another launcher instead, set it in `~/.config/yukibar/settings.json`:
+To use rofi, fuzzel or another launcher instead, set it in `~/.config/hypr-yukishell/yukibar/settings.json`:
 
 ```json
 { "launcher": "fuzzel" }

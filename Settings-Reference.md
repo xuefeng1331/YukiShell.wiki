@@ -22,7 +22,7 @@ You can open a pane directly: `qs -c YukiShell ipc call settings pane displays` 
 | **Power** (or **Battery**) `battery` | battery level, energy mode, CPU model / governor / clock / load / temperature, GPU load / temperature / memory / power draw (NVIDIA), uptime, Keep Awake, Game Mode, Sleep / Restart / Shut Down (click twice) |
 
 **Changing the resolution:** a new mode goes back by itself after 15 seconds unless you press **Keep**, so a mode your screen can't
-show can't lock you out. Kept modes are saved in `~/.config/yukishell/monitor-modes.tsv` and applied at every start.
+show can't lock you out. Kept modes are saved in `~/.config/hypr-yukishell/yukishell/monitor-modes.tsv` and applied at every start.
 
 ## Desktop
 

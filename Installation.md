@@ -128,7 +128,7 @@ floating window. Fish functions you already had under the same names are kept as
 
 1. Run `~/hypr-yukishell/install.sh --uninstall`. It removes the links that point into the repo and the text-console autostart, and puts your `*.pre-rice` files back. Packages stay installed.
 2. Log out of the session.
-3. Your YukiShell settings live in `~/.config/yukibar`, `yukidock`, `yukishell`, `yukilock` and `yukiwidgets`. Delete them if you
+3. Your YukiShell settings live in `~/.config/hypr-yukishell/yukibar`, `yukidock`, `yukishell`, `yukilock` and `yukiwidgets`. Delete them if you
    don't want to keep them.
 
 See also: [[Configuration Files]] · [[Compatibility]] · [[Troubleshooting]]

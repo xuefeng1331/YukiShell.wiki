@@ -81,7 +81,7 @@ menus (the logo menu, *Settings → Power*) and need a second click.
 *System Settings → Keyboard → Keyboard Shortcuts*: click a shortcut, press the new keys. *Reset* puts one back; *Reset All Shortcuts*
 returns to the rice's defaults.
 
-Changes are saved in `~/.config/yukishell/keybinds.tsv`, one line per shortcut, with the name and the keys separated by a tab.
+Changes are saved in `~/.config/hypr-yukishell/yukishell/keybinds.tsv`, one line per shortcut, with the name and the keys separated by a tab.
 Leave the keys empty to turn a shortcut off:
 
 ```

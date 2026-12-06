@@ -2,28 +2,31 @@ Most things are set in [[System Settings|Settings Reference]]. This page covers 
 
 ## Where your settings are
 
+Everything is in one folder, `~/.config/hypr-yukishell/` (*Settings → About → Shell settings* opens it). Older versions kept
+these folders straight in `~/.config/`: the shell moves them in by itself and leaves a link at the old place.
+
 | Path | What |
 | --- | --- |
-| `~/.config/yukibar/settings.json` | most settings: menu bar, Spotlight, Control Center, notifications, Focus, sound, input, cursor, lock screen look, glass, language |
-| `~/.config/yukidock/settings.json` | the Dock, its glass, and the wallpaper path |
-| `~/.config/yukidock/pinned.json` | apps kept in the Dock |
-| `~/.config/yukiwidgets/settings.json` | desktop widgets, their layout, weather location and unit |
-| `~/.config/yukilock/settings.json` | where Now Playing sits on the lock screen |
-| `~/.config/yukishell/keybinds.tsv` | your shortcut changes |
-| `~/.config/yukishell/monitor-modes.tsv` | display modes you kept in *Settings → Displays* |
-| `~/.config/yukishell/cursor` | cursor theme and size, read by `hypr/scripts/look.lua` at login |
+| `~/.config/hypr-yukishell/yukibar/settings.json` | most settings: menu bar, Spotlight, Control Center, notifications, Focus, sound, input, cursor, lock screen look, glass, language |
+| `~/.config/hypr-yukishell/yukidock/settings.json` | the Dock, its glass, and the wallpaper path |
+| `~/.config/hypr-yukishell/yukidock/pinned.json` | apps kept in the Dock |
+| `~/.config/hypr-yukishell/yukiwidgets/settings.json` | desktop widgets, their layout, weather location and unit |
+| `~/.config/hypr-yukishell/yukilock/settings.json` | where Now Playing sits on the lock screen |
+| `~/.config/hypr-yukishell/yukishell/keybinds.tsv` | your shortcut changes |
+| `~/.config/hypr-yukishell/yukishell/monitor-modes.tsv` | display modes you kept in *Settings → Displays* |
+| `~/.config/hypr-yukishell/yukishell/cursor` | cursor theme and size, read by `hypr/scripts/look.lua` at login |
 | `~/.config/hypr-yukishell/env` | your environment variables |
 | `~/.local/share/icons` | cursor themes added in *Settings → Cursor* |
 | `~/.local/state/hypr-yukishell/YukiShell.log` | the shell's log |
 | `~/.cache/yukishell` | thumbnails, weather, compiled shaders and other caches (safe to delete while the shell is stopped) |
 
 The JSON files are written by the shell. After editing one, run `yuki-restart` right away: the shell rewrites the file whenever
-you change a setting, which would undo your edit. To start over, move a file away (`mv ~/.config/yukibar/settings.json{,.old}`)
+you change a setting, which would undo your edit. To start over, move a file away (`mv ~/.config/hypr-yukishell/yukibar/settings.json{,.old}`)
 and restart; the shell comes back with its defaults.
 
 ### Keys you might want
 
-`~/.config/yukibar/settings.json` (leave out what you don't change):
+`~/.config/hypr-yukishell/yukibar/settings.json` (leave out what you don't change):
 
 ```json
 {
@@ -48,7 +51,7 @@ and restart; the shell comes back with its defaults.
 | `visColor` | `white`, `art` (the album cover's colour), `accent` |
 | `ccControls` | the Control Center's controls in order: `wifi`, `bluetooth`, `airplane`, `focus`, `nightshift`, `keepawake`, `gaming`, `record`, `nowplaying`, `display`, `sound`, `micmute`, `lock`, `screenshot`, `colorpicker`, `wallpapers`, `settings`, `powermode` |
 
-`~/.config/yukidock/settings.json`:
+`~/.config/hypr-yukishell/yukidock/settings.json`:
 
 ```json
 {
@@ -109,7 +112,7 @@ export QS_ICON_THEME=Papirus-Dark
 
 ## Terminal, launcher and file manager the shell uses
 
-`~/.config/yukibar/settings.json`:
+`~/.config/hypr-yukishell/yukibar/settings.json`:
 
 ```json
 {

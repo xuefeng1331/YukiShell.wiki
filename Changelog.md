@@ -25,6 +25,14 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
   - The stopwatch uses your locale's decimal mark.
   - Spotlight finds actions by any word ("set" → System Settings).
   - *Keep Awake* is no longer listed under "While Do Not Disturb Is On"; it's in *Power* and Control Center.
+- **All settings in one folder**: `~/.config/hypr-yukishell/` holds the bar, Dock, widgets, lock screen and shell settings, and
+  *Settings → About → Shell settings* opens it. The old folders in `~/.config/` are moved in on the next start, with a link left behind.
+- **Clear All** in Notification Center disappears as soon as you click it; more clicks used to restart the sweep, so clearing took longer.
+- **The first click after scrolling works**: lists stop where the wheel leaves them instead of gliding on, so a click (on *About*
+  at the bottom of the Settings sidebar, say) no longer only stops the glide.
+- **Desktop icons on the main display only**, as on a Mac; the other monitors show just the wallpaper.
+- **Ticking numbers hold still**: in the menu bar clock, battery percentage, stopwatch, timers, the Player widget, slider values and
+  the lock screen, every digit is as wide as the widest one, so the icons beside the clock no longer shift every second.
 
 ## [v2.2](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.2): Trash, login screen, Fill Code
 
