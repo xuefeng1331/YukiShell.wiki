@@ -31,6 +31,17 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 - **The first click after scrolling works**: lists stop where the wheel leaves them instead of gliding on, so a click (on *About*
   at the bottom of the Settings sidebar, say) no longer only stops the glide.
 - **Desktop icons on the main display only**, as on a Mac; the other monitors show just the wallpaper.
+- **Readable text on the accent**: menu rows, Spotlight results, buttons and text selections pick dark or white text from
+  the accent's perceived lightness (OKLCH), so a light accent like pink gets dark text instead of faint white.
+- **OKLCH colours**: every row of the colour picker is one perceived lightness, and the wallpaper-tinted menu edge is equally
+  bright on blue and yellow wallpapers. With the accent wash off, greys still keep a faint hint of the accent.
+- **Calmer details**: Notification Center cards come in one after another as it opens; Settings explanations stop at about 65
+  characters a line with a little more line spacing and no lone last word; notification text breathes a little more;
+  the Calendar widget's capitals get some letter spacing.
+- **Long dropdowns filter as you type** (a monitor's resolutions); Return takes the first match.
+- **Wi-Fi's first scan** shows rows shaped like networks instead of one line that jumps to a list.
+- **Bigger hit areas** for the small × buttons (notifications, wallpaper folders, search fields, world clocks), without
+  changing how they look.
 - **Ticking numbers hold still**: in the menu bar clock, battery percentage, stopwatch, timers, the Player widget, slider values and
   the lock screen, every digit is as wide as the widest one, so the icons beside the clock no longer shift every second.
 
