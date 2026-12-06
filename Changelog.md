@@ -2,6 +2,30 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
+## Unreleased
+
+- **Buttons you can spam**: a burst of clicks no longer does the thing once per click.
+  - Dock app icons start one copy and wait for its window. Middle-click and *New Window* still open another.
+  - Trash and desktop items open one window.
+  - Wi-Fi, Bluetooth, Airplane Mode and the power profile flip at once but send one command with your last choice, so the
+    radio can't end up opposite to the switch.
+  - Fill Code types the code once, the colour picker opens one picker, and Sleep (menu, Spotlight, Settings, login screen)
+    no longer queues a second suspend that fires right after you wake the computer.
+  - A double-click on a window's red light closes that window only, not the one under it.
+  - VPN rows, Spotlight, menus, sheets, Control Center pages and the Clock app ignore clicks while they fade out, so a quick
+    second click doesn't run the action again (two alarms, two New Folders). `yukishell update` refuses to run twice at once.
+- **The Dock's right-click menu closes when you click anywhere else**, not only near the Dock.
+- **Settings in the Dock**: the open Settings window lights the Settings icon by the Trash instead of adding a second
+  YukiShell icon, and clicking that icon brings Settings forward on the page it's on.
+- **Displayed details**:
+  - The bell's panel is called *Notification Center*, as in Settings.
+  - The weather widget's "Now" matches the big temperature, its hours follow the 24-hour clock, and day names are translated.
+  - The GPU temperature is a whole number.
+  - The resolution picker shows a custom mode instead of the first one in the list.
+  - The stopwatch uses your locale's decimal mark.
+  - Spotlight finds actions by any word ("set" → System Settings).
+  - *Keep Awake* is no longer listed under "While Do Not Disturb Is On"; it's in *Power* and Control Center.
+
 ## [v2.2](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.2): Trash, login screen, Fill Code
 
 - **Minimise and restore the Mac way**: clicking a minimised window in the Dock, picking it in `Alt+Tab`, Spotlight or the
