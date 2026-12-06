@@ -2,7 +2,7 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
-## Unreleased
+## [v2.3](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.3): Lighter glass, one settings folder, OKLCH colours
 
 - **Glass shows the window behind it again**: a window capture that failed before its first frame stayed dead, so Control
   Center's glass, menus, Notification Center, Spotlight and the Dock showed the wallpaper and desktop widgets where
