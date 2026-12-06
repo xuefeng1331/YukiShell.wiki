@@ -4,6 +4,11 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 
 ## Unreleased
 
+- **Glass shows the window behind it again**: a window capture that failed before its first frame stayed dead, so Control
+  Center's glass and glow, menus, Notification Center, Spotlight and the Dock showed the wallpaper and desktop widgets where
+  that window (a game, say) was. Failed captures now retry: after 1, 2 and 4 seconds, then every 8 seconds.
+- **Games open at their own size**: Roblox (Sober), Minecraft, osu! and Wine `.exe` games skip the 900×560 size of
+  *Open windows floating*, as Steam games already did.
 - **Buttons you can spam**: a burst of clicks no longer does the thing once per click.
   - Dock app icons start one copy and wait for its window. Middle-click and *New Window* still open another.
   - Trash and desktop items open one window.
