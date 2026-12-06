@@ -20,7 +20,7 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
   - Mission Control no longer copies still windows 4 times a second, and a timer the bar ran 4 times a second on every
     screen is gone.
 - **Pictures in Dolphin's order**: ← and → in the image viewer (swayimg) go through the folder the way Dolphin shows it: by
-  name, size, date or type, either way round, as set for that folder. It only followed Dolphin's name order before.
+  name, size, date or type, either way round, as set for that folder. It used its own A-Z order before, which also put names like `hiyuki-b` and `Hiyuki c` the other way round.
 - **Games open at their own size**: Roblox (Sober), Minecraft, osu! and Wine `.exe` games skip the 900×560 size of
   *Open windows floating*, as Steam games already did.
 - **Buttons you can spam**: a burst of clicks no longer does the thing once per click.
