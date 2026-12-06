@@ -5,8 +5,20 @@ To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git p
 ## Unreleased
 
 - **Glass shows the window behind it again**: a window capture that failed before its first frame stayed dead, so Control
-  Center's glass and glow, menus, Notification Center, Spotlight and the Dock showed the wallpaper and desktop widgets where
-  that window (a game, say) was. Failed captures now retry: after 1, 2 and 4 seconds, then every 8 seconds.
+  Center's glass, menus, Notification Center, Spotlight and the Dock showed the wallpaper and desktop widgets where
+  that window (a game, say) was. Failed captures now retry, first after 0.3 seconds (they fail most while a window opens or
+  resizes), then less often, up to every 9.6 seconds.
+- **No blur around Control Center**: the soft blur around the open panel is gone. The panel keeps its own glass.
+- **Glass costs less**, and looks the same.
+  - A still window under open glass, under the bar or by the Dock no longer keeps the shell redrawing up to 60 times a
+    second. Each copy of it made the screen redraw, which filled the next copy. Window copies now wait until the shell's last
+    frame is on screen, and only a window that changes fills them. A window that keeps changing (a video) is still followed
+    at full speed.
+  - Spotlight, the volume and brightness popup, the window switcher and the wallpaper picker no longer make the bar copy
+    every window as well.
+  - Control Center and the menus copy only the windows their glass can show, not a video playing beside them.
+  - Mission Control no longer copies still windows 4 times a second, and a timer the bar ran 4 times a second on every
+    screen is gone.
 - **Games open at their own size**: Roblox (Sober), Minecraft, osu! and Wine `.exe` games skip the 900×560 size of
   *Open windows floating*, as Steam games already did.
 - **Buttons you can spam**: a burst of clicks no longer does the thing once per click.
