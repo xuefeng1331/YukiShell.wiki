@@ -34,7 +34,6 @@ the [[Control Center]].
 | On a schedule | *From* / *To*, e.g. 23:00 to 07:00 |
 | While an app is fullscreen | games, videos, presentations |
 | Let urgent notifications through | critical notifications still show while Do Not Disturb is on |
-| Keep Awake | stop the PC from sleeping or locking (also a Control Center tile) |
 
 ## From scripts
 

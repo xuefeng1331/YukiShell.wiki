@@ -39,7 +39,7 @@ show can't lock you out. Kept modes are saved in `~/.config/yukishell/monitor-mo
 | --- | --- |
 | **Notifications** `notifications` | banners, duration, sound, screenshot notifications, lock screen, per-app, test, clear. See [[Notifications and Focus]]. |
 | **Sound** `sound` | UI sound effects, alert sound and volume, output device and volume, per-app volume, input device and volume, mute microphone |
-| **Focus** `focus` | Do Not Disturb, schedule, fullscreen, urgent notifications, Keep Awake |
+| **Focus** `focus` | Do Not Disturb, schedule, fullscreen, urgent notifications |
 
 ## You
 
