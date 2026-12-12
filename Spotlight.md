@@ -11,17 +11,24 @@ Start typing. Results come from:
 | **Open windows** | jump to a window, even on another workspace |
 | **Calculator** | type a sum like `12*(3+4)`, or start with `=`. `Return` copies the result. |
 | **Unit conversion** | `<number> <unit> to <unit>` (or `in`): length (mm cm m km in ft mi), mass (g kg lb oz), volume (ml l gal), time (ms s min h) and temperature (c f). E.g. `5 km in mi`, `100 f to c`. `Return` copies the result. |
-| **Files** | start with `file ` or `find ` (e.g. `find invoice`) to search your files |
+| **Files** | start with `file ` or `find ` (e.g. `find invoice`) to search your files, or use the **Files** section below |
 | **Actions** | Lock Screen, Sleep, System Settings…, Log Out, Restart, Shut Down (the last three ask to confirm) |
 
 `↑` `↓` move, `Return` opens, `Esc` closes.
 
-The buttons next to the search field switch between the **Apps**, **Files**, **Actions**, **Clipboard** and **Emoji** panels.
+The buttons next to the search field open the **Apps**, **Files**, **Actions**, **Clipboard** and **Emoji** sections in one
+box under the search field, which stays where it is. Click from one section straight to another; the search field searches
+the open section, and its placeholder says which one. Click the lit button again, or press `Esc` (after clearing the text),
+to go back.
+
+**Files** lists the files you opened lately (from the desktop's recently-used list), newest first, with Quick Look beside
+them. Type to search your files by name. `Return` opens, `Ctrl+Return` shows the file in its folder.
 
 ## Clipboard history
 
 **`Super+V`** opens Spotlight on the clipboard panel. It keeps text and pictures you copied, with thumbnails for pictures (needs `wl-clipboard` and `cliphist`).
-Picking an entry copies it and pastes it into the app you were in (terminals get `Ctrl+Shift+V`).
+Picking an entry copies it and pastes it into the app you were in (terminals get `Ctrl+Shift+V`). The **⋯** button holds
+*Paste Automatically*, *Delete Selected* and *Clear History*.
 
 ## Emoji
 

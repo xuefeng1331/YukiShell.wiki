@@ -14,8 +14,8 @@ The Control Center holds quick switches and sliders. Open it with **`Super+A`** 
 | **Screen Recording** | start / stop recording the screen |
 | **Now Playing** | the current song with controls, cover and visualizer |
 | **Display** | brightness slider |
-| **Sound** | volume slider |
-| **Microphone** | input volume slider and mute |
+| **Sound** | volume slider; click the speaker icon to mute |
+| **Microphone** | input volume slider; click the microphone icon to mute |
 | **Lock Screen**, **Screenshot**, **Color Picker**, **Wallpapers**, **System Settings** | one-click buttons |
 | **Power Mode** | power-saver / balanced / performance (needs `power-profiles-daemon`) |
 

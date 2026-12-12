@@ -2,6 +2,28 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
+## [v2.4](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.4): Steadier Spotlight, steady windows, fading tray icons
+
+- **Spotlight sections open under the search bar**: Apps, Files, Actions, Clipboard and Emoji open in one glass box under a
+  search bar that stays put; click from one section straight to another. One search field for every section; click the lit
+  button again or press `Esc` to go back. It opens without a bounce, sections cross-fade, and no ghost of the last section shows.
+- **A Files section**: the files you opened lately, newest first, with Quick Look. Type to search your files by name.
+- **Restarting the shell no longer resizes your windows** (a YouTube Shorts page jumped to another video): Hyprland keeps the
+  menu bar's strip itself, for every screen whose mode is kept in *Settings → Displays*.
+- **Super + mouse wheel no longer scrolls the window under the pointer**, and scrolling over the workspace numbers moves one
+  workspace per notch or touchpad swipe (a swipe used to fly through dozens).
+- **Menus switch smoothly**: going from one bar menu to Control Center no longer flashes the closing menu in the top-left
+  corner, Spotlight → a bar menu takes one click, tray and keyboard-layout menus grow out of their icon, and moving between
+  two apps' tray menus glides.
+- **A fixed order on the right of the bar**, with the input method next to the volume. **Tray icons fade in and out** as
+  their apps start and quit, and the icons beside them stay still.
+- **Mute by the icon** in Control Center and the volume menu; every slider is as long as Display's.
+- **Scale and rotation for each screen** in *Settings → Displays* (MacShell #46). **Sliders follow the mouse wheel**, and the
+  picture picker is restyled.
+- **Fixes**: glass knobs and pills keep their light while they move; white text stays readable over a bright wallpaper;
+  desktop widgets stay on screen when the screen shrinks; fewer crashes when a window closes under glass (MacShell #41);
+  apps keep realtime priority without rtkit (MacShell #61); automatic Game Mode no longer plays the switch click.
+
 ## [v2.3](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.3): Lighter glass, one settings folder, OKLCH colours
 
 - **Glass shows the window behind it again**: a window capture that failed before its first frame stayed dead, so Control

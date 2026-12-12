@@ -7,10 +7,10 @@ the bar and in its menus are always white, whatever is behind them.
 | --- | --- |
 | **Logo menu** | *About This Linux*, *System Settings…*, *Sleep*, *Restart…*, *Shut Down…*, *Lock Screen*, *Log Out…* (the ones with … ask for a second click). The logo can be the Arch mark, an Apple logo or your own picture (*Settings → Menu Bar → Menu Bar logo*). |
 | **Application menus** | the focused app's name (About, Hide, Quit, Force Quit), then *File*, *Edit*, *View*, *Window* and *Help*. The items fit the app: tabs and private windows for a browser, a new terminal for kitty, zoom and reload in *View*, moving the window between workspaces and monitors in *Window*, screenshots and the colour picker in *File*, clipboard history and emoji in *Edit*, the Hyprland keybinds in *Help*. Each item shows its shortcut. With no window focused the name reads *Desktop*. |
-| **Workspace switcher** | the workspaces in use, numbered in Han characters (一 二 三 … 十) by default; see [Workspace numbers](#workspace-numbers). Neighbouring busy workspaces share one glass pill. Click to switch, scroll to step through them. |
+| **Workspace switcher** | the workspaces in use, numbered in Han characters (一 二 三 … 十) by default; see [Workspace numbers](#workspace-numbers). Neighbouring busy workspaces share one glass pill. Click to switch, scroll to step through them (one workspace per wheel notch or touchpad swipe). |
 | **Live wallpaper button** | pauses / plays an animated wallpaper; only shown while the wallpaper is a video. |
 | **Privacy indicators** | a dot while an app uses the microphone, a camera or screen sharing; it goes away as soon as it stops. |
-| **System tray** | icons of tray apps (Discord, Steam, …). Click an icon for its menu. |
+| **System tray** | icons of tray apps (Discord, Steam, …). Click an icon for its menu. Icons fade in and out as their apps start and quit. |
 | **Keyboard layout** | the current layout (only with two or more layouts); click for the list, scroll over it to cycle. |
 | **Input method** | fcitx5's tray item, drawn in the bar's white: a keyboard while you type plain letters, **VI** for Vietnamese, **拼** for Pinyin (あ, 한, 中 … for other input methods). It follows `Ctrl+Space` right away. Click to switch, right-click for fcitx's menu. |
 | **Volume** | slider, output and input devices, and per-app volume for anything playing. Scroll over the icon to change the volume. |
@@ -20,6 +20,9 @@ the bar and in its menus are always white, whatever is behind them.
 | **Control Center** | opens the [[Control Center]]. |
 | **Notifications** | opens Notification Center (see [[Notifications and Focus]]). |
 | **Clock** | click it for the **calendar**, which grows out of the clock like the Wi-Fi menu. |
+
+On the right the order is fixed: other apps' tray icons, live wallpaper, input method, keyboard layout, volume, Bluetooth,
+Wi-Fi, battery, notifications, Spotlight, Control Center, clock. Tray icons come and go at the left end, so nothing else moves.
 
 Every part except the clock can be switched off in *Settings → Menu Bar → Top Bar Widgets*.
 
