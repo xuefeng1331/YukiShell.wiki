@@ -2,6 +2,20 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
+## [v2.5](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.5): Smooth Files, quick wheel
+
+- **Sliders in your accent color**: the value and knob of Control Center's Display, Sound and Microphone sliders (and the
+  Sound menu's) follow the accent color, as the switched-on controls already did.
+- **Super + scroll wheel is as fast as the menu bar**: one workspace per notch, no wait between them; the window under the
+  pointer still doesn't scroll.
+- **Quick Look shows big photos at once**: a photo over 1.5 MB gets a small preview made once and reused (a 25 MB,
+  60-megapixel photo took about a second, one after another down the list), and opening *Files* prepares the first recent
+  files' previews in the background.
+- **Spotlight's sections no longer overshoot**: after *Files*, the box grew while fading out, then opened the next section too
+  tall and shrank. Every section now opens at its own size.
+- **Quick Look no longer flickers**: picture, name and details change together once the next file is ready, instead of going
+  blank, showing the file's icon and moving the lines below up and down.
+
 ## [v2.4](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.4): Steadier Spotlight, steady windows, fading tray icons
 
 - **Spotlight sections open under the search bar**: Apps, Files, Actions, Clipboard and Emoji open in one glass box under a

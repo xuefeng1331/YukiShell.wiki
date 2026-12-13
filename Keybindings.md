@@ -36,7 +36,7 @@ New windows open **floating and centred**. Turn that off in *Settings → Deskto
 | `Super+Alt+1…0` | send the window there and stay where you are |
 | `Super+Shift+PgDn` / `PgUp` | move the window to the next / previous workspace |
 | `Super+Shift+O` | move the window to the next monitor |
-| `Super+Scroll` | next / previous workspace |
+| `Super+Scroll` | next / previous workspace, one per wheel notch |
 | `Super+Tab` | back to the previous workspace |
 | `Super+Arrows` (or `H` `K` `N`) | move focus |
 | `Super+Shift+Arrows` | swap with the neighbouring window |

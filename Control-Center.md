@@ -37,7 +37,7 @@ In *Settings → Control Center*:
 | --- | --- |
 | Tile size | how tall each row is |
 | Spacing | gap between controls |
-| Highlight color | the colour a switched-on control turns |
+| Highlight color | the colour a switched-on control turns (sliders use the accent color) |
 | Tidy Up | packs the controls together without gaps |
 | Reset Control Center | back to the default controls, sizes and looks |
 
