@@ -9,7 +9,7 @@ The Control Center holds quick switches and sliders. Open it with **`Super+A`** 
 | **Airplane Mode** | turns every radio off (needs `rfkill`) |
 | **Focus** | Do Not Disturb on / off, see [[Notifications and Focus]] |
 | **Night Shift** | warmer colours (needs `hyprsunset`) |
-| **Keep Awake** | stops the PC from sleeping or locking |
+| **Keep Awake** | stops the PC from sleeping or locking; on in a new install |
 | **Game Mode** | see [[Game Mode and Performance]] |
 | **Screen Recording** | start / stop recording the screen |
 | **Now Playing** | the current song with controls, cover and visualizer |

@@ -20,7 +20,7 @@ installed even though you don't run hyprlock itself.
 - **Now Playing** with the album cover, controls and progress. Tap the cover to enlarge it (*artwork mode*); with *Album background*
   on, the cover's colours fill the screen. Spotify tracks can play their looping **Canvas** video there.
 - **Notifications** (optional), showing only the app and the time, never the message.
-- Your **picture** and name from *Settings → Users & Groups*.
+- Your **picture** and name from *Settings → Users & Groups*: the *Nickname* there when you set one, otherwise your full name.
 
 ## Settings
 
@@ -31,7 +31,7 @@ installed even though you don't run hyprlock itself.
 | Wallpaper | its own wallpaper, or *Use Desktop Wallpaper* |
 | Now Playing position | where the player sits (above the password field by default, or under the clock); you can also drag it on the lock screen |
 | Lock automatically | after this long without input; *Never* by default, waits while Keep Awake or Game Mode is on |
-| Turn display off | the same, for the display; any key or mouse movement wakes it |
+| Turn display off | the same, for the display: after 5 minutes by default, while Keep Awake is off; any key or mouse movement wakes it |
 | Album background when the cover is enlarged | |
 | Show notifications | |
 | 24-hour clock | shared with the menu bar |

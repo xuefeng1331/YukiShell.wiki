@@ -38,7 +38,8 @@ Because the configs are **symlinks** into the repo, editing a file in `~/hypr-yu
 
 ## Working on the shell
 
-- **QML hot-reloads** a few seconds after you save. A syntax error keeps the old version running, so if nothing changes, check the log:
+- **QML hot-reloads** a few seconds after you save; a notice under the menu bar says *YukiShell reloaded*, or shows the error.
+  A syntax error keeps the old version running. The full log:
   `qs log -c YukiShell` or `~/.local/state/hypr-yukishell/YukiShell.log`.
 - **Language files are cached**: restart the shell after editing them.
 - **Hyprland** reloads the Lua files when they change; `hyprctl configerrors` shows mistakes.

@@ -2,6 +2,19 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
+## [v2.7](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.7): Seamless menus, a nickname and reload notices
+
+- **Nickname** in *Settings → Users & Groups*, shown on the lock screen instead of your full name (any script, emoji too).
+- **A reload notice in the shell's style**: *YukiShell reloaded*, or the error when a reload fails, and the file and line when
+  only one part didn't load (Quickshell's own popup called that a success).
+- **Dropdowns** fit their longest choice, react only on the pill, and open out of it with your choice right over it; long lists
+  get a filter field. Digits line up.
+- **The Dock preview** in *Settings → Desktop & Dock* shows your wallpaper, the Dock's glass and real magnification.
+- **A slider's value** fades after you drag it and shows when you hover the knob.
+- **Settings buttons stand out**; *Sleep*, *Restart…* and *Shut Down…* sit on the Keep Awake card.
+- **New defaults** for new installs: Blur 6, *Keep Awake* on, display off after 5 minutes, no Recents or Downloads stack in the
+  Dock, a large 2 × 2 Weather widget, and more (see the release notes).
+
 ## [v2.6](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.6): Help, week start and steady dialogs
 
 - **`!help` in Spotlight** lists everything it understands and its keys; `Return` on a line with an example puts it in the

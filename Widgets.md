@@ -1,7 +1,7 @@
 Desktop widgets sit on the wallpaper, under your windows. They're drawn in [[Liquid Glass]] that bends the wallpaper (and an
 animated wallpaper plays inside them).
 
-A fresh install starts with **Now Playing** (2×2) in the top-left corner and **Weather** (2×1) in the top-right.
+A fresh install starts with **Now Playing** (2×2) in the top-left corner and a large **Weather** (2×2) in the top-right.
 
 ## The widgets
 

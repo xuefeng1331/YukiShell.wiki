@@ -46,7 +46,7 @@ show can't lock you out. Kept modes are saved in `~/.config/hypr-yukishell/yukis
 | Pane | What's in it |
 | --- | --- |
 | **Lock Screen** `lockscreen` | wallpaper, Now Playing, notifications, clock font / weight / style / colour, date, preview, *Lock Screen Now*. See [[Lock Screen]]. |
-| **Users & Groups** `users` | full name, account name, home folder, and your picture (cropped here, used on the lock screen) |
+| **Users & Groups** `users` | full name, nickname (shown on the lock screen), account name, home folder, and your picture (cropped here, used on the lock screen) |
 
 ## Input
 
