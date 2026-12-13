@@ -47,7 +47,7 @@ Hyprland and your shortcuts.
 In *Settings → Menu Bar*:
 
 - **24-hour clock** (shared with the lock screen), **Show date**, **Show seconds**
-- **Week starts on Monday** (calendar and Calendar widget)
+- **First day of the week**, Sunday to Saturday (every calendar, the Calendar widget included)
 - **Battery percentage** on laptops
 
 ## Size and look

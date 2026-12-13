@@ -52,7 +52,7 @@ previews, live window capture (off: app icons instead of live previews), indicat
 
 ## Window switcher
 
-`Alt+Tab` opens the window switcher; keep `Alt` held and press `Tab` again to move on. Its style (Liquid Glass, Frosted or Opaque)
+`Alt+Tab` opens the window switcher; keep `Alt` held and press `Tab` again to move on. Its style (Opaque, Acrylic or Liquid Glass)
 is in *Settings → Desktop & Dock → App Switcher*.
 
 See also: [[Liquid Glass]] · [[Settings Reference]]

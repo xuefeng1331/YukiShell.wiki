@@ -41,6 +41,7 @@ the information out differently:
 
 It follows the player you're using (Spotify, a browser, mpv, …). The animated wallpaper is never treated as a player.
 
+- **Long titles** hold still for 7.5 s, roll to their end, rest there for 3.3 s, then start over (only while playing).
 - **Paused**: the cover, title and controls stay while the player is still open.
 - **Nothing open**: it shows *No Music Playing* with a plain note.
 - **mpv** needs the `mpv-mpris` plugin to show up (mpv has no MPRIS support of its own).

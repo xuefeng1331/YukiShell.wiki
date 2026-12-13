@@ -2,6 +2,25 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
+## [v2.6](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.6): Help, week start and steady dialogs
+
+- **`!help` in Spotlight** lists everything it understands and its keys; `Return` on a line with an example puts it in the
+  search field to try. **More units**: area, speed, data sizes, energy, power, pressure, angle and frequency, cups and spoons,
+  and long names like *inches* or *miles per hour*. The calculator reads `1,000` as a thousand; a dot is the decimal point.
+- **First day of the week**, Sunday to Saturday, in *Settings → Menu Bar*, for every calendar.
+- **Dialogs keep their own size** when *Open windows floating* is on (they were stretched to 900 × 560), Proton VPN's and the
+  password prompt's included.
+- **Closing Spotlight after switching workspace** keeps you there; **a fast `Alt+Tab`** always switches.
+- **Wallpaper folders**: remove any of them, even the last; copies of the same video share one set of encodes (adding such a
+  folder re-encoded everything at full CPU); the image count follows deletes as they happen.
+- **Spotlight's glass matches the other panels**, and window styles read *Opaque, Acrylic, Liquid Glass*.
+- **Long song titles** in Now Playing hold still 7.5 s, roll to their end, rest 3.3 s and start over.
+- **`yukishell sc`** deletes every snapshot after you confirm (`-k N` still keeps some).
+- Smaller fixes: verification codes skip phone and order numbers, recent files with quotes in their names open, file search
+  takes backslashes literally, unreadable Clock and desktop settings are kept aside with a notice, an alarm doesn't ring twice
+  after a reload, white slider knobs, switches and morphing icons render right.
+- **Removed**: song lyrics on the lock screen.
+
 ## [v2.5](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.5): Smooth Files, quick wheel
 
 - **Sliders in your accent color**: the value and knob of Control Center's Display, Sound and Microphone sliders (and the

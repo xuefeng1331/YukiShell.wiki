@@ -18,8 +18,7 @@ installed even though you don't run hyprlock itself.
 
 - A big **clock** and the **date**, in your language.
 - **Now Playing** with the album cover, controls and progress. Tap the cover to enlarge it (*artwork mode*); with *Album background*
-  on, the cover's colours fill the screen. Spotify tracks can play their looping **Canvas** video there. A lyrics view is available too
-  (synced lyrics when they can be found).
+  on, the cover's colours fill the screen. Spotify tracks can play their looping **Canvas** video there.
 - **Notifications** (optional), showing only the app and the time, never the message.
 - Your **picture** and name from *Settings → Users & Groups*.
 

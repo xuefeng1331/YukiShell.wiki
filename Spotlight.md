@@ -9,8 +9,9 @@ Start typing. Results come from:
 | --- | --- |
 | **Apps** | installed desktop apps. Apps you open often show up first, under *Suggestions*. |
 | **Open windows** | jump to a window, even on another workspace |
-| **Calculator** | type a sum like `12*(3+4)`, or start with `=`. `Return` copies the result. |
-| **Unit conversion** | `<number> <unit> to <unit>` (or `in`): length (mm cm m km in ft mi), mass (g kg lb oz), volume (ml l gal), time (ms s min h) and temperature (c f). E.g. `5 km in mi`, `100 f to c`. `Return` copies the result. |
+| **Calculator** | type a sum like `12*(3+4)`, or start with `=`. A dot is the decimal point and commas group thousands (`1,000`). `Return` copies the result. |
+| **Help** | type `!help` for everything Spotlight understands and its keys. `Return` on a line with an example puts it in the search field. |
+| **Unit conversion** | `<number> <unit> to <unit>` (or `in`): length, area, volume (cups and spoons too), mass, time, speed, temperature, data sizes, energy, power, pressure, angle and frequency, by symbol or long name (`km`, `inches`, `miles per hour`). E.g. `5 km in mi`, `100 f to c`. `Return` copies the result. |
 | **Files** | start with `file ` or `find ` (e.g. `find invoice`) to search your files, or use the **Files** section below |
 | **Actions** | Lock Screen, Sleep, System Settings…, Log Out, Restart, Shut Down (the last three ask to confirm) |
 

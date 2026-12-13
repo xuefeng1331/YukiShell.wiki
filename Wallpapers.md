@@ -10,7 +10,9 @@ through all the [[Liquid Glass]], video included, in sync.
 ### Wallpaper folders
 
 Add as many folders as you like in *Settings → Wallpaper → Wallpaper folders* (*Add Folder…*). New files show up by themselves
-(needs `inotify-tools`; without it the folders are re-read now and then while a picker is open).
+(needs `inotify-tools`; without it the folders are re-read now and then while a picker is open). *Remove* takes any folder off
+the list, even the last one; with none left, the picker no longer falls back to `~/Pictures/Wallpapers`. Copies of the same video
+in several folders share one set of encoded files.
 
 ## Animated wallpapers
 

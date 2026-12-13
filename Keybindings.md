@@ -21,7 +21,7 @@ in the menu bar show each item's shortcut next to it.
 | `Super+Shift+Tab` | terminal see-through: solid → glass → clear (terminals only) |
 | `Super+Alt+D` | dashboard (fastfetch, clock, cava) |
 
-New windows open **floating and centred**. Turn that off in *Settings → Desktop & Dock → Windows → Open windows floating*;
+New windows open **floating and centred**, at 900 × 560; dialogs keep their own size. Turn that off in *Settings → Desktop & Dock → Windows → Open windows floating*;
 `Super+Alt+Space` still switches a single window either way.
 
 `Super+Alt+S` puts hidden windows back exactly how they were: their workspace, floating or tiled, size, position and full screen.

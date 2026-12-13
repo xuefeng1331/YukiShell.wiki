@@ -24,7 +24,7 @@ rim and a little colour fringing at the edges.
 | **Dock style** | Liquid Glass, or Normal Blur (a plain blur of the desktop) |
 | **Accent color** | presets, a palette, or type a hex / RGB code |
 
-*Settings → Desktop & Dock → App Switcher → Style* picks Liquid Glass, Frosted or Opaque for the window switcher.
+*Settings → Desktop & Dock → App Switcher → Style* picks Opaque, Acrylic or Liquid Glass for the window switcher.
 
 ## When it turns itself off
 

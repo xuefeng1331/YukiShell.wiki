@@ -35,7 +35,7 @@ and restart; the shell comes back with its defaults.
   "language": "auto",
   "use24h": true,
   "showSeconds": true,
-  "weekStartsMonday": true,
+  "weekStart": 1,
   "floatNewWindows": true,
   "windowBorder": 1,
   "visColor": "white",
