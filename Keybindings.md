@@ -51,6 +51,7 @@ New windows open **floating and centred**, at 900 × 560; dialogs keep their own
 | `Super+V` / `Super+.` | clipboard history / emoji |
 | `Super+A` | [[Control Center]] |
 | `Super+,` | notifications |
+| `Super+Shift+N` | Quick Note |
 | `Super+Z` | System Settings |
 | `Super+/` | every keyboard shortcut (Settings → Keyboard) |
 | `Alt+Tab` | window switcher |

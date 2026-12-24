@@ -41,6 +41,10 @@ It catches up within a couple of seconds after it starts, because it syncs to th
 That's the default since v1.5. Turn it off in *Settings → Desktop & Dock → Windows → Open windows floating*, or tile a single window
 with `Super+Alt+Space`.
 
+**My phone doesn't show in the menu bar.**
+Unlock it and pick *File transfer* when it asks what the USB connection is for. If Dolphin also says the phone "does not
+exist", unplug it and plug it in again.
+
 **My notifications from mako / dunst stopped working.**
 On purpose: YukiShell is the notification server now. See [[Compatibility]].
 

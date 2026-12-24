@@ -34,8 +34,8 @@ Nothing depends on NVIDIA. AMD and Intel work too. For older or weaker GPUs, see
 
 ## Multiple monitors
 
-The bar, Dock and wallpaper run per monitor, and *Settings → Displays → Main display* chooses where the Dock, the lock screen controls
-and new widgets go. It's developed on a single screen, so please [open an issue](https://github.com/xuefeng1331/YukiShell/issues) if
+The bar, Dock and wallpaper run per monitor, and *Settings → Displays → Main display* chooses where the Dock, the lock screen controls,
+the widgets and the desktop icons go. It's developed on a single screen, so please [open an issue](https://github.com/xuefeng1331/YukiShell/issues) if
 something looks off on yours.
 
 ## MacShell

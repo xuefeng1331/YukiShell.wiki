@@ -14,6 +14,8 @@ the bar and in its menus are always white, whatever is behind them.
 | **Keyboard layout** | the current layout (only with two or more layouts); click for the list, scroll over it to cycle. |
 | **Input method** | fcitx5's tray item, drawn in the bar's white: a keyboard while you type plain letters, **VI** for Vietnamese, **拼** for Pinyin (あ, 한, 中 … for other input methods). It follows `Ctrl+Space` right away. Click to switch, right-click for fcitx's menu. |
 | **Volume** | slider, output and input devices, and per-app volume for anything playing. Scroll over the icon to change the volume. |
+| **Phone** | only while a phone is plugged in and set to *File transfer*: *Import Photos* copies the new pictures and videos from its camera folder to `Pictures/<phone name>` (fixing broken dates and wrong extensions), *Show in Files* opens it. |
+| **AirPods** | battery for each bud and the case, Noise Control and Conversation Awareness. Needs [LibrePods](https://github.com/librepods-org/librepods) running. |
 | **Bluetooth** | devices and a toggle. Hidden when there's no Bluetooth adapter. |
 | **Wi-Fi and network** | networks to join, or *Network Settings…* on a wired-only PC. |
 | **Spotlight** | the magnifier opens [[Spotlight]]. |
@@ -21,10 +23,10 @@ the bar and in its menus are always white, whatever is behind them.
 | **Notifications** | opens Notification Center (see [[Notifications and Focus]]). |
 | **Clock** | click it for the **calendar**, which grows out of the clock like the Wi-Fi menu. |
 
-On the right the order is fixed: other apps' tray icons, live wallpaper, input method, keyboard layout, volume, Bluetooth,
-Wi-Fi, battery, notifications, Spotlight, Control Center, clock. Tray icons come and go at the left end, so nothing else moves.
+On the right the order is fixed: other apps' tray icons, live wallpaper, input method, keyboard layout, volume, phone, AirPods,
+Bluetooth, Wi-Fi, battery, notifications, Spotlight, Control Center, clock. Tray icons come and go at the left end, so nothing else moves.
 
-Every part except the clock can be switched off in *Settings → Menu Bar → Top Bar Widgets*.
+Every part except the clock and the phone can be switched off in *Settings → Menu Bar → Top Bar Widgets*.
 
 ## Workspace numbers
 

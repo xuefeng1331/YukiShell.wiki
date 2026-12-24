@@ -6,6 +6,8 @@ through all the [[Liquid Glass]], video included, in sync.
 - **`Ctrl+Alt+W`** opens the quick wallpaper picker.
 - **Settings → Wallpaper** has the full picker: search, an *Animated* filter, favourites, and your wallpaper folders.
 - The **Wallpapers** button in the [[Control Center]] opens the picker too.
+- With two monitors the picker has **Both**, **Left** and **Right** (with three or more, **All** and their names): a wallpaper for
+  one monitor stays until you pick one for *Both*, which replaces it.
 
 ### Wallpaper folders
 
@@ -16,14 +18,15 @@ in several folders share one set of encoded files.
 
 ## Animated wallpapers
 
-Any video file works. It plays with hardware decoding at the clip's own frame rate, up to 60 fps, and is smoothed up to your monitor's
+Any video file works. It plays with hardware decoding (NVDEC on a PC with only an NVIDIA GPU) at the clip's own frame rate, up to 60 fps, and is smoothed up to your monitor's
 refresh rate so it doesn't stutter on a 100 or 144 Hz screen.
 
 - The **picture-frame button** in the menu bar pauses and resumes it (only shown while the wallpaper is a video).
 - **Pause behind windows** (*Settings → Wallpaper*) stops the video while windows cover the desktop. Good on a laptop.
 - **[[Game Mode|Game Mode and Performance]]** freezes it completely while you play.
 - **Animated wallpaper in glass** (*Settings → Wallpaper*, also in *Menu Bar*) plays the video inside the glass. Off, the glass shows a
-  still frame, which is lighter.
+  still frame, which is lighter. Its **Full resolution** plays the video a second time at full size for sharper glass (it needs
+  hardware video decoding).
 
 Inside the glass, the video comes from one shared decoder (the YukiVideo plugin), not one per window. It catches up with the desktop
 within a couple of seconds after it starts.

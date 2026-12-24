@@ -17,8 +17,8 @@ You can open a pane directly: `qs -c YukiShell ipc call settings pane displays` 
 | --- | --- |
 | **General** `general` | language (see [[Languages]]); show the Dock and the Menu Bar |
 | **Appearance** `appearance` | accent colour, *Tint the interface*, font, Dock style, Blur, Liquid strength, Real-time glass. See [[Liquid Glass]]. |
-| **Wallpaper** `wallpaper` | wallpaper folders, the picker, *Pause behind windows*, *Animated wallpaper in glass*, light/dark appearance. See [[Wallpapers]]. |
-| **Displays** `displays` | brightness, Night Shift and its colour temperature, main display, **resolution** and **refresh rate** |
+| **Wallpaper** `wallpaper` | wallpaper folders, the picker, *Pause behind windows*, *Animated wallpaper in glass* and its *Full resolution*, light/dark appearance. See [[Wallpapers]]. |
+| **Displays** `displays` | brightness, Night Shift and its colour temperature, main display (the Dock, widgets, desktop icons and lock screen controls), **resolution** and **refresh rate** |
 | **Power** (or **Battery**) `battery` | battery level, energy mode, CPU model / governor / clock / load / temperature, GPU load / temperature / memory / power draw (NVIDIA), uptime, Keep Awake, Game Mode, Sleep / Restart / Shut Down (click twice) |
 
 **Changing the resolution:** a new mode goes back by itself after 15 seconds unless you press **Keep**, so a mode your screen can't
@@ -28,7 +28,7 @@ show can't lock you out. Kept modes are saved in `~/.config/hypr-yukishell/yukis
 
 | Pane | What's in it |
 | --- | --- |
-| **Desktop & Dock** `dock` | Dock size, magnification, icon tint, spacing, distance from the edge, corner radius; auto-hide mode and delay, *Show Dock on*, labels, window previews, live window capture, indicators, bouncing; the window switcher style; **Windows**: border thickness (in your accent colour) and *Open windows floating*. See [[Dock]]. |
+| **Desktop & Dock** `dock` | Dock size, magnification, icon tint, spacing, distance from the edge, corner radius; auto-hide mode and delay, *Show Dock on*, labels, window previews, live window capture, indicators, bouncing; the window switcher style; **Windows**: border thickness (in your accent colour), *Open windows floating*, window buttons *On every window*, and **Stage Manager**; **Hot Corners**: what each screen corner opens. See [[Dock]]. |
 | **Menu Bar** `menubar` | bar style and size, automatic scaling, UI scale, logo, bar background, clock options, real-time glass, which items show, and the **workspace numbers** (Han, Japanese, Korean, Roman, Numbers or Match the language). See [[Menu Bar]]. |
 | **Control Center** `controlcenter` | tile size, spacing, highlight colour, controls, *Tidy Up*, *Reset*. See [[Control Center]]. |
 | **Widgets** `widgets` | edit mode, widget size, the music widget and its visualizer, adding / removing widgets, weather unit and location. See [[Widgets]]. |
@@ -46,7 +46,7 @@ show can't lock you out. Kept modes are saved in `~/.config/hypr-yukishell/yukis
 | Pane | What's in it |
 | --- | --- |
 | **Lock Screen** `lockscreen` | wallpaper, Now Playing, notifications, clock font / weight / style / colour, date, preview, *Lock Screen Now*. See [[Lock Screen]]. |
-| **Users & Groups** `users` | full name, nickname (shown on the lock screen), account name, home folder, and your picture (cropped here, used on the lock screen) |
+| **Users & Groups** `users` | full name (you can change it), nickname (shown on the lock and login screens), *Password prompts in YukiShell*, account name, home folder, and your picture (cropped here, used on the lock screen) |
 
 ## Input
 

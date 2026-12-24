@@ -42,6 +42,8 @@ Everything below is `qs -c YukiShell ipc call <target> <function> [arguments]`. 
 | `hardware` | `volumeUp`, `volumeDown`, `mute`, `micMute`, `brightnessUp`, `brightnessDown` (with the on-screen indicator) |
 | `switcher` | `next`, `prev`, `commit`, `cancel` (the `Alt+Tab` switcher) |
 | `about` | `toggle`, `open`, `close` |
+| `quicknote` | `toggle`, `open`, `close` |
+| `stagemanager` | `toggle` |
 | `clock` | `open`, `tab <name>`, `stop`, `snooze` |
 | `windows` | `raise <address>` (focus a window, bringing it back if minimised or hidden), `restore <minimized\|hidden>` (bring all of them back) |
 | `glass` | `captures <true\|false>` (live window captures for the glass) |

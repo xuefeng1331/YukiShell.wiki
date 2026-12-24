@@ -2,6 +2,20 @@ The highlights of each release. The full notes are on the [Releases page](https:
 
 To update: `yukishell update` (from v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`).
 
+## [v2.8](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.8)
+
+- **Stage Manager** (*Settings → Desktop & Dock → Windows*): one app at a time on each desktop, the others in a strip on the left.
+- **Hot corners** (*Settings → Desktop & Dock → Hot Corners*): Mission Control, App Exposé, the Notification Center, the Control
+  Center, a Quick Note or the lock screen; off in full screen and Game Mode.
+- **Quick Note** (`Super+Shift+N`): a small note over everything, saved as you type to `Documents/Quick Note.txt`.
+- **Your phone in the menu bar**: *Import Photos* copies the new pictures from its camera folder to `Pictures/<phone name>`, with
+  broken dates and wrong extensions fixed.
+- **A wallpaper per monitor** (*Both* / *Left* / *Right* in the picker), **window buttons on every window**, an optional
+  **password sheet** in the shell's style, an **AirPods menu** (with LibrePods), and your **full name** can be changed.
+- **The login screen** shows your nickname, follows your changes at once and asks once for your password when it has an update.
+- **Mission Control**: swipe between desktops inside it; App Exposé shows minimized windows.
+- **Fixed**: right-clicking the screen's top-left corner crashed the shell; banners with their own timeout stayed ~83 minutes.
+
 ## [v2.7](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.7): Seamless menus, a nickname and reload notices
 
 - **Nickname** in *Settings → Users & Groups*, shown on the lock screen instead of your full name (any script, emoji too).
