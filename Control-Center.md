@@ -1,6 +1,6 @@
-The Control Center holds quick switches and sliders. Open it with **`Super+A`** or the switches icon in the menu bar.
+The Control Center has your quick switches and sliders. Open it with **`Super+A`** or the switches icon in the menu bar.
 
-## Controls
+## What's in it
 
 | Control | What it does |
 | --- | --- |
@@ -19,17 +19,18 @@ The Control Center holds quick switches and sliders. Open it with **`Super+A`** 
 | **Lock Screen**, **Screenshot**, **Color Picker**, **Wallpapers**, **System Settings** | one-click buttons |
 | **Power Mode** | power-saver / balanced / performance (needs `power-profiles-daemon`) |
 
-Controls for hardware you don't have (Wi-Fi, Bluetooth, Airplane Mode on a PC with no radio) aren't offered: they're missing from
-the Add Controls list and greyed out (*Not available on this computer*) in *Settings → Control Center*. They come back if the hardware does.
+If your PC has no Wi-Fi or Bluetooth, you don't get those controls (Airplane Mode needs at least one of them). They're not in the
+*Add Controls* list, and in *Settings → Control Center* they're grey (*Not available on this computer*). Plug the hardware in and they
+come back.
 
-## Rearranging it
+## Moving things around
 
 Click **Edit Controls** at the bottom:
 
-- **Drag** a control anywhere on the grid.
-- **Drag its corner** to resize it. Most controls can be 1×1, 2×1, 4×1 or 2×2; sliders 2 to 4 cells wide; Now Playing 2×2 or 4×2.
-- Add controls from the list, or remove them.
-- **Save** keeps the changes. **Cancel**, or closing the Control Center, puts everything back the way it was.
+- **Drag** a control to any place on the grid.
+- **Drag its corner** to resize it. Most can be 1×1, 2×1, 4×1 or 2×2. Sliders are 2 to 4 cells wide. Now Playing is 2×2 or 4×2.
+- Add controls from the list, or remove the ones you don't use.
+- **Save** keeps it. **Cancel** (or closing the Control Center) puts everything back, so go wild.
 
 In *Settings → Control Center*:
 

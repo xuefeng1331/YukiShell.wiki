@@ -1,5 +1,5 @@
-`Super` is the main key. Every shortcut below can be changed in **System Settings → Keyboard → Keyboard Shortcuts**, and the menus
-in the menu bar show each item's shortcut next to it.
+`Super` is the main key (the one with the Windows logo). You can change every shortcut here in **System Settings → Keyboard → Keyboard
+Shortcuts**. The menus in the menu bar also show the shortcut next to each item.
 
 ## Apps and windows
 
@@ -21,11 +21,11 @@ in the menu bar show each item's shortcut next to it.
 | `Super+Shift+Tab` | terminal see-through: solid → glass → clear (terminals only) |
 | `Super+Alt+D` | dashboard (fastfetch, clock, cava) |
 
-New windows open **floating and centred**, at 900 × 560; dialogs keep their own size. Turn that off in *Settings → Desktop & Dock → Windows → Open windows floating*;
-`Super+Alt+Space` still switches a single window either way.
+New windows open **floating in the middle**, at 900 × 560. Dialogs keep their own size. Don't like that? Turn it off in *Settings →
+Desktop & Dock → Windows → Open windows floating*. `Super+Alt+Space` still switches one window between floating and tiled.
 
-`Super+Alt+S` puts hidden windows back exactly how they were: their workspace, floating or tiled, size, position and full screen.
-"Nothing focused" means everything is hidden, the workspace is empty, or the pointer rests on the empty desktop.
+`Super+Alt+S` brings hidden windows back just like they were: same workspace, same size, same place, full screen too. It does that when
+nothing is focused, so when everything is hidden, the workspace is empty, or your pointer is on the empty desktop.
 
 ## Moving around
 
@@ -72,18 +72,18 @@ New windows open **floating and centred**, at 900 × 560; dialogs keep their own
 
 ## Keys that are missing on purpose
 
-There's no shortcut to quit Hyprland, reboot or shut down. Those are easy to hit by accident. They're in the
-menus (the logo menu, *Settings → Power*) and need a second click.
+There is no key to quit Hyprland, restart or shut down. It's way too easy to hit one by accident, and always at the worst time. They're in
+the menus (the logo menu, *Settings → Power*) and you have to click twice.
 
 ## Changing shortcuts
 
 ### In Settings
 
-*System Settings → Keyboard → Keyboard Shortcuts*: click a shortcut, press the new keys. *Reset* puts one back; *Reset All Shortcuts*
-returns to the rice's defaults.
+Go to *System Settings → Keyboard → Keyboard Shortcuts*, click a shortcut and press the new keys. *Reset* puts one back. *Reset All
+Shortcuts* puts all of them back.
 
-Changes are saved in `~/.config/hypr-yukishell/yukishell/keybinds.tsv`, one line per shortcut, with the name and the keys separated by a tab.
-Leave the keys empty to turn a shortcut off:
+Your changes go to `~/.config/hypr-yukishell/yukishell/keybinds.tsv`. It has one shortcut per line: the name, a tab, then the keys. Leave
+the keys empty to turn a shortcut off:
 
 ```
 Open Browser	SUPER + O
@@ -92,7 +92,7 @@ Dashboard
 
 ### In Lua
 
-Add your own to `hypr/scripts/binds.lua` with the `bind` helper, so they show up in Settings too:
+Add your own to `hypr/scripts/binds.lua` with the `bind` helper, and they show up in Settings too:
 
 ```lua
 local bind = require("scripts.keys").bind
@@ -101,7 +101,7 @@ bind("SUPER + B", hl.dsp.exec_cmd("firefox"), "Open Firefox")
 bind("SUPER + SHIFT + B", hl.dsp.exec_cmd("firefox --private-window"), "Private Firefox")
 ```
 
-Hyprland reloads the file when you save it. Check for mistakes with `hyprctl configerrors`.
+Hyprland reloads the file when you save it. `hyprctl configerrors` shows your mistakes.
 
-Anything the shell can do can also be bound through IPC, for example
+You can put anything the shell does on a key with IPC, for example
 `bind("SUPER + N", hl.dsp.exec_cmd("qs -c YukiShell ipc call notifications open"), "Notifications")`. See [[Commands and IPC]].

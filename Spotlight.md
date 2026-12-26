@@ -1,9 +1,9 @@
-Spotlight is the search box, launcher, calculator, clipboard history and emoji picker in one. Open it with **`Super+Space`**
-or the magnifier in the menu bar.
+Spotlight finds things and opens them. It's also a calculator, your clipboard history and an emoji picker. Open it with
+**`Super+Space`** or the magnifier in the menu bar.
 
 ## Searching
 
-Start typing. Results come from:
+Just type. It looks in these places:
 
 | Source | Notes |
 | --- | --- |
@@ -17,34 +17,34 @@ Start typing. Results come from:
 
 `↑` `↓` move, `Return` opens, `Esc` closes.
 
-The buttons next to the search field open the **Apps**, **Files**, **Actions**, **Clipboard** and **Emoji** sections in one
-box under the search field, which stays where it is. Click from one section straight to another; the search field searches
-the open section, and its placeholder says which one. Click the lit button again, or press `Esc` (after clearing the text),
-to go back.
+The buttons next to the search field open **Apps**, **Files**, **Actions**, **Clipboard** and **Emoji**. They all open in the same box
+under the search field, and you can click from one to the next. What you type searches in the one that's open, and the grey text in the
+field tells you which one that is. To go back, click the lit button again, or clear the text and press `Esc`.
 
-**Files** lists the files you opened lately (from the desktop's recently-used list), newest first, with Quick Look beside
-them. Type to search your files by name. `Return` opens, `Ctrl+Return` shows the file in its folder.
+**Files** shows the files you opened lately, newest first, with a preview next to them. Type to search all your files by name. `Return`
+opens the file, `Ctrl+Return` shows it in its folder.
 
 ## Clipboard history
 
-**`Super+V`** opens Spotlight on the clipboard panel. It keeps text and pictures you copied, with thumbnails for pictures (needs `wl-clipboard` and `cliphist`).
-Picking an entry copies it and pastes it into the app you were in (terminals get `Ctrl+Shift+V`). The **⋯** button holds
-*Paste Automatically*, *Delete Selected* and *Clear History*.
+**`Super+V`** shows what you copied before, text and pictures (it needs `wl-clipboard` and `cliphist`). Pick one, and it's copied and
+pasted into the app you were using. In a terminal it presses `Ctrl+Shift+V` for you. The **⋯** button has *Paste Automatically*,
+*Delete Selected* and *Clear History*, for when you copied something you'd rather forget.
 
 ## Emoji
 
-**`Super+.`** opens the emoji panel. Search by name; recently used emoji come first. Picking one types it into the app you were in
-(needs `wtype`) and copies it.
+**`Super+.`** opens the emoji. Search by name. The ones you used lately come first. Pick one and it's typed into the app you were using
+(needs `wtype`) and copied too.
 
 ## Using another launcher
 
-To use rofi, fuzzel or another launcher instead, set it in `~/.config/hypr-yukishell/yukibar/settings.json`:
+If you like rofi, fuzzel or something else more, put it in `~/.config/hypr-yukishell/yukibar/settings.json`:
 
 ```json
 { "launcher": "fuzzel" }
 ```
 
-Leave it empty (`""`) for Spotlight. With `"reduceMotion": true` in the same file, Spotlight opens without its pop and slide animations.
+Leave it empty (`""`) for Spotlight. If you add `"reduceMotion": true` to the same file, Spotlight opens without the pop and slide
+animations.
 
 ## From scripts
 

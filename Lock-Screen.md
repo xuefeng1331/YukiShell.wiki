@@ -1,26 +1,27 @@
-**YukiLock** is the lock screen. It's a separate Quickshell config (`~/.config/quickshell/YukiLock`) and runs as its own process, so
-a YukiShell crash can never take the lock down with it.
+**YukiLock** is the lock screen. It has its own Quickshell config (`~/.config/quickshell/YukiLock`) and runs on its own. If YukiShell
+crashes, your PC stays locked.
 
 ## Locking
 
-- **`Super+L`**, *Lock Screen* in the logo menu, the Control Center or Spotlight.
-- **Before sleep**: hypridle's `before_sleep_cmd` locks the session first. YukiShell sets this up when Hyprland starts
-  (`enable-sleep-lock.sh`, which keeps your other hypridle settings and makes a backup once).
-- **Settings → Lock Screen → Lock Screen Now** for a quick look.
+- Press **`Super+L`**, or use *Lock Screen* in the logo menu, the Control Center or Spotlight.
+- **Before sleep** it locks by itself. YukiShell sets this up with hypridle's `before_sleep_cmd` when Hyprland starts
+  (`enable-sleep-lock.sh`). It keeps your other hypridle settings and makes a backup once.
+- **Settings → Lock Screen → Lock Screen Now** if you only want a quick look.
 
-Locking is instant: a warmed-up YukiLock waits in the background (idle, no CPU), so the lock appears in about a third of a second
-with the animated wallpaper already playing. After you unlock, it starts a fresh one for next time.
+It's fast. A YukiLock is always waiting in the background, using no CPU, so the lock shows up in about a third of a second with your
+moving wallpaper already playing. After you unlock, a new one starts waiting. Very patient program.
 
-Your password is checked through PAM with `/etc/pam.d/hyprlock`, the same stack hyprlock uses, so keep the `hyprlock` package
-installed even though you don't run hyprlock itself.
+Your password is checked by PAM with `/etc/pam.d/hyprlock`, the same file hyprlock uses. So keep the `hyprlock` package installed, even if
+you never run it.
 
-## What's on it
+## What you see
 
 - A big **clock** and the **date**, in your language.
-- **Now Playing** with the album cover, controls and progress. Tap the cover to enlarge it (*artwork mode*); with *Album background*
-  on, the cover's colours fill the screen. Spotify tracks can play their looping **Canvas** video there.
-- **Notifications** (optional), showing only the app and the time, never the message.
-- Your **picture** and name from *Settings → Users & Groups*: the *Nickname* there when you set one, otherwise your full name.
+- **Now Playing** with the cover, buttons and progress. Click the cover to make it big (*artwork mode*). With *Album background* on, its
+  colours fill the screen. Spotify songs can play their looping **Canvas** video there.
+- **Notifications**, if you want them. You only see the app and the time, never the message, so nobody can read your chats over your
+  shoulder.
+- Your **picture** and your name from *Settings → Users & Groups*. If you set a *Nickname* there, you see that instead of your full name.
 
 ## Settings
 
@@ -48,11 +49,11 @@ qs -c YukiLock ipc call lockscreen state             # ready | busy
 YUKILOCK_PREVIEW=1 qs -c YukiLock                    # draw it in a window instead of locking (for tweaking)
 ```
 
-If the lock screen ever dies while locked, Hyprland keeps the session locked and the helper starts a new one that takes over.
+If the lock screen ever dies while the PC is locked, Hyprland keeps it locked and the helper starts a new one.
 
-## Don't
+## Please don't
 
-- Don't run **hyprlock** as your locker alongside it. Keep the package for its PAM file only.
-- Don't remove `/etc/pam.d/hyprlock`: without it nothing can unlock.
+- Don't use **hyprlock** to lock next to it. Keep the package, only for its PAM file.
+- Don't delete `/etc/pam.d/hyprlock`. Without it nothing can unlock your PC. Not even you.
 
 See also: [[Notifications and Focus]] · [[Troubleshooting]]

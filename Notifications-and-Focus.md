@@ -1,14 +1,14 @@
-YukiShell is your **notification server**: apps send their notifications to it, it shows them as banners and keeps them in
-Notification Center. Only one program can be the server, so don't run mako, dunst, swaync or fnott alongside it (see [[Compatibility]]).
+YukiShell shows your **notifications**. Apps send them, you see a banner, and they stay in Notification Center until you clear them. Only
+one program can do this, so don't run mako, dunst, swaync or fnott next to it (see [[Compatibility]]).
 
 ## Banners and Notification Center
 
-- A **banner** slides in at the top right, under the menu bar, for each notification (up to four at a time). Click it to open the
-  app; hover it for the × to dismiss it. When a menu is open there, the banners move down below it.
-- **Notification Center** (`Super+,`, or the bell in the menu bar) lists everything you haven't cleared.
-- **Fill Code**: when a notification carries a one-time code (a 4 to 8 digit number near a word like "code", "verification",
-  "OTP", "PIN" or "mã xác thực"), its banner and card get a *Fill Code* button. It types the code into the text box you were
-  typing in and copies it too, marked sensitive so clipboard history doesn't keep it.
+- A **banner** slides in at the top right for each notification, up to four at a time. Click it to open the app. Put the pointer on it and
+  click the × to close it. If a menu is open there, the banners move below it.
+- **Notification Center** (`Super+,`, or the bell in the menu bar) has everything you haven't cleared yet. No judging.
+- **Fill Code** shows up when a notification has a login code in it. It looks for 4 to 8 digits near a word like "code",
+  "verification", "OTP", "PIN" or "mã xác thực". Click it, and the code is typed into the box you were in. It's copied too, but it stays
+  out of your clipboard history.
 
 *Settings → Notifications*:
 
@@ -24,10 +24,10 @@ Notification Center. Only one program can be the server, so don't run mako, duns
 
 ## Do Not Disturb and Focus
 
-**Do Not Disturb** silences banners and sounds; notifications still collect in Notification Center. Toggle it with the **Focus** tile in
-the [[Control Center]].
+**Do Not Disturb** hides the banners and stops the sounds. Your notifications still go to Notification Center, so you don't lose any.
+Turn it on with the **Focus** tile in the [[Control Center]].
 
-*Settings → Focus* turns it on by itself:
+*Settings → Focus* can turn it on for you:
 
 | Setting | |
 | --- | --- |

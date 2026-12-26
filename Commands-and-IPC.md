@@ -1,6 +1,6 @@
 ## Commands
 
-`install.sh` puts these in `~/.local/bin`.
+`install.sh` puts these in `~/.local/bin`:
 
 | Command | What it does |
 | --- | --- |
@@ -12,7 +12,7 @@
 | `yukishell version` | the installed version |
 | `yuki-brightness` | brightness up / down for laptops and external monitors (DDC/CI) |
 
-In the repo's `tools/`:
+These are in `tools/` in the repo:
 
 | Command | What it does |
 | --- | --- |
@@ -20,13 +20,13 @@ In the repo's `tools/`:
 | `tools/build-plugins` | builds the YukiVideo plugin (run again after a Qt update) |
 | `tools/check` | lint + translation check before committing, see [[Development]] |
 
-fish functions that come with the rice: `ll` and `cll` (listings), and `warp on | off | status` to start Cloudflare WARP only when you
-need it.
+You also get some fish functions: `ll` and `cll` (nicer lists of files), and `warp on | off | status`, which starts Cloudflare WARP only
+when you need it.
 
 ## Controlling the shell (IPC)
 
-Everything below is `qs -c YukiShell ipc call <target> <function> [arguments]`. Bind any of them to a key in `hypr/scripts/binds.lua`
-(see [[Keybindings]]) or use them in scripts. `qs -c YukiShell ipc show` lists them all.
+Everything here is `qs -c YukiShell ipc call <target> <function> [arguments]`. Put it on a key in `hypr/scripts/binds.lua` (see
+[[Keybindings]]) or use it in a script. `qs -c YukiShell ipc show` lists all of them.
 
 | Target | Functions |
 | --- | --- |
@@ -48,7 +48,7 @@ Everything below is `qs -c YukiShell ipc call <target> <function> [arguments]`. 
 | `windows` | `raise <address>` (focus a window, bringing it back if minimised or hidden), `restore <minimized\|hidden>` (bring all of them back) |
 | `glass` | `captures <true\|false>` (live window captures for the glass) |
 
-The lock screen is a separate config:
+The lock screen has its own:
 
 | Command | |
 | --- | --- |
@@ -71,7 +71,7 @@ qs -c YukiShell ipc call gaming on; mygame; qs -c YukiShell ipc call gaming off
 
 ## Helper scripts
 
-Linked to `~/.config/hypr-yukishell/scripts/`:
+These are linked to `~/.config/hypr-yukishell/scripts/`:
 
 | Script | |
 | --- | --- |
@@ -81,5 +81,5 @@ Linked to `~/.config/hypr-yukishell/scripts/`:
 | `yukishell-gaming.sh <on\|off\|status>` | Game Mode's system side |
 | `yukishell-make-sounds.py` | generates the UI sounds |
 
-And in `~/.config/hypr/bin/`: `dashboard` (`Super+Alt+D`), `toggle-opacity` (`Super+Shift+Tab`), `hide-window` (`Super+Alt+S`),
+And in `~/.config/hypr/bin/` there is `dashboard` (`Super+Alt+D`), `toggle-opacity` (`Super+Shift+Tab`), `hide-window` (`Super+Alt+S`) and
 `float-chromium`.

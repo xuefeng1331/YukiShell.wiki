@@ -1,4 +1,4 @@
-## Repo layout
+## Where things are
 
 ```
 hypr-yukishell/
@@ -34,31 +34,32 @@ hypr-yukishell/
 └── tools/                     doctor, check, build-plugins, i18n-check.py, make-logo.py
 ```
 
-Because the configs are **symlinks** into the repo, editing a file in `~/hypr-yukishell` changes your running desktop.
+The configs on your PC are **links** into the repo. So if you edit a file in `~/hypr-yukishell`, you're editing the desktop you're using
+right now. Have fun, be careful.
 
 ## Working on the shell
 
-- **QML hot-reloads** a few seconds after you save; a notice under the menu bar says *YukiShell reloaded*, or shows the error.
-  A syntax error keeps the old version running. The full log:
-  `qs log -c YukiShell` or `~/.local/state/hypr-yukishell/YukiShell.log`.
-- **Language files are cached**: restart the shell after editing them.
-- **Hyprland** reloads the Lua files when they change; `hyprctl configerrors` shows mistakes.
-- **The lock screen never hot-reloads** while locked. Use `YUKILOCK_PREVIEW=1 qs -c YukiLock` to see it in a window.
-- **Shaders** (`*.frag`) ship ready-built as `*.frag.qsb`. After editing one, rebuild it with `qsb` from `qt6-shadertools`
-  (`/usr/lib/qt6/bin/qsb --qt6 -o name.frag.qsb name.frag`) and commit both files; users without `qt6-shadertools` get the `.qsb`.
-- `qs -c YukiShell ipc show` lists the IPC functions, handy for testing.
-- What's the shell spending CPU on? `yukishell stats -w`.
+- **QML reloads by itself** a few seconds after you save. A small notice under the menu bar says *YukiShell reloaded*, or shows you the
+  error. If you made a syntax error, the old version keeps running. The full log is in `qs log -c YukiShell` or
+  `~/.local/state/hypr-yukishell/YukiShell.log`.
+- **Language files are cached**, so restart the shell after you edit them.
+- **Hyprland** reloads the Lua files when they change. `hyprctl configerrors` shows your mistakes.
+- **The lock screen never reloads while it's locked.** Use `YUKILOCK_PREVIEW=1 qs -c YukiLock` to look at it in a window.
+- **Shaders** (`*.frag`) come already built as `*.frag.qsb`. If you edit one, build it again with `qsb` from `qt6-shadertools`
+  (`/usr/lib/qt6/bin/qsb --qt6 -o name.frag.qsb name.frag`) and commit both files. People without `qt6-shadertools` use the `.qsb`.
+- `qs -c YukiShell ipc show` lists all the IPC functions. Useful for testing.
+- CPU going crazy? `yukishell stats -w`.
 
-## Before committing
+## Before you commit
 
 ```sh
 tools/check
 ```
 
-It syntax-checks the Lua, fish, shell, Python, JSON, JS and QML, and lists any interface text a language is missing. It takes about ten
-seconds. Every new string the user can see needs a translation in all six `lang/*.js` files.
+It checks the syntax of the Lua, fish, shell, Python, JSON, JS and QML files, and tells you if a language is missing some text. It takes
+about ten seconds. If you add text that people can see, it needs a translation in all six `lang/*.js` files.
 
-## Commit style
+## How commits look
 
 [Conventional Commits](https://www.conventionalcommits.org), one line, lower case:
 
@@ -69,11 +70,11 @@ docs(readme): mention qt6ct
 chore(release): v1.5
 ```
 
-Common scopes: `bar`, `dock`, `settings`, `widgets`, `lock`, `glass`, `wallpaper`, `binds`, `rules`, `install`, `tools`, `i18n`.
+Scopes I use a lot: `bar`, `dock`, `settings`, `widgets`, `lock`, `glass`, `wallpaper`, `binds`, `rules`, `install`, `tools`, `i18n`.
 
 ## Releases
 
-Version numbers live in `shell/YukiShell/Version.js`. A release is a commit `chore(release): vX.Y`, a tag `vX.Y`, and a GitHub release
-with notes grouped by area (see the [[Changelog]]).
+The version number is in `shell/YukiShell/Version.js`. For a release I make a commit `chore(release): vX.Y`, a tag `vX.Y` and a GitHub
+release with notes (see the [[Changelog]]).
 
 Issues and pull requests are welcome.

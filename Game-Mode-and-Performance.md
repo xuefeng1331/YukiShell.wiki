@@ -1,19 +1,18 @@
 ## Game Mode
 
-Game Mode frees the GPU and CPU for games and puts everything back afterwards.
+Game Mode turns off the pretty stuff so your game gets the GPU and CPU. When you're done, everything comes back.
 
-**Turn it on** with `Super+G`, the **Game Mode** tile in the [[Control Center]], or automatically for fullscreen games
+**Turn it on** with `Super+G`, or the **Game Mode** tile in the [[Control Center]]. It can also start by itself for fullscreen games
 (*Settings → Power → Game Mode → Turn on automatically for fullscreen games*).
 
 While it's on:
 
-- Hyprland's **blur, shadows and animations** are turned off (your exact settings are saved first).
-- The **animated wallpaper is frozen** (mpvpaper is paused at the process level, so nothing is decoded).
-- The **power profile** switches to *performance* (needs `power-profiles-daemon`).
-- YukiShell's [[Liquid Glass]] drops to a plain blur and stops its live window captures.
+- Hyprland's **blur, shadows and animations** are off. Your own settings are saved first.
+- A **moving wallpaper is frozen**. mpvpaper is really paused, so it uses nothing.
+- The **power profile** is set to *performance* (needs `power-profiles-daemon`).
+- The [[Liquid Glass]] becomes a plain blur and stops taking live pictures of your windows.
 
-Turning it off restores exactly what was saved. It's safe to toggle quickly; the last request always wins, so the wallpaper is never
-left frozen.
+Turn it off and you get back exactly what you had. You can also smash the button, only the last press counts.
 
 ```sh
 qs -c YukiShell ipc call gaming toggle      # or on / off
@@ -26,9 +25,9 @@ qs -c YukiShell ipc call gaming toggle      # or on / off
 yukishell stats
 ```
 
-lists every YukiShell process (the shell, the waiting lock screen, the wallpaper player) and the helpers it started, with **CPU**,
-**RAM**, **GPU load** and **video memory** for each. The shell's CPU is split into rendering, QML and video decoding. It also lists the
-programs it starts in the background, cache sizes, and any helpers an earlier session left behind.
+This shows **CPU**, **RAM**, **GPU load** and **video memory** for everything YukiShell runs: the shell, the waiting lock screen, the
+wallpaper player and the small helpers. For the shell you also see how much CPU goes to rendering, QML and video. Under that you get the
+programs it runs in the background, the cache sizes, and helpers left over from an old session.
 
 | Option | |
 | --- | --- |
@@ -36,19 +35,19 @@ programs it starts in the background, cache sizes, and any helpers an earlier se
 | `-w` | keep refreshing (`Ctrl+C` to stop) |
 | `--json` | the same as JSON, for scripts |
 
-CPU is "% of one CPU thread", like `top`. RAM is PSS: shared libraries are split between the processes that share them, so the numbers
-add up. GPU numbers come from `nvidia-smi` on NVIDIA and from the kernel's per-process DRM statistics on AMD / Intel.
+CPU is "% of one CPU thread", like in `top`. RAM is PSS, so memory that is shared between programs isn't counted twice and you can add the
+numbers up. The GPU numbers come from `nvidia-smi` on NVIDIA, and from the kernel on AMD / Intel.
 
 ## Making it lighter
 
-Try these in order and stop when it's fast enough:
+Go down this list and stop when it feels fast enough:
 
-1. **Press `Super+G`.** If everything is fast in Game Mode, the effects are the cost.
-2. **Use a still wallpaper**, or turn on *Settings → Wallpaper → Pause behind windows*. An animated wallpaper costs the most.
-3. **Turn off *Animated wallpaper in glass*** (*Settings → Wallpaper*): the glass shows a still frame.
-4. **Turn off *Real-time glass*** (*Settings → Appearance*): windows no longer show through live.
+1. **Press `Super+G`.** If it's fast now, the effects are the problem.
+2. **Use a normal wallpaper**, or turn on *Settings → Wallpaper → Pause behind windows*. A moving wallpaper costs the most.
+3. **Turn off *Animated wallpaper in glass*** (*Settings → Wallpaper*). The glass shows a still frame.
+4. **Turn off *Real-time glass*** (*Settings → Appearance*). You don't see windows live through the glass anymore.
 5. **Set *Dock style* to Normal Blur.**
-6. **Older GPU?** Put these in `~/.config/hypr-yukishell/env`, one at a time, then `yuki-restart`:
+6. **Old GPU?** Put these in `~/.config/hypr-yukishell/env`, one at a time, then run `yuki-restart`:
 
    ```sh
    export QSG_RHI_BACKEND=opengl        # use OpenGL, not Vulkan
@@ -56,7 +55,7 @@ Try these in order and stop when it's fast enough:
    export QT_QUICK_BACKEND=software     # last resort: software drawing, no Liquid Glass
    ```
 
-Make sure the **YukiVideo** plugin is built (`tools/build-plugins`; run it again after a Qt update). Without it, every glass panel decodes
-the animated wallpaper on its own.
+Make sure you have the **YukiVideo** plugin (`tools/build-plugins`, and run it again after a Qt update). Without it, every piece of glass
+decodes the moving wallpaper by itself, and your PC becomes a heater.
 
 See also: [[Liquid Glass]] · [[Troubleshooting]]

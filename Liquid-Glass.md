@@ -1,8 +1,10 @@
-Liquid Glass is YukiShell's look, always in its dark style: the menu bar's menus and popovers, the Dock, Spotlight, the Control Center, the widgets, the
-window switcher, Settings' controls and the lock screen are glass that **bends, magnifies and blurs** what's behind it, with a bright
-rim and a little colour fringing at the edges.
+Liquid Glass is the look of YukiShell. The menus, the Dock, Spotlight, the Control Center, the widgets, the window switcher, the buttons
+in Settings and the lock screen are all glass. It **bends, zooms and blurs** what's behind it, with a bright edge and a little rainbow
+at the border. There is only the dark style.
 
-## What shows through
+Is it needed? No. Is it pretty? Yes.
+
+## What you can see through it
 
 | Behind the glass | |
 | --- | --- |
@@ -11,9 +13,9 @@ rim and a little colour fringing at the edges.
 | **Windows** | live, at 60 fps, behind the Dock and the menus (*Real-time glass*; needs `grim`) |
 | **See-through terminals** | stay see-through in the glass instead of turning into a dark block |
 
-## Tuning it
+## Changing it
 
-*Settings → Appearance*:
+In *Settings → Appearance*:
 
 | Setting | What it changes |
 | --- | --- |
@@ -24,23 +26,26 @@ rim and a little colour fringing at the edges.
 | **Dock style** | Liquid Glass, or Normal Blur (a plain blur of the desktop) |
 | **Accent color** | presets, a palette, or type a hex / RGB code |
 
-*Settings → Desktop & Dock → App Switcher → Style* picks Opaque, Acrylic or Liquid Glass for the window switcher.
+*Settings → Desktop & Dock → App Switcher → Style* is for the window switcher: Opaque, Acrylic or Liquid Glass.
 
-## When it turns itself off
+## When it turns off
 
-- **[[Game Mode|Game Mode and Performance]]**: the glass drops to plain blur and live window captures stop.
-- **The shader can't run** (a very old GPU, or `QT_QUICK_BACKEND=software`): Settings says *Liquid Glass couldn't start* and uses Normal Blur.
-- While the wallpaper is still loading after a restart, so you never see a placeholder colour through the glass.
+- **[[Game Mode|Game Mode and Performance]]** changes it to a plain blur and stops the live window pictures.
+- **Your GPU can't run the shader** (a very old GPU, or `QT_QUICK_BACKEND=software`). Settings says *Liquid Glass couldn't start* and
+  uses Normal Blur.
+- For a moment after a restart, while the wallpaper loads. If it didn't wait, you'd see a wrong colour through the glass.
 
-## How it works
+## How it works (for nerds)
 
-The glass is a fragment shader, `liquidglass.frag`. The repo ships it ready-built (`liquidglass.frag.qsb`); if `qt6-shadertools` is
-installed, the shell compiles its own copy at start-up instead, so an edited shader takes effect. Each glass panel gets a picture of
-what's behind it (the wallpaper, the shared video frame and, for real-time glass, captures of the windows), blurs it, and the shader
-bends it through a rounded "lens" with a bezel, thickness, dispersion and rim. One video decoder (the YukiVideo plugin) feeds every
-panel the same animated-wallpaper frame.
+The glass is a shader called `liquidglass.frag`. The repo has it already built (`liquidglass.frag.qsb`). If you have
+`qt6-shadertools`, the shell builds its own copy when it starts, so you can edit the shader and see what happens.
 
-Window pictures arrive from Hyprland drawn over black, so YukiShell keeps track of how transparent each window really is (kitty's
-`background_opacity`, and what `Super+Shift+Tab` changed) and draws them back with that transparency.
+Every glass panel gets a picture of what's behind it: the wallpaper, the current video frame, and with real-time glass also the windows.
+It blurs that picture, and then the shader bends it like a thick lens with round corners. One video decoder (the YukiVideo plugin) gives
+the same wallpaper frame to all the panels.
+
+There is one annoying part. Hyprland gives us window pictures on a black background, so a see-through terminal would look like a black
+box. YukiShell remembers how see-through each window really is (kitty's `background_opacity`, and what you changed with
+`Super+Shift+Tab`) and draws it that way.
 
 See also: [[Wallpapers]] · [[Game Mode and Performance]]

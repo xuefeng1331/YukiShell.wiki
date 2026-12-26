@@ -1,36 +1,36 @@
-The menu bar runs along the top of every monitor. Its menus, popovers and hover tiles are [[Liquid Glass]]; the text and icons on
-the bar and in its menus are always white, whatever is behind them.
+The menu bar is at the top of every monitor. Its menus are [[Liquid Glass]]. The text and icons are always white, whatever is behind them.
 
 ## From left to right
 
 | Part | What it does |
 | --- | --- |
-| **Logo menu** | *About This Linux*, *System Settings…*, *Sleep*, *Restart…*, *Shut Down…*, *Lock Screen*, *Log Out…* (the ones with … ask for a second click). The logo can be the Arch mark, an Apple logo or your own picture (*Settings → Menu Bar → Menu Bar logo*). |
-| **Application menus** | the focused app's name (About, Hide, Quit, Force Quit), then *File*, *Edit*, *View*, *Window* and *Help*. The items fit the app: tabs and private windows for a browser, a new terminal for kitty, zoom and reload in *View*, moving the window between workspaces and monitors in *Window*, screenshots and the colour picker in *File*, clipboard history and emoji in *Edit*, the Hyprland keybinds in *Help*. Each item shows its shortcut. With no window focused the name reads *Desktop*. |
-| **Workspace switcher** | the workspaces in use, numbered in Han characters (一 二 三 … 十) by default; see [Workspace numbers](#workspace-numbers). Neighbouring busy workspaces share one glass pill. Click to switch, scroll to step through them (one workspace per wheel notch or touchpad swipe). |
-| **Live wallpaper button** | pauses / plays an animated wallpaper; only shown while the wallpaper is a video. |
-| **Privacy indicators** | a dot while an app uses the microphone, a camera or screen sharing; it goes away as soon as it stops. |
-| **System tray** | icons of tray apps (Discord, Steam, …). Click an icon for its menu. Icons fade in and out as their apps start and quit. |
-| **Keyboard layout** | the current layout (only with two or more layouts); click for the list, scroll over it to cycle. |
-| **Input method** | fcitx5's tray item, drawn in the bar's white: a keyboard while you type plain letters, **VI** for Vietnamese, **拼** for Pinyin (あ, 한, 中 … for other input methods). It follows `Ctrl+Space` right away. Click to switch, right-click for fcitx's menu. |
-| **Volume** | slider, output and input devices, and per-app volume for anything playing. Scroll over the icon to change the volume. |
-| **Phone** | only while a phone is plugged in and set to *File transfer*: *Import Photos* copies the new pictures and videos from its camera folder to `Pictures/<phone name>` (fixing broken dates and wrong extensions), *Show in Files* opens it. |
-| **AirPods** | battery for each bud and the case, Noise Control and Conversation Awareness. Needs [LibrePods](https://github.com/librepods-org/librepods) running. |
-| **Bluetooth** | devices and a toggle. Hidden when there's no Bluetooth adapter. |
-| **Wi-Fi and network** | networks to join, or *Network Settings…* on a wired-only PC. |
-| **Spotlight** | the magnifier opens [[Spotlight]]. |
+| **Logo menu** | *About This Linux*, *System Settings…*, *Sleep*, *Restart…*, *Shut Down…*, *Lock Screen*, *Log Out…*. The ones with … need a second click. The logo can be the Arch one, an Apple one or your own picture (*Settings → Menu Bar → Menu Bar logo*). |
+| **App menus** | the name of the app you're using (About, Hide, Quit, Force Quit), then *File*, *Edit*, *View*, *Window* and *Help*. What's inside depends on the app. A browser gets tabs and private windows, kitty gets a new terminal. *View* has zoom and reload, *Window* moves the window to other workspaces and monitors, *File* has screenshots and the colour picker, *Edit* has the clipboard history and emoji, *Help* has the Hyprland keybinds. Every item shows its shortcut. If no window is focused, the name is *Desktop*. |
+| **Workspaces** | the ones you're using, with Han numbers (一 二 三 … 十) unless you [change that](#workspace-numbers). Busy ones next to each other share one glass pill. Click to switch, or scroll (one workspace per notch or swipe). |
+| **Live wallpaper button** | pauses and plays a moving wallpaper. You only see it when the wallpaper is a video. |
+| **Privacy dot** | shows up when an app uses your microphone, your camera or shares your screen. It goes away when the app stops. |
+| **System tray** | the icons of Discord, Steam and so on. Click one for its menu. |
+| **Keyboard layout** | only if you have two or more. Click for the list, or scroll over it. |
+| **Input method** | the fcitx5 icon. A keyboard means plain letters, **VI** is Vietnamese, **拼** is Pinyin (あ, 한, 中 … for others). It changes as soon as you press `Ctrl+Space`. Click to switch, right-click for fcitx's menu. |
+| **Volume** | a slider, your outputs and inputs, and the volume of each app that plays something. You can also scroll over the icon. |
+| **Phone** | only when a phone is plugged in and set to *File transfer*. *Import Photos* copies the new pictures and videos from its camera folder to `Pictures/<phone name>`, and fixes broken dates and wrong file endings. *Show in Files* opens the folder. |
+| **AirPods** | the battery of each bud and the case, Noise Control and Conversation Awareness. You need [LibrePods](https://github.com/librepods-org/librepods) running. |
+| **Bluetooth** | your devices and an on/off switch. No Bluetooth adapter, no icon. |
+| **Wi-Fi and network** | networks you can join, or *Network Settings…* if your PC only has a cable. |
+| **Spotlight** | the magnifier, opens [[Spotlight]]. |
 | **Control Center** | opens the [[Control Center]]. |
 | **Notifications** | opens Notification Center (see [[Notifications and Focus]]). |
-| **Clock** | click it for the **calendar**, which grows out of the clock like the Wi-Fi menu. |
+| **Clock** | click it for the **calendar**. |
 
-On the right the order is fixed: other apps' tray icons, live wallpaper, input method, keyboard layout, volume, phone, AirPods,
-Bluetooth, Wi-Fi, battery, notifications, Spotlight, Control Center, clock. Tray icons come and go at the left end, so nothing else moves.
+The right side always has the same order: tray icons, live wallpaper, input method, keyboard layout, volume, phone, AirPods, Bluetooth,
+Wi-Fi, battery, notifications, Spotlight, Control Center, clock. Tray icons come and go at the left end, so the rest never moves away from
+your pointer.
 
-Every part except the clock and the phone can be switched off in *Settings → Menu Bar → Top Bar Widgets*.
+You can turn off every part except the clock and the phone in *Settings → Menu Bar → Top Bar Widgets*.
 
 ## Workspace numbers
 
-*Settings → Menu Bar → Top Bar Widgets → Workspace numbers* chooses how the workspaces are written:
+*Settings → Menu Bar → Top Bar Widgets → Workspace numbers*:
 
 | Style | 1, 2, 3 … 10, 11 |
 | --- | --- |
@@ -41,15 +41,14 @@ Every part except the clock and the phone can be switched off in *Settings → M
 | **Numbers** | 1 2 3 … 10, 11 |
 | **Match the language** | follows the interface language: Chinese → Han, Japanese → Japanese, Korean → Korean, any other → Numbers |
 
-Cells grow to fit longer labels such as ジュウキュウ or XVIII. Only the label changes; the workspaces themselves are still 1, 2, 3 for
-Hyprland and your shortcuts.
+Long ones like ジュウキュウ or XVIII get more space. Only the text changes. For Hyprland and your shortcuts it's still 1, 2, 3.
 
 ## Clock and calendar
 
 In *Settings → Menu Bar*:
 
-- **24-hour clock** (shared with the lock screen), **Show date**, **Show seconds**
-- **First day of the week**, Sunday to Saturday (every calendar, the Calendar widget included)
+- **24-hour clock** (the lock screen uses it too), **Show date**, **Show seconds**
+- **First day of the week**, from Sunday to Saturday. All calendars use it, the Calendar widget too.
 - **Battery percentage** on laptops
 
 ## Size and look
@@ -63,10 +62,10 @@ In *Settings → Menu Bar*:
 | Bar background | a blurred background strip (needs the Hyprland layer rule `blur` on `yukibarbg`, which the rice sets) |
 | Real-time glass / Animated wallpaper in glass | see [[Liquid Glass]] |
 
-## Popover behaviour
+## How the menus behave
 
-- Popovers open from the icon you clicked: the glass shape springs out of it, sharpens, then the content fades up.
-- Clicking another bar item switches popovers directly; clicking outside or pressing `Esc` closes them.
-- Hovering the bar shows a soft glass tile under the item under the pointer.
+- They grow out of the icon you clicked, and then the content fades in.
+- Click another icon and it goes straight to that menu. Click outside or press `Esc` to close it.
+- When you point at something in the bar, a soft piece of glass shows up behind it.
 
 See also: [[Settings Reference]] · [[Keybindings]]

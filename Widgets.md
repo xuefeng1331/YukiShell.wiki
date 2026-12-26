@@ -1,7 +1,7 @@
-Desktop widgets sit on the wallpaper, under your windows. They're drawn in [[Liquid Glass]] that bends the wallpaper (and an
-animated wallpaper plays inside them).
+Widgets sit on your wallpaper, under your windows. They're made of [[Liquid Glass]], so they bend the wallpaper behind them. If it's a
+moving one, it moves in there too.
 
-A fresh install starts with **Now Playing** (2×2) in the top-left corner and a large **Weather** (2×2) in the top-right.
+On a new install you get **Now Playing** (2×2) at the top left and a big **Weather** (2×2) at the top right.
 
 ## The widgets
 
@@ -15,20 +15,18 @@ A fresh install starts with **Now Playing** (2×2) in the top-left corner and a 
 
 ## Adding, moving and resizing
 
-*Settings → Widgets*:
+In *Settings → Widgets*:
 
-- **Add a Widget** picks the widget and its look (*Liquid Glass*, *Normal*, *Light* or *Dark*); it appears on the desktop.
-- **On Your Desktop** lists them, with *Remove* and *Remove All*.
-- **Arrange widgets** (*Edit on Desktop*) starts edit mode:
-  - **drag** a widget to move it; it snaps to the grid,
-  - **drag its corner** to resize it in grid cells, from **1×1 up to 4×4**. It turns red where it would overlap another widget or run off
-    the screen, and springs back if you let go there.
-- **Widget size** makes every widget's grid cells smaller or larger.
+- **Add a Widget**: choose the widget and its look (*Liquid Glass*, *Normal*, *Light* or *Dark*), and it shows up on the desktop.
+- **On Your Desktop** lists the ones you have, with *Remove* and *Remove All*.
+- **Arrange widgets** (*Edit on Desktop*) lets you move them:
+  - **drag** a widget and it snaps to the grid,
+  - **drag its corner** to resize it, from **1×1 up to 4×4**. If it turns red, it doesn't fit there. Let go and it jumps back.
+- **Widget size** makes all of them smaller or bigger.
 
-### Every shape has its own design
+### Different shapes, different layouts
 
-A widget isn't just scaled up. Tall cards (one column), strips (4×1) and wide "hero" cards (four columns, two or more rows) each lay
-the information out differently:
+A bigger widget is not just the small one with a zoom. The layout changes with the shape:
 
 | Widget | Tall | Strip (4×1) | Hero (4×2 and up) |
 | --- | --- | --- | --- |
@@ -39,14 +37,14 @@ the information out differently:
 
 ## The Now Playing widget
 
-It follows the player you're using (Spotify, a browser, mpv, …). The animated wallpaper is never treated as a player.
+It follows the player you're using (Spotify, a browser, mpv, …). Your moving wallpaper doesn't count as a player.
 
-- **Long titles** hold still for 7.5 s, roll to their end, rest there for 3.3 s, then start over (only while playing).
-- **Paused**: the cover, title and controls stay while the player is still open.
-- **Nothing open**: it shows *No Music Playing* with a plain note.
-- **mpv** needs the `mpv-mpris` plugin to show up (mpv has no MPRIS support of its own).
+- **Long titles** wait 7.5 s, roll to the end, wait 3.3 s, then start again. Only while the song is playing.
+- **Paused**: the cover, title and buttons stay as long as the player is open.
+- **Nothing open**: it says *No Music Playing* and shows a note. A bit sad, really. Put something on.
+- **mpv** only shows up if you install `mpv-mpris`.
 
-Settings in *Settings → Widgets → Music Widget*:
+The settings are in *Settings → Widgets → Music Widget*:
 
 | Setting | |
 | --- | --- |
@@ -58,12 +56,12 @@ Settings in *Settings → Widgets → Music Widget*:
 
 ## Weather
 
-*Settings → Widgets → Weather*:
+In *Settings → Widgets → Weather*:
 
 - **Temperature unit**: °C or °F.
-- **Location**: *Automatic* finds you from your IP address; or type a **City** (e.g. *London*).
+- **Location**: *Automatic* guesses it from your IP address. You can also type a **City** (like *London*).
 
-The last forecast is kept in `~/.cache/yukishell/weather.json`, so the widget shows it right away after a restart and refreshes in the
+The last forecast is saved in `~/.cache/yukishell/weather.json`. So after a restart you see the weather right away, and it updates in the
 background.
 
 ## From scripts
@@ -77,7 +75,7 @@ qs -c YukiShell ipc call widgets remove 2
 qs -c YukiShell ipc call widgets refresh
 ```
 
-`add` takes a type (`weather`, `calendar`, `clock`, `player`), a style (`liquid`, `normal`, `light`, `dark`) and a size (`small`,
+`add` wants a type (`weather`, `calendar`, `clock`, `player`), a style (`liquid`, `normal`, `light`, `dark`) and a size (`small`,
 `medium`, `large`).
 
 See also: [[Wallpapers]] · [[Commands and IPC]]

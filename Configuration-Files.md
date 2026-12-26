@@ -1,9 +1,9 @@
-Most things are set in [[System Settings|Settings Reference]]. This page covers what lives in files.
+Most things are in [[System Settings|Settings Reference]]. This page is for the people who like files.
 
 ## Where your settings are
 
-Everything is in one folder, `~/.config/hypr-yukishell/` (*Settings → About → Shell settings* opens it). Older versions kept
-these folders straight in `~/.config/`: the shell moves them in by itself and leaves a link at the old place.
+They're all in one folder, `~/.config/hypr-yukishell/` (*Settings → About → Shell settings* opens it). Older versions put these folders
+straight in `~/.config/`. The shell moves them for you and leaves a link in the old place.
 
 | Path | What |
 | --- | --- |
@@ -20,13 +20,15 @@ these folders straight in `~/.config/`: the shell moves them in by itself and le
 | `~/.local/state/hypr-yukishell/YukiShell.log` | the shell's log |
 | `~/.cache/yukishell` | thumbnails, weather, compiled shaders and other caches (safe to delete while the shell is stopped) |
 
-The JSON files are written by the shell. After editing one, run `yuki-restart` right away: the shell rewrites the file whenever
-you change a setting, which would undo your edit. To start over, move a file away (`mv ~/.config/hypr-yukishell/yukibar/settings.json{,.old}`)
-and restart; the shell comes back with its defaults.
+The shell writes the JSON files. If you edit one, run `yuki-restart` right after. The shell writes the file again every time you change a
+setting, so your edit would be lost.
 
-### Keys you might want
+Want to start over? Move the file away (`mv ~/.config/hypr-yukishell/yukibar/settings.json{,.old}`) and restart. The shell comes back with
+its defaults.
 
-`~/.config/hypr-yukishell/yukibar/settings.json` (leave out what you don't change):
+### Keys you may want
+
+`~/.config/hypr-yukishell/yukibar/settings.json` (only add the ones you want to change):
 
 ```json
 {
@@ -62,9 +64,9 @@ and restart; the shell comes back with its defaults.
 }
 ```
 
-`hideMode` is `smart`, `windows`, `always` or `never`; `dockStyle` is `liquid` or `blur`.
+`hideMode` can be `smart`, `windows`, `always` or `never`. `dockStyle` can be `liquid` or `blur`.
 
-## The repo's config files
+## Config files in the repo
 
 | File | What |
 | --- | --- |
@@ -80,7 +82,7 @@ and restart; the shell comes back with its defaults.
 | `kitty/kitty.conf`, `fish/`, `fastfetch/`, `btop/`, `cava/` | the apps' configs |
 | `gtk-3.0/`, `gtk-4.0/`, `qt/` | GTK and Qt themes |
 
-Hyprland reloads the Lua files when you save them. `hyprctl configerrors` shows mistakes.
+Hyprland reloads the Lua files when you save them. `hyprctl configerrors` shows your mistakes.
 
 ## Your monitor
 
@@ -97,8 +99,8 @@ hl.monitor({
 
 ## Environment variables
 
-Copy `shell/env.example` to `~/.config/hypr-yukishell/env` and uncomment what you need. `yuki-start` reads it before starting the shell;
-run `yuki-restart` afterwards.
+Copy `shell/env.example` to `~/.config/hypr-yukishell/env` and uncomment what you need. `yuki-start` reads it before it starts the shell, so
+run `yuki-restart` after you change it.
 
 ```sh
 # icons for the Dock and Spotlight (empty: your GTK icon theme, else Papirus, WhiteSur, Tela, Adwaita or breeze)
@@ -110,7 +112,7 @@ export QS_ICON_THEME=Papirus-Dark
 #export QT_QUICK_BACKEND=software     # last resort, turns off Liquid Glass
 ```
 
-## Terminal, launcher and file manager the shell uses
+## Which terminal, launcher and file manager the shell uses
 
 `~/.config/hypr-yukishell/yukibar/settings.json`:
 
@@ -123,12 +125,12 @@ export QS_ICON_THEME=Papirus-Dark
 }
 ```
 
-- `launcher` empty means Spotlight; or put in `fuzzel`, `rofi -show drun` and so on.
-- `reduceMotion: true` turns off Spotlight's pop and slide animations.
+- `launcher`: empty means Spotlight. You can put `fuzzel`, `rofi -show drun` and so on.
+- `reduceMotion`: `true` turns off Spotlight's pop and slide animations.
 
-Terminals opened from the shell use your login shell (`chsh -s /usr/bin/fish` to change it, then restart the shell).
+Terminals you open from the shell use your login shell. Change it with `chsh -s /usr/bin/fish`, then restart YukiShell.
 
-## Terminal transparency
+## How see-through the terminal is
 
 `kitty/kitty.conf`:
 
@@ -137,20 +139,20 @@ background_opacity 0.55
 dynamic_background_opacity yes
 ```
 
-`Super+Shift+Tab` cycles a terminal between solid, this glass value, and clear.
+`Super+Shift+Tab` goes from solid to this number to fully clear, then back to solid.
 
 ## Qt and KDE apps
 
-Without KDE Plasma, Qt apps such as Dolphin are themed through **qt6ct** (`QT_QPA_PLATFORMTHEME=qt6ct`, set in `look.lua`):
+You don't need KDE Plasma. Qt apps like Dolphin get their theme from **qt6ct** (`QT_QPA_PLATFORMTHEME=qt6ct`, set in `look.lua`):
 
 - `qt/qt6ct/YukiShell.conf`: the Catppuccin colours, linked to `~/.config/qt6ct/colors/`
-- `~/.config/qt6ct/qt6ct.conf`: written by `install.sh` (Breeze style, Papirus-Dark icons, Noto Sans / JetBrainsMono Nerd Font)
-- `kdeglobals`: the *CatppuccinMauve* scheme for KDE apps, and kitty as their terminal
+- `~/.config/qt6ct/qt6ct.conf`: made by `install.sh` (Breeze style, Papirus-Dark icons, Noto Sans / JetBrainsMono Nerd Font)
+- `kdeglobals`: the *CatppuccinMauve* colours for KDE apps, with kitty as their terminal
 
-Needs `qt6ct` and `breeze`.
+You need `qt6ct` and `breeze` for this.
 
 ## Colours
 
-The whole palette is in `hypr/scripts/theme.lua`. The shell's accent colour is in *Settings → Appearance*.
+All the colours are in `hypr/scripts/theme.lua`. The shell's accent colour is in *Settings → Appearance*.
 
 See also: [[Commands and IPC]] · [[Keybindings]]

@@ -1,7 +1,7 @@
-**System Settings** (`Super+Z`, the logo menu, or the gear in the Dock) is where almost everything is set. Changes apply right away.
-Panes for hardware you don't have (Wi-Fi, Bluetooth, Trackpad, Battery) are hidden or greyed out.
+Almost everything is in **System Settings**. Open it with `Super+Z`, the logo menu, or the gear in the Dock. Changes work right away. Pages
+for things your PC doesn't have (Wi-Fi, Bluetooth, Trackpad, Battery) are hidden or grey.
 
-You can open a pane directly: `qs -c YukiShell ipc call settings pane displays` (the pane ids are in brackets below).
+You can open a page from a terminal: `qs -c YukiShell ipc call settings pane displays`. The name to use is next to each page below.
 
 ## Network
 
@@ -21,8 +21,8 @@ You can open a pane directly: `qs -c YukiShell ipc call settings pane displays` 
 | **Displays** `displays` | brightness, Night Shift and its colour temperature, main display (the Dock, widgets, desktop icons and lock screen controls), **resolution** and **refresh rate** |
 | **Power** (or **Battery**) `battery` | battery level, energy mode, CPU model / governor / clock / load / temperature, GPU load / temperature / memory / power draw (NVIDIA), uptime, Keep Awake, Game Mode, Sleep / Restart / Shut Down (click twice) |
 
-**Changing the resolution:** a new mode goes back by itself after 15 seconds unless you press **Keep**, so a mode your screen can't
-show can't lock you out. Kept modes are saved in `~/.config/hypr-yukishell/yukishell/monitor-modes.tsv` and applied at every start.
+**About the resolution:** if you choose a new one and don't press **Keep**, the old one comes back after 15 seconds. So if your screen
+goes black, just wait. The ones you keep are saved in `~/.config/hypr-yukishell/yukishell/monitor-modes.tsv` and used at every start.
 
 ## Desktop
 
@@ -57,9 +57,9 @@ show can't lock you out. Kept modes are saved in `~/.config/hypr-yukishell/yukis
 | **Cursor** `cursor` | cursor theme (with previews), *Add Cursor Theme…*, size, hide while typing, hide when idle, focus follows the mouse, jump to the focused window, magnifier |
 | **Trackpad** `trackpad` | tap to click, natural scrolling, ignore while typing, scrolling speed |
 
-**Cursor themes:** *Add Cursor Theme…* takes a Linux cursor theme folder, or a **Windows cursor pack** (`.cur` / `.ani` files with an
-`install.inf`), which it converts into a Linux theme in several sizes, animations included. Added themes go to `~/.local/share/icons`.
-GTK, Qt/KDE and X apps follow the cursor you pick.
+**Cursor themes:** *Add Cursor Theme…* takes a folder with a Linux cursor theme. It also takes a **Windows cursor pack** (`.cur` / `.ani`
+files with an `install.inf`) and turns it into a Linux theme in several sizes, animations too. So yes, your anime cursor from 2012 works.
+Themes you add go to `~/.local/share/icons`. GTK, Qt/KDE and X apps use the same cursor.
 
 ## Other
 
@@ -68,4 +68,4 @@ GTK, Qt/KDE and X apps follow the cursor you pick.
 | **Applications** `apps` | apps kept in the Dock, *Choose App…*, *Custom App…* |
 | **About** `about` | version, credits, source code link |
 
-See also: [[Configuration Files]] for what's stored where.
+See also: [[Configuration Files]] for where all of this is saved.

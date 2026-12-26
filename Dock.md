@@ -1,22 +1,22 @@
-The Dock sits at the bottom of the main monitor. It holds the apps you keep in it, the apps that are running, previews of
-open windows and a button for System Settings. Its glass shows the windows behind it live, at 60 fps, and see-through
-terminals stay see-through in it.
+The Dock is at the bottom of your main monitor. It has your favourite apps, the apps that are open, previews of your windows and a button
+for System Settings. It's glass, so you can see the windows behind it, live at 60 fps. See-through terminals stay see-through in it.
 
-## Using it
+## How to use it
 
-- **Click** an app to open it, or to focus its window if it's already running; with several windows, each click brings the next
-  one forward. A minimised window comes back onto this desktop when the app has none showing. Running apps have a dot under them.
-- **Right-click** an app for its menu: its open windows (the active one ticked), *Keep in Dock* / *Remove from Dock*, *New Window* (or *Open*) and *Quit*.
-- **Drag** icons to reorder them.
-- Hovering an icon shows its name in a glass label (*Settings → Desktop & Dock → Show labels*).
-- Opening apps bounce while they start (*Animate opening applications*).
-- **Trash**, at the end: full or empty, it hops when something lands in it. Click it to open it in the file manager; right-click
-  for *Empty Trash* (click twice to confirm). Drop desktop icons or files from a file manager on it to throw them away.
-  *Settings → Desktop & Dock → Show Trash in the Dock*.
+- **Click** an app to open it. If it's already open, you go to its window. If it has many windows, every click brings the next one. If the
+  only one is minimised, it comes back to the desktop you're on. Open apps have a dot under them.
+- **Right-click** an app for its menu: its open windows (the active one has a tick), *Keep in Dock* / *Remove from Dock*, *New Window* (or
+  *Open*) and *Quit*.
+- **Drag** icons to change the order.
+- Put the pointer on an icon to see its name (*Settings → Desktop & Dock → Show labels*).
+- Apps bounce while they open (*Animate opening applications*). It doesn't make them open faster, but it feels like it.
+- **Trash** is at the end. It looks full or empty, and it hops when you throw something in. Click it to open it in the file manager.
+  Right-click for *Empty Trash* (click twice, so you don't cry later). You can drop desktop icons or files from your file manager on it.
+  Don't want it? *Settings → Desktop & Dock → Show Trash in the Dock*.
 
-## Auto-hide
+## Hiding
 
-In *Settings → Desktop & Dock*, **Automatically hide and show the Dock** picks how it hides:
+Go to *Settings → Desktop & Dock*. **Automatically hide and show the Dock** chooses when it hides:
 
 | Mode | When it hides |
 | --- | --- |
@@ -25,20 +25,20 @@ In *Settings → Desktop & Dock*, **Automatically hide and show the Dock** picks
 | **Always** | always hidden until you touch the bottom edge |
 | **Never** | always shown, and tiled windows leave room for it |
 
-*Hide delay* sets how long it waits, and *Show Dock on* picks *All Displays* or *Primary Only*.
+*Hide delay* is how long it waits. *Show Dock on* is *All Displays* or *Primary Only*.
 
 ## Your apps
 
-*Settings → Applications* lists the apps kept in the Dock:
+*Settings → Applications* lists the apps you keep in the Dock:
 
-- **Choose App…** adds any installed app.
-- **Custom App…** adds your own program or script: a name, a command (as you'd type it in a terminal; quote paths with spaces),
-  an icon name such as `firefox` or a picture (you can crop it), and *Run in a terminal* for scripts that need one.
-- **Remove** takes one out. Right-clicking a running app → *Keep in Dock* also adds it.
+- **Choose App…** adds any app you have installed.
+- **Custom App…** adds your own program or script. Give it a name, a command (like in a terminal, with quotes around paths that have
+  spaces), and an icon: a name like `firefox`, or a picture you can crop. If your script needs a terminal, turn on *Run in a terminal*.
+- **Remove** takes one out. You can also add an open app with right-click → *Keep in Dock*.
 
-## Look
+## How it looks
 
-In *Settings → Dock*:
+In *Settings → Desktop & Dock*:
 
 | Setting | |
 | --- | --- |
@@ -47,12 +47,12 @@ In *Settings → Dock*:
 | Icon Tint | tint every icon with a colour; *Strength* below 100 % keeps some of the original colours |
 | Icon spacing, Distance from screen edge, Corner radius | the Dock's shape |
 
-*Settings → Appearance → Dock style* chooses Liquid Glass or Normal Blur. Other switches in *Desktop & Dock*: show window
-previews, live window capture (off: app icons instead of live previews), indicators for open apps, show Settings in the Dock.
+*Settings → Appearance → Dock style* is Liquid Glass or Normal Blur. There are more switches in *Desktop & Dock*: window previews, live
+window capture (if it's off you see app icons instead of live previews), the dots under open apps, and Settings in the Dock.
 
 ## Window switcher
 
-`Alt+Tab` opens the window switcher; keep `Alt` held and press `Tab` again to move on. Its style (Opaque, Acrylic or Liquid Glass)
-is in *Settings → Desktop & Dock → App Switcher*.
+Press `Alt+Tab`, keep holding `Alt`, and press `Tab` again for the next window. You can change its style (Opaque, Acrylic or Liquid
+Glass) in *Settings → Desktop & Dock → App Switcher*.
 
 See also: [[Liquid Glass]] · [[Settings Reference]]

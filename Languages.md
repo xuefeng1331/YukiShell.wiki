@@ -1,6 +1,6 @@
-## Interface languages
+## Languages in the shell
 
-*Settings → General → Language* switches the whole shell live, no restart:
+*Settings → General → Language* changes the whole shell right away, no restart:
 
 | | |
 | --- | --- |
@@ -12,26 +12,26 @@
 | Tiếng Việt | `vi` |
 | Русский | `ru` |
 
-Dates follow the language too, including on the lock screen. The menu bar's workspace numbers can follow the language too: set
+Dates change too, also on the lock screen. The workspace numbers in the menu bar can follow your language if you set
 *Settings → Menu Bar → Workspace numbers* to *Match the language* (see [[Menu Bar]]).
 
 ## Typing in other languages
 
-fcitx5 starts with the session (`hypr/scripts/ime.lua`). **`Ctrl+Space`** turns the input method on and off:
+fcitx5 starts when you log in (`hypr/scripts/ime.lua`). **`Ctrl+Space`** turns it on and off:
 
 - **Vietnamese** with Telex (`fcitx5-bamboo`): `chaof` → `chào`
-- **Chinese** Pinyin (`fcitx5-chinese-addons`)
+- **Chinese** with Pinyin (`fcitx5-chinese-addons`)
 
-Install `fcitx5`, `fcitx5-bamboo` and `fcitx5-chinese-addons`. The keyboard-layout item in the menu bar shows the current one.
+You need `fcitx5`, `fcitx5-bamboo` and `fcitx5-chinese-addons`. The input method icon in the menu bar shows which one is on.
 
-## Adding a translation
+## Adding your language
 
-1. Copy `shell/YukiShell/lang/vi.js` to `lang/<code>.js` and translate the right-hand side of every line.
-2. Register the language in `shell/YukiShell/I18n.js`.
+1. Copy `shell/YukiShell/lang/vi.js` to `lang/<code>.js` and translate the right side of every line.
+2. Add the language to `shell/YukiShell/I18n.js`.
 3. Add a small block for the lock screen to `shell/YukiLock/I18n.js`.
-4. Run `tools/i18n-check.py` (or `tools/check`): it lists every string your language is missing.
-5. Restart the shell (language files are cached).
+4. Run `tools/i18n-check.py` (or `tools/check`). It shows every line you missed.
+5. Restart the shell, because language files are cached.
 
-When you add new interface text to the shell, add it to **all six** translation files; `tools/check` fails otherwise.
+If you add new text to the shell itself, add it to **all six** translation files, or `tools/check` will complain.
 
-Pull requests with new languages or fixes are welcome.
+New languages and fixes are very welcome. If something sounds funny in your language, please tell me.
