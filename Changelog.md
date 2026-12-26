@@ -3,6 +3,15 @@ The short version of every release. If you want all the details, they're on the
 
 To update, run `yukishell update`. If you're on v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
+## [v2.9](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.9)
+
+- **Your volume stays where you left it.** The login screen used to set the speakers to 40% and the mic to 100% at every boot. The fix is in
+  the login screen, so say yes when YukiShell asks for your password after the update.
+- **The volume popup** doesn't show up for no reason anymore, like when you open Steam.
+- **Hot corners** can wait for a click: *Activate by* → *Click*.
+- **The Quick Note's close button** works. So do the edges of the *Move & Resize* menu.
+- The README, the wiki and the release notes are easier to read now. You're looking at the proof.
+
 ## [v2.8](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.8)
 
 - **Stage Manager**: one app at a time, the others wait in a strip on the left. Turn it on in *Settings → Desktop & Dock → Windows*.

@@ -73,6 +73,9 @@ You need a polkit agent. Install `polkit-kde-agent`. It starts together with Hyp
 **mpv isn't in the Now Playing widget.**
 Install `mpv-mpris`. mpv can't do this alone.
 
+**My volume is 40% after every restart.**
+That was the login screen, and v2.9 fixes it. Run `yukishell update`, then *Settings → Lock Screen → Login screen → Update*, and restart.
+
 ## Lock screen
 
 **`Super+L` does nothing.**

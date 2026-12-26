@@ -28,7 +28,7 @@ goes black, just wait. The ones you keep are saved in `~/.config/hypr-yukishell/
 
 | Pane | What's in it |
 | --- | --- |
-| **Desktop & Dock** `dock` | Dock size, magnification, icon tint, spacing, distance from the edge, corner radius; auto-hide mode and delay, *Show Dock on*, labels, window previews, live window capture, indicators, bouncing; the window switcher style; **Windows**: border thickness (in your accent colour), *Open windows floating*, window buttons *On every window*, and **Stage Manager**; **Hot Corners**: what each screen corner opens. See [[Dock]]. |
+| **Desktop & Dock** `dock` | Dock size, magnification, icon tint, spacing, distance from the edge, corner radius; auto-hide mode and delay, *Show Dock on*, labels, window previews, live window capture, indicators, bouncing; the window switcher style; **Windows**: border thickness (in your accent colour), *Open windows floating*, window buttons *On every window*, and **Stage Manager**; **Hot Corners**: what each screen corner opens, and *Activate by* *Hover* or *Click*. See [[Dock]]. |
 | **Menu Bar** `menubar` | bar style and size, automatic scaling, UI scale, logo, bar background, clock options, real-time glass, which items show, and the **workspace numbers** (Han, Japanese, Korean, Roman, Numbers or Match the language). See [[Menu Bar]]. |
 | **Control Center** `controlcenter` | tile size, spacing, highlight colour, controls, *Tidy Up*, *Reset*. See [[Control Center]]. |
 | **Widgets** `widgets` | edit mode, widget size, the music widget and its visualizer, adding / removing widgets, weather unit and location. See [[Widgets]]. |
