@@ -44,7 +44,8 @@ Each one turns on a feature. If you don't have it, that feature stays off and th
 | `inotify-tools` | wallpaper folders refresh by themselves |
 | `wtype` | typing emoji from Spotlight |
 | `fcitx5`, `fcitx5-bamboo`, `fcitx5-chinese-addons` | Vietnamese and Chinese typing |
-| `python-gobject` | the input method icon on the menu bar follows `Ctrl+Space` right away |
+| `pacman-contrib` | clearing old package versions in *Settings → Storage* |
+| `python-gobject` | apps that open at login, and the input method icon on the menu bar follows `Ctrl+Space` right away |
 | `dolphin`, `chromium` | the default file manager and browser (`Super+E`, `Super+W`) |
 | `swayimg` | the image viewer: pictures open with just the picture, floating and centred |
 | `python-numpy` | used once, to generate the UI sound effects |

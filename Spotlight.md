@@ -12,8 +12,11 @@ Just type. It looks in these places:
 | **Calculator** | type a sum like `12*(3+4)`, or start with `=`. A dot is the decimal point and commas group thousands (`1,000`). `Return` copies the result. |
 | **Help** | type `!help` for everything Spotlight understands and its keys. `Return` on a line with an example puts it in the search field. |
 | **Unit conversion** | `<number> <unit> to <unit>` (or `in`): length, area, volume (cups and spoons too), mass, time, speed, temperature, data sizes, energy, power, pressure, angle and frequency, by symbol or long name (`km`, `inches`, `miles per hour`). E.g. `5 km in mi`, `100 f to c`. `Return` copies the result. |
+| **Money** | `100 usd in vnd`. `$`, `€`, `100k` and names like *euros* work too. `Return` copies the result. The rates come from [exchangerate-api.com](https://www.exchangerate-api.com). It downloads the whole list, so your amount stays on your PC. |
+| **English words** | `define serendipity`. This sends the word to [dictionaryapi.dev](https://dictionaryapi.dev), and only when you start with `define`. |
+| **Settings pages** | type the name of a page, or a word for what's on it, and go straight there |
 | **Files** | start with `file ` or `find ` (e.g. `find invoice`) to search your files, or use the **Files** section below |
-| **Actions** | Lock Screen, Sleep, System Settings…, Log Out, Restart, Shut Down (the last three ask to confirm) |
+| **Actions** | Show Desktop, Lock Screen, Sleep, System Settings…, Log Out, Restart, Shut Down (the last three ask to confirm) |
 
 `↑` `↓` move, `Return` opens, `Esc` closes.
 

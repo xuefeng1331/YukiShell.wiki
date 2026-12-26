@@ -12,12 +12,21 @@ On a new install you get **Now Playing** (2×2) at the top left and a big **Weat
 | **Clock** | digital, flip-style, analog or a sweeping seconds bar, depending on the shape |
 | **Now Playing** | the song playing in any MPRIS player, with cover, controls, progress and a visualizer |
 | **Image** | your own picture (you choose the file) |
+| **Photos** | pictures from your `Pictures` folder |
+| **Notes** | a note you can type in, right on the desktop. It's saved in `~/.config/hypr-yukishell/yukiwidgets/notes.md`. |
+| **Reminders** | a list you can tick off, saved in `reminders.md` in the same folder |
+| **Alarms** | your alarms from the Clock |
+| **Batteries** | your laptop, mouse, headphones and whatever else tells your PC its battery level |
+| **Stocks** | Apple, NVIDIA, the S&P 500 and Bitcoin, from Yahoo Finance. Looking at it doesn't make it go up. I'm sorry. |
 
 ## Adding, moving and resizing
 
+Right-click the desktop and choose *Edit Widgets…*. The **Widget Gallery** opens. Pick a widget, look at the live preview, choose a size and
+a look, and add it. While it's open you can also drag the widgets around.
+
 In *Settings → Widgets*:
 
-- **Add a Widget**: choose the widget and its look (*Liquid Glass*, *Normal*, *Light* or *Dark*), and it shows up on the desktop.
+- **Add a Widget** opens the same gallery.
 - **On Your Desktop** lists the ones you have, with *Remove* and *Remove All*.
 - **Arrange widgets** (*Edit on Desktop*) lets you move them:
   - **drag** a widget and it snaps to the grid,
@@ -67,6 +76,7 @@ background.
 ## From scripts
 
 ```sh
+qs -c YukiShell ipc call widgets gallery               # open the Widget Gallery
 qs -c YukiShell ipc call widgets edit true             # start / stop edit mode
 qs -c YukiShell ipc call widgets add clock liquid small
 qs -c YukiShell ipc call widgets span 0 4 2            # make widget 0 (the first one placed) cover 4 × 2 cells
@@ -75,7 +85,7 @@ qs -c YukiShell ipc call widgets remove 2
 qs -c YukiShell ipc call widgets refresh
 ```
 
-`add` wants a type (`weather`, `calendar`, `clock`, `player`), a style (`liquid`, `normal`, `light`, `dark`) and a size (`small`,
-`medium`, `large`).
+`add` wants a type (`weather`, `calendar`, `clock`, `player`, `image`, `photos`, `notes`, `reminders`, `alarms`, `batteries`, `stocks`), a
+style (`liquid`, `normal`, `light`, `dark`) and a size (`small`, `medium`, `large`).
 
 See also: [[Wallpapers]] · [[Commands and IPC]]

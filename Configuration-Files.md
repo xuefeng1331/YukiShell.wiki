@@ -16,12 +16,18 @@ straight in `~/.config/`. The shell moves them for you and leaves a link in the 
 | `~/.config/hypr-yukishell/yukishell/monitor-modes.tsv` | display modes you kept in *Settings → Displays* |
 | `~/.config/hypr-yukishell/yukishell/cursor` | cursor theme and size, read by `hypr/scripts/look.lua` at login |
 | `~/.config/hypr-yukishell/env` | your environment variables |
+| `~/.config/autostart` | the apps in *Settings → Applications → Open at Login* |
 | `~/.local/share/icons` | cursor themes added in *Settings → Cursor* |
 | `~/.local/state/hypr-yukishell/YukiShell.log` | the shell's log |
 | `~/.cache/yukishell` | thumbnails, weather, compiled shaders and other caches (safe to delete while the shell is stopped) |
 
 The shell writes the JSON files. If you edit one, run `yuki-restart` right after. The shell writes the file again every time you change a
 setting, so your edit would be lost.
+
+**Moving to another PC?** *Settings → General → Export…* puts your settings in one file, and *Import…* reads it on the other side. *Undo
+Import* brings back what you had before. The settings that run a command (your terminal, launcher, file manager and so on), the `env` file
+and your display modes are not taken from the file. The first two could run something you didn't ask for, and the last one belongs to your
+monitor.
 
 Want to start over? Move the file away (`mv ~/.config/hypr-yukishell/yukibar/settings.json{,.old}`) and restart. The shell comes back with
 its defaults.

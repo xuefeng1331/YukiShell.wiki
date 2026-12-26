@@ -18,7 +18,7 @@ notifications and a Settings app, and all of it looks like glass. There is also 
 It started as a fork of [MacShell](https://github.com/0-ss/MacShell). Now it's its own project, with its own config folders, installer
 and Settings app. It never reads MacShell's files or runs its updater.
 
-The newest version is **v2.9**. The [[Changelog]] has the whole story.
+The newest version is **v3.0**. The [[Changelog]] has the whole story.
 
 ## Start here
 
@@ -33,11 +33,11 @@ The newest version is **v2.9**. The [[Changelog]] has the whole story.
 | Part | What it is |
 | --- | --- |
 | [[Menu Bar]] | the bar on top: app menus, workspaces, icons, clock and calendar |
-| [[Dock]] | your apps and open windows, with four ways to hide |
-| [[Spotlight]] | finds apps, files and windows. Also a calculator, a unit converter, your clipboard history and emoji |
+| [[Dock]] | your apps, folders and open windows, with four ways to hide |
+| [[Spotlight]] | finds apps, files and windows. Also a calculator, money and unit converter, dictionary, your clipboard history and emoji |
 | [[Control Center]] | quick switches and sliders you can move around |
-| [[Widgets]] | Weather, Calendar, Clock, Now Playing and pictures on the desktop, from 1×1 to 4×4 |
-| [[Notifications and Focus]] | banners, Notification Center, Do Not Disturb and schedules |
+| [[Widgets]] | Weather, Calendar, Clock, Now Playing, Notes, Reminders and more on the desktop, from 1×1 to 4×4 |
+| [[Notifications and Focus]] | banners you can reply in, Notification Center, Do Not Disturb and schedules |
 | [[Wallpapers]] | normal and moving wallpapers, the picker, light/dark pairs |
 | [[Lock Screen]] | YukiLock: locks fast, shows your music and notifications, has its own wallpaper |
 | [[Liquid Glass]] | how the glass works and how to change it |

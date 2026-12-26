@@ -3,6 +3,22 @@ The short version of every release. If you want all the details, they're on the
 
 To update, run `yukishell update`. If you're on v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
+## [v3.0](https://github.com/xuefeng1331/YukiShell/releases/tag/v3.0)
+
+- **Security fix, please update.** A web page title, a song name or a notification with hidden HTML in it could make the shell load an
+  address from the internet. All text is plain text now.
+- **Widget Gallery** with live previews, and six new widgets: Photos, Notes, Reminders, Alarms, Batteries and Stocks.
+- **Reply to a message** right in its notification. The app's own buttons are there too.
+- **Spotlight** knows money (`100 usd in vnd`), English words (`define serendipity`) and the pages in Settings.
+- **Dock**: keep any folder in it, and drop files on an app to open them.
+- **Menu bar**: a system monitor, the running recording or timer, auto-hide, and an arrow that folds other apps' icons away.
+- **Show Desktop** (`Super+D`) and a **Force Quit** window (`Super+Alt+Esc`).
+- **New pages in Settings**: *Storage* clears the junk from your disk, *Accessibility* has reduce motion, reduce transparency and zoom.
+- **Export and import** your settings as one file, and choose which apps **open at login**. Apps with their own "start at login" switch
+  really start now. Before, they only said they would.
+- **Forget a Wi-Fi network** from the Wi-Fi menu. Small popups for Caps Lock, the microphone and the keyboard layout.
+- **Fixed**: closing About or the Clock could close the whole shell. One wrong value in a settings file could break the bar or the Dock.
+
 ## [v2.9](https://github.com/xuefeng1331/YukiShell/releases/tag/v2.9)
 
 - **Your volume stays where you left it.** The login screen used to set the speakers to 40% and the mic to 100% at every boot. The fix is in

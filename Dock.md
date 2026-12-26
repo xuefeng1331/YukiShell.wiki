@@ -8,6 +8,7 @@ for System Settings. It's glass, so you can see the windows behind it, live at 6
 - **Right-click** an app for its menu: its open windows (the active one has a tick), *Keep in Dock* / *Remove from Dock*, *New Window* (or
   *Open*) and *Quit*.
 - **Drag** icons to change the order.
+- **Drop files on an app** and it opens them. If the Dock is hidden, drag them to the bottom edge and it comes up.
 - Put the pointer on an icon to see its name (*Settings → Desktop & Dock → Show labels*).
 - Apps bounce while they open (*Animate opening applications*). It doesn't make them open faster, but it feels like it.
 - **Trash** is at the end. It looks full or empty, and it hops when you throw something in. Click it to open it in the file manager.
@@ -35,6 +36,12 @@ Go to *Settings → Desktop & Dock*. **Automatically hide and show the Dock** ch
 - **Custom App…** adds your own program or script. Give it a name, a command (like in a terminal, with quotes around paths that have
   spaces), and an icon: a name like `firefox`, or a picture you can crop. If your script needs a terminal, turn on *Run in a terminal*.
 - **Remove** takes one out. You can also add an open app with right-click → *Keep in Dock*.
+
+## Folders
+
+The Dock can hold folders too. Click one to see what's in it. Downloads is one of them (*Show the Downloads stack*). For any other folder,
+go to *Settings → Desktop & Dock → Keep a folder in the Dock → Add Folder…*. To take it out, right-click it → *Remove from Dock*. The
+folder itself stays where it is.
 
 ## How it looks
 

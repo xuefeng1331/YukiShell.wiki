@@ -11,6 +11,7 @@ Shortcuts**. The menus in the menu bar also show the shortcut next to each item.
 | `Super+Shift+W` / `Super+Shift+E` | floating Chromium / Dolphin, centred |
 | `Super+Q` | close window |
 | `Super+Shift+Q` | force quit: kills an app that stopped responding (also *Force Quit* in the app menu) |
+| `Super+Alt+Esc` | pick an app to force quit from a list |
 | `Super+F` | fullscreen (press again to go back) |
 | `Super+Shift+F` | maximize, keeping the bar and gaps |
 | `Super+Alt+Space` | toggle floating / tiled |
@@ -18,6 +19,7 @@ Shortcuts**. The menus in the menu bar also show the shortcut next to each item.
 | `Super+Shift+P` | pin a floating window to every workspace |
 | `Super+M` / `Super+Shift+M` | minimize / bring minimized windows back |
 | `Super+Alt+S` | hide the focused window (again: the next one); with nothing focused, bring them all back |
+| `Super+D` | show the desktop: goes to an empty one, and back when you press it again |
 | `Super+Shift+Tab` | terminal see-through: solid → glass → clear (terminals only) |
 | `Super+Alt+D` | dashboard (fastfetch, clock, cava) |
 

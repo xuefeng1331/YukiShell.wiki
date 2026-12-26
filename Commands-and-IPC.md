@@ -35,7 +35,7 @@ Everything here is `qs -c YukiShell ipc call <target> <function> [arguments]`. P
 | `notifications` | `open`, `close`, `clear`, `dismiss <id>` |
 | `settings` | `toggle`, `open`, `pane <id>` (pane ids in [[Settings Reference]]) |
 | `wallpapers` | `toggle`, `open`, `close`, `set <path>`, `appearance <light\|dark\|dynamic>` |
-| `widgets` | `edit <true\|false>`, `add <type> <style> <size>`, `span <index> <cols> <rows>`, `move <index> <x> <y>`, `remove <index>`, `refresh` |
+| `widgets` | `gallery`, `edit <true\|false>`, `add <type> <style> <size>`, `span <index> <cols> <rows>`, `move <index> <x> <y>`, `remove <index>`, `refresh` |
 | `gaming` | `toggle`, `on`, `off` |
 | `screenshot` | `region`, `screen`, `window` |
 | `actions` | `recording` (start / stop), `pickColor` |
@@ -45,7 +45,8 @@ Everything here is `qs -c YukiShell ipc call <target> <function> [arguments]`. P
 | `quicknote` | `toggle`, `open`, `close` |
 | `stagemanager` | `toggle` |
 | `clock` | `open`, `tab <name>`, `stop`, `snooze` |
-| `windows` | `raise <address>` (focus a window, bringing it back if minimised or hidden), `restore <minimized\|hidden>` (bring all of them back) |
+| `forcequit` | `toggle` |
+| `windows` | `desktop` (Show Desktop, and back), `raise <address>` (focus a window, bringing it back if minimised or hidden), `restore <minimized\|hidden>` (bring all of them back) |
 | `glass` | `captures <true\|false>` (live window captures for the glass) |
 
 The lock screen has its own:
