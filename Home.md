@@ -18,7 +18,7 @@ notifications and a Settings app, and all of it looks like glass. There is also 
 It started as a fork of [MacShell](https://github.com/0-ss/MacShell). Now it's its own project, with its own config folders, installer
 and Settings app. It never reads MacShell's files or runs its updater.
 
-The newest version is **v3.0**. The [[Changelog]] has the whole story.
+The newest version is **v3.0.1**. The [[Changelog]] has the whole story.
 
 ## Start here
 

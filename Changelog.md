@@ -3,6 +3,12 @@ The short version of every release. If you want all the details, they're on the
 
 To update, run `yukishell update`. If you're on v1.9 or older: `cd ~/hypr-yukishell && git pull && hyprctl reload && yuki-restart`.
 
+## [v3.0.1](https://github.com/xuefeng1331/YukiShell/releases/tag/v3.0.1)
+
+- **Fixed**: with *Hide the menu bar automatically* on, the bar came back blurry, like it forgot its glasses. It even stayed that way after
+  you turned the setting off.
+- **Fcitx 5** can be in *Settings → Applications → Open at Login* now, and its switch there really works.
+
 ## [v3.0](https://github.com/xuefeng1331/YukiShell/releases/tag/v3.0)
 
 - **Security fix, please update.** A web page title, a song name or a notification with hidden HTML in it could make the shell load an

@@ -17,7 +17,7 @@ Dates change too, also on the lock screen. The workspace numbers in the menu bar
 
 ## Typing in other languages
 
-fcitx5 starts when you log in (`hypr/scripts/ime.lua`). **`Ctrl+Space`** turns it on and off:
+fcitx5 starts when you log in (`hypr/scripts/ime.lua`). If you add *Fcitx 5* to *Settings → Applications → Open at Login*, the switch there decides. **`Ctrl+Space`** turns it on and off:
 
 - **Vietnamese** with Telex (`fcitx5-bamboo`): `chaof` → `chào`
 - **Chinese** with Pinyin (`fcitx5-chinese-addons`)
