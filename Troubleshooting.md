@@ -76,8 +76,7 @@ Install `mpv-mpris`. mpv can't do this alone.
 ## Lock screen
 
 **`Super+L` does nothing.**
-Check that `/etc/pam.d/hyprlock` is there. It comes with the `hyprlock` package, so keep that one installed. Then run
-`sh ~/.config/quickshell/YukiLock/lock-via-ipc.sh` in a terminal and read the error.
+Run `sh ~/.config/quickshell/YukiLock/lock-via-ipc.sh` in a terminal and read the error.
 
 **The PC doesn't lock before it sleeps.**
 hypridle has to be running. YukiShell adds the lock to its `before_sleep_cmd` when Hyprland starts. If closing the lid does nothing,

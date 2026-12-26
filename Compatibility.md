@@ -8,7 +8,7 @@ YukiShell already does the job of many small tools. If you run both, they fight:
 | **mako**, dunst, swaync, fnott | YukiShell shows the notifications. Only one program can do that, so the first one to start wins. |
 | **MacShell** | same idea, with its own bar, Dock and notifications. Pick one. |
 | hyprpaper, swww | the wallpapers use `awww` and `mpvpaper` |
-| hyprlock (as a locker) | use YukiLock (`Super+L`). Keep the **package** though, YukiLock uses its PAM file. hypridle can stay. |
+| hyprlock (as a locker) | use YukiLock (`Super+L`). You don't need the package. hypridle can stay. |
 | an old `hyprland.conf` | everything here is written for the Lua config |
 
 If something starts one of these for you (an old `exec-once`, a systemd user service), turn it off. You don't need KDE Plasma either.

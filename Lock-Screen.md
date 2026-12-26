@@ -11,8 +11,8 @@ crashes, your PC stays locked.
 It's fast. A YukiLock is always waiting in the background, using no CPU, so the lock shows up in about a third of a second with your
 moving wallpaper already playing. After you unlock, a new one starts waiting. Very patient program.
 
-Your password is checked by PAM with `/etc/pam.d/hyprlock`, the same file hyprlock uses. So keep the `hyprlock` package installed, even if
-you never run it.
+Your password is checked by PAM with `/etc/pam.d/login`, the same file your system uses when you log in on the text console. You don't need
+the `hyprlock` package.
 
 ## What you see
 
@@ -53,7 +53,7 @@ If the lock screen ever dies while the PC is locked, Hyprland keeps it locked an
 
 ## Please don't
 
-- Don't use **hyprlock** to lock next to it. Keep the package, only for its PAM file.
-- Don't delete `/etc/pam.d/hyprlock`. Without it nothing can unlock your PC. Not even you.
+- Don't use **hyprlock** next to it. One lock is enough.
+- Don't delete `/etc/pam.d/login`. Without it YukiLock can't check your password. Not even if it's the right one.
 
 See also: [[Notifications and Focus]] · [[Troubleshooting]]
